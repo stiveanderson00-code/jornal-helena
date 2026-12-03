@@ -1,336 +1,56 @@
 [
   {
-    "titulo": "Resultado das eleições 2026 em Argirita (MG): como foi a votação no 1º turno -",
-    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUkszdVNBUU9pbDc3XzBPVmRLQzVqTDNvV0hWSkgxNHhOMldhbndzaEhvTGFoa0RVNHlYdUwtSE03Si1ZZHF6bzBRelZ1QzR4YzJZVDB1NHdmOGpRcE1va3lsUFd3WWYweUJNN2VqSTM1R1NvbFNsVlhNd0h2Z3pnZXRqczY3cHlYQWsxekN3UkhNeXJQLVl6QWVwWUtQWDZoNU5aMzNPYVJueVpVWFRrY3VnLVZucXlBZHhpMzBfM19BX0xUY3BzdjJiQWtnYW9UR2JXT0ZtYzhEczkyNUVZUm1RSdIB8gFBVV95cUxQaURTbVpXRlcwdTZ6U09xZlJNY2JOdXZZN2lOZzFqSkUzQURGT1NXOWUxTHZJNGpONWw0VEhzQm5lZ1ZVSklWcnpRb1E3SDJ0c0Z5dFpRVzZGa1pSNGpKeE1uMXo0Q3JwUzdzSVBvY01ySW9sZHVFeEpUamU1X1BPMldweDRkTFkza3NMM3ktSmxIbllyS1VSelRjVTdtZDZMZmtUb0ZDX3dnZHlUMXNLSThSc3BYX2hOa2ZiOFZzZFdPSGhWbERoc1hQQzBsMENjcTRTT0Y0d0htZDJCOW56RFBoV1dUdXRNdGN3RDZIRXRFdw?oc=5",
-    "resumo": "Resultado das eleições 2026 em Argirita (MG): como foi a votação no 1º turno&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Argirita",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Prefeitura de Juiz de Fora divulga mais de 37 vagas de emprego - RCWTV",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQajktWUxoUUx2em5TNkVfTFphY0ZEMXJNX1U1YWF1SHVfcDF1Q1kyOW5GVEtOMHBBSHBkbFBad2h6Y1ZQUm5rZVpPZmhZb0dGQzJvUTM2RGw2dlRkUzVTWDFZUjdxZ2FvT3BhWUw2cXVJU1JhMThrSm82UGNwMnM1ZmFhSlBOQWdpVmQ3MEpjbldPamJ4UFoySzNCSQ?oc=5",
-    "resumo": "Prefeitura de Juiz de Fora divulga mais de 37 vagas de emprego&nbsp;&nbsp;RCWTV | Fonte original: Vagas",
-    "fonte": "Vagas",
-    "cidade": "Juiz de Fora",
-    "categoria": "Vagas"
-  },
-  {
-    "titulo": "A Prefeitura de Além Paraíba informa que o pagamento dos servidores ativos será... - Prefeitura Municipal de Além Paraíb",
-    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNajhTb3NuaGduUEkwQ2lqT3hqN0tOYkZreXhvMWJ2TV9UdXp0WWlCVV9mc014a0JzMFJ1S3B1ekg4WS1BMFNTQlZPZWdMMmZydWhReDF5VVR1ZTZfUzRTenNFcUotcEdock9tUEpsWFVyOFZjZnowam5vOF9TN21SaTB6UURoQzNObkQwcXpoZjM0T09xZ0VCYThGUlRDXzgyem5RQm10TkZWcXl1a01ma05sZ21oaFZ2WVVtV1hGa3NfVG9kNWxSMFVZNzkxSk5IVTE1VkZqYnBqX3p4YXdFSW4xN2VURVhnVnBQcEZ1emt2RG1uSFV1Yg?oc=5",
-    "resumo": "A Prefeitura de Além Paraíba informa que o pagamento dos servidores ativos será...&nbsp;&nbsp;Prefeitura Municipal de Além Paraíba, MG | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Além Paraíba",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Amigo de Palhinha relembra infância do ex-jogador no interior de MG: 'vivia com a bola' -",
-    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNODMyQzYxamVINlRYRjZkbTljMGFyd0wwTFcyalJiTGgwRERtU3BRRWJoZGxuQ05IXzFjQ19pMk5Cd0IzUl91NV9pb3RhYXZVOGpDeGVQV3R1eU4zd2JGWGhhMENMbE5HeUlwbjY2OGg2eFprRUk0cmJPYkNRTGptc2tyRW1wcFZ4V1dWN3dYQThwS1cwZDNlR0paVHMxME9EMHBqeGNNY1k4U2tQd3lQaFF2UDBPa3FpYmxDVGpDQTFGai16U1FJTHpRSlFmQ3FCeVNlaldrRjRvV19KeG1r0gHuAUFVX3lxTE1hQXpJc0Q0YTd0U0lfLVNKeWl6N2ZRMlpKNHZnYlFsS2Q1TnF3M2M5ejNTMzlyeWwzUERNaXdrLVlBMWltWjZrbl9Ba2dHMkJOZWRwa0Z4bHFPZ0FDOURWQjc4TmJoTU0xWXh6ZXl6cnhTYXJNRXNDc1pWRTVidUg0TjdabGZDTVd0RVdFWGVHTEtRUXhZS0ltZDlpaHpCYUprYTk3ZVctRHFyUEJzQWNWRFhOZ05aLWpWdEVTVmFPX3JlZVlyXzBBSkVpVU9FUjMzWExMZkEwbllWb0Z6VThrcTMzVTVuY3dWT2NQb1E?oc=5",
-    "resumo": "Amigo de Palhinha relembra infância do ex-jogador no interior de MG: 'vivia com a bola'&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Carangola",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Leopoldina: concurso Guarda de Leopoldina MG: SAIU! Inicial de R$ 3,2 mil - Estratégia Concursos",
-    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9zbG5wbXlkQjcxbjB4cUdkQS1lSW9LRTZfQUNtNkYyUF9Od3A2YWpycGZwcmM5TXB1dm9wSkxVTnZ4bjFQWHBmbEdTbjQwS0pSUFhUUHBHb2F0bTlKNFNZOGVHUnRkZkh0STFkUUtoUEpRTDBhX1E1WVE5U0Nid9IBgwFBVV95cUxNeXB0RHBDdm5EbFZ6NUtScjRveHFuTVJsVXV3Zlc4YkVWTU12My1jNlU3S1ZoRmtSOGRMY1dvOFktZzhLMU00LWs5aThmNnk3bDVGUEk3Q3Rzb1VtQlpRR2VKVFRBR0NpTlo5SjNjYU02SVRSVDAzQktWVVJCVHZsLXlCTQ?oc=5",
-    "resumo": "Concurso Guarda de Leopoldina MG: SAIU! Inicial de R$ 3,2 mil&nbsp;&nbsp;Estratégia Concursos | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Leopoldina",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Zona da Mata - Astolfo Dutra: lula ganha em Astolfo Dutra (MG); confira como a cidade votou - Congresso em Foco",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORDBvYUd1M0xNTGNRQlNDbEs3bzVMUkcycGphYW53OFFCWUdMUzlyUS1nUlZaVlNBOE5HQ0ozaFUybEZ0bUpIQWhpOEs1cUNtaE84cUNzclMxdloybHNOX3ByanVCeGhiUXVMUC1XYWp6RS1WWGpUU09WeUtwSi1Wa3QzcnVIUUtkTnhqZTdOMjY0S21nTVVMamkzNWtqY2ZwbFBRbw?oc=5",
-    "resumo": "Lula ganha em Astolfo Dutra (MG); veja como a cidade votou&nbsp;&nbsp;Congresso em Foco | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Astolfo Dutra",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Juiz de Fora registra segundo melhor saldo de empregos para outubro desde 2020 - Prefeitura de Juiz de Fora (PJF)",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1fOTlyRGJLdHBxRW5HYmFfbVFERUJZRFVpR2pKblNKU2hCSXozVDA4LUhsd2t3V2VpM2IyNGFHSW5EbDdYOElDMjl4dEMzWHBwQ1hjTExuU255bHNjSFV6VWhHcHdrbHo0aGh0WVpjdTVMX3Z0dlhEb2dlWQ?oc=5",
-    "resumo": "Juiz de Fora registra segundo melhor saldo de empregos para outubro desde 2020&nbsp;&nbsp;Prefeitura de Juiz de Fora (PJF) | Fonte original: Vagas",
-    "fonte": "Vagas",
-    "cidade": "Juiz de Fora",
-    "categoria": "Vagas"
-  },
-  {
-    "titulo": "Itamarati de Minas: itamarati de Minas (MG): confira resultado da apuração da votação para presidente na cidade - UOL No",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZ2VhcVo5a2JkbDVJOWY2aXptOFo4d3JLbWVONjJrdUlaQVMyWHR1T0VKVHJOYXlXVUhLYWxrQjZMSkJYSFIwYkR0d3BRaFV6d3ZvaVR5Uml4U2RKYWlLeEZtZXliT1Q3aXNQQXdaR2cxcjQ1a0ZBWDlNRlJGYWJ2YllSWDlldUhwNTlNUU9rNmR3NTlTOGVmU3UxYw?oc=5",
-    "resumo": "Itamarati de Minas (MG): veja resultado da apuração da votação para presidente na cidade&nbsp;&nbsp;UOL Notícias | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Itamarati de Minas",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Manhuaçu: iFSUDESTE - MG retifica Concurso Público com 19 vagas - PCI Concursos",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMnB6RTZLU0c5cjU5VklteXFVeTlmZjBuMlpKVmhOV2pxb2pNMXhUQmRTSWZRaTNzenY4OVFmWkdYRXp4b0hEWk1TMU4taHpRRmlEOVhJMmlheUpnZExSbkdVN01waDBaN2dhSFBrMkxxWGpoZ3VEbDQ5WW01bmV0NnRvYU80LWd3NUFKOVEtWXlONWE1US00?oc=5",
-    "resumo": "IFSUDESTE - MG retifica Concurso Público com 19 vagas&nbsp;&nbsp;PCI Concursos | Fonte original: Vagas",
-    "fonte": "Vagas",
-    "cidade": "Manhuaçu",
-    "categoria": "Vagas"
-  },
-  {
-    "titulo": "Santos Dumont: iF Sudeste MG abre inscrições em concurso para professor substituto de Geografia em Santos Dumont - IF Su",
-    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMlBCbzFxT2NFSVl6dVBTUEVnNkhiMjA4MEpXOFRXMjlYVEdhVXRFM3dGel9feFVOdG5NOVR2VWFNdzBKUkhjREdjd0czMDRqWm9acTBqMEg1a1hVbGg2cFRNWER0Sk1CTGlxVGEySEZYUUFDMVViUVlCcE5GdFpzeWkzRER2M3JuSi1DUFVOZ3RhWDVEamhRR1ljR0xlZmpuMVg4ZG1hVUNJaXF3bjRlMGRwUHR3M085YUZGX3dXYnkySzR2QTdQUHdOdVdGSlhCWTk1WWg1YjRRR1A2aU9WdERta04?oc=5",
-    "resumo": "IF Sudeste MG abre inscrições em concurso para professor substituto de Geografia em Santos Dumont&nbsp;&nbsp;IF Sudeste MG | Fonte original: Vagas",
-    "fonte": "Vagas",
-    "cidade": "Santos Dumont",
-    "categoria": "Vagas"
-  },
-  {
-    "titulo": "Chuva provoca alagamentos e deixa famílias desabrigadas em cidades da Zona da Mata; VÍDEO -",
-    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQm9SekVuVHZ2VGllaFYtLU1jQkVVbXZQWXE1dm41T0REMjY0UWxnYmZRd2p1c3RkX2ctNEVwZG9hUkltWndVRzBfTHdZM0hVbXN4ODNJWGJXSTZjTE9RSTFIalp3eTZibTdWYUhoLURSQlJDY0dyUzYwYTdkaWNiUnVQSlZtc2VQQkZxMEdXOGdNQmZJekFXOGRoRHhJUlozOGctYWg2X051ajl2U05FYWtia0FfQ0dfQVY2SS1IT19qYmZPUW9TMWN5RU42b2FBU2htdVNwTjM2NEhM0gHrAUFVX3lxTFAzQ05jclNSdlBSQ1hrYW5GTTFlYWtlRTZQeUlvR0VyZkRMMzFtU3NUYm40X3NnYlFpbUlSQ1l3MExLSjY4QUNFRmdiR2NtbWNOZm1sU3JxS1Vlbi14cTNaNTBoZnZLY2o2dUdDZFZuOUR6aVh1c3NIcVRWMDNhOFFnLWhWU0hWaWJDNlFPdVQxT2pTVUNjdnZBd0Fwa3ZCaDVZN0ROS29iWjFpam5tQzVfeUNHcWI1NHFTRndVbU1YbG85eVE2eDZ1azNxMENjcnZMV3hrS2Zhd2lzbU1icEZ6WkdDRVVQQlRYU2c?oc=5",
-    "resumo": "Chuva provoca alagamentos e deixa famílias desabrigadas em cidades da Zona da Mata; VÍDEO&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Santos Dumont",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Prefeitura de Muriaé MG publica edital de processo seletivo para farmacêutico na Vigilância Sanitária - Qconcursos Folha",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQR1hXYVRxTkRia3VoSzZhQ2JLcXZLVVhSenhBSVBjTDhjSFowMG1oOWt6eWMwVXlZd2NaNUpRa05feEtDemIwcnNtTk9QdHlkMGhjdDFiVllOc0xBMjV6bktPRkpRc1M5b2d1cnp1Zi1Md3JqRkV2REd4Rmk3bGNZTFh0WmdnTTJCQVNVcnJJdkRfcjBpVE5JRWgtSFJsbV9PYVUxTTFPZkZ0TjVxN0Y1cG9JN0pfZzFOZVFFSENmbk1FUGR0eGNRS194eTg?oc=5",
-    "resumo": "Prefeitura de Muriaé MG publica edital de processo seletivo para farmacêutico na Vigilância Sanitária&nbsp;&nbsp;Qconcursos Folha Dirigida | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Muriaé",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Cataguases: cataguartes encerra 2026 com mostra de videoclipes e noite de MPB e blues em Cataguases - Jornal Além Parahy",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNc25qdjBweXpoTnhBZ2MwVVBSUHVvbktpSDNnZ0lmSmFNaG02a0FwaDR6VUtnVERNN25TREtveHJJYXU1eDB3Y3Uxc1BBSGFvMmNMMGs3RXJiYy1GencwNDgxdzVHR1lXUXc5SFZ2RzVzRWFPN2xGTUJDQXNtUFRtcTZOX1VfbXBkYXRNd096NUNkR011M3ZmM0REd3c5M1lCVDFDQlRBUzNzcHg1MFBTMnVFNGhLaWdqUm5SMjdrZU5pQVY4MnowQlRqSHZrOE0?oc=5",
-    "resumo": "Cataguartes encerra 2026 com mostra de videoclipes e noite de MPB e blues em Cataguases&nbsp;&nbsp;Jornal Além Parahyba | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Cataguases",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Prefeitura Municipal de Viçosa MG abre processo seletivo com 108 vagas temporárias - Qconcursos Folha Dirigida",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaGZlV2llRElUc0JoNEFnZWNaM193TnBhaDlOa2lZUVZoZXFDTnVXazJBVXBUS0dlMEhiQjBqd3JWY3JTZnRwc0xwc0dvb0R6bE1MZ214Ul95YWhZank4djUxVEl2RzhFLXVZVTFFVjM1amFudHljb1c1Wjc5S3FaXzBBbHd0RW9Idk44d2ZzX0ZraWNaWDdpRzZiLUlIcDE3VmxxWlhFcHBnNTlhS1ZJQmlsTQ?oc=5",
-    "resumo": "Prefeitura Municipal de Viçosa MG abre processo seletivo com 108 vagas temporárias&nbsp;&nbsp;Qconcursos Folha Dirigida | Fonte original: Vagas",
-    "fonte": "Vagas",
-    "cidade": "Viçosa",
-    "categoria": "Vagas"
-  },
-  {
-    "titulo": "Guidoval (MG): confira resultado da apuração da votação para governador na cidade - UOL Notícias",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUGJSX0FFZU9VdVk0SmtkMlR3bzRKSjY1NzdSazJOSHI4amN0ZUs5YW9CMThLYWZ2Z2NsNzVyZmhqOUMwMzVXNWRCQlIxLVBfa0xBX1E0QjRSQ2NxRWlNTUF6RkwzU2dwRGI5dDQtdjUwSk9sNXZOOWthaTlPM0RvUWF4Mm9ERnpZVG1wQ1Vn?oc=5",
-    "resumo": "Guidoval (MG): veja resultado da apuração da votação para governador na cidade&nbsp;&nbsp;UOL Notícias | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Guidoval",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Leopoldina: preço da gasolina em Leopoldina (MG): veja agora os valores desta semana - UOL Economia",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcGRsMWNSRmZfOTBiM2U3NkVIRXJFQVBxa2pQREFVTFJxd0k5M01IX1N3RndrODlseTNfbmh5ajNkcUgtZWJnU2swajRzYklndWI2OXk0aDVPNnBSSWZVVkIxSlRrci1lRGFERVJHU1AxTjNPS3NzV3BXcF9IT2t5alZWZGJZRlEtU3g1elJmQU9yaWdxQ1lKVzFWbFIzMFEtckF1Y1c3SmpBRDhMcERaVHJrMGo4T2Vyczc3MzRwZW1QY2k3S2c?oc=5",
-    "resumo": "Preço da gasolina em Leopoldina (MG): confira os valores desta semana&nbsp;&nbsp;UOL Economia | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Leopoldina",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Em Além Paraíba, com salários de até R$ 9 mil, Samu abre processo seletivo para Juiz de Fora e região -",
-    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQUnRrMHpueWs2d3lVRWtQVmdOTENfXzF3RkxzWTNEaGtWM0N2bWoxek9oWkNfcUNqekFONHVCdl9icGZ1dDFQSEtPYVVPUHRVX1RQRDNnSFhCbmtQWk1vLWtnNmZuQmhmN0RodnJXYzQ2Wm1xT2NOWWdIUG41MGJMeXlNbFdqOW11eTR5bUlCM1JQc1RCeENGRjRSZ1poRWNIT1NxN0NSaExWa21oVi1JOU8zSzQ1TWNIalY2Q09uZ0dQU0NOa3lSVmxKSy1sc3hqNlFRbkljVGhOWm45WDRqU3VqejRiNXM2R1oyNmN3MGJpZTczSHBV0gGGAkFVX3lxTE1OVTB2NkVDU2c4TVFrWEl6V1ZVOUFTRlpjS3otSzl6Y3FpaWRfd0dYWF94YU5PQTJlN3d5S0ltaXJzVk5yLWNLOXpKV1ViVDRXUC1FMXgzUjVGenhwbUtPRzY3Q2N5QXlwajZzZjlULTlFbzhsYTFnSDN2OHg3MlU4VzI2MTF6MnJWSmlqMG5QV2NwUnBEclhHUWZ2V1gxeEFVckJfTDlyRWdvU1RSaGR3X2RIYlpzRDBLLU5aSUhQbzNSRjl0azZvQ3l1a25rbkFEVFVKQ21WOHdCZGtxVVhhSmw3aGRienhBM2dRaXBfYTlvSWRtYkR2NmFVMXB0NnlPa2poQlE?oc=5",
-    "resumo": "Com salários de até R$ 9 mil, Samu abre processo seletivo para Juiz de Fora e região&nbsp;&nbsp;G1 | Fonte original: Vagas",
-    "fonte": "Vagas",
-    "cidade": "Além Paraíba",
-    "categoria": "Vagas"
-  },
-  {
-    "titulo": "Recreio: recreio (MG): seleção para Monitor Escolar e Motorista; inscrições de 10 a 16/12 - Meu Preparatório",
-    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNNXBBVnBwRndxdmlmX0tiUy1pRWR1OXJLN1E5WEJmVHFyMXRpM3Nlb2dndXctd2NpeGNuVDc0MXlaUzhvQUR6dUZXTWN3WDNSMDd2UTRtekJ6dnZlSU1uZTJxVmQxWkcwUU1kcy1LUHVKSERtSmhrVEdyeEVJRGJ1azd5Q3YwQmhWTS1hUFZjUHVDZ0wwaWMya25RWnVYXzkxbFNuNUZfTXFIckpXblpBWDdEcVJJUnNqYUVjS2E5TC1RRkx2S2otZjl4bFpmY1RyWnVfX1ZHMUdSYTc0cUF4REFuN0IxVEZueDZlZlZKYTF4ZElyLTZGMw?oc=5",
-    "resumo": "Recreio (MG): seleção para Monitor Escolar e Motorista; inscrições de 10 a 16/12&nbsp;&nbsp;Meu Preparatório | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Recreio",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Em Visconde do Rio Branco, visconde do Rio Branco se destaca na geração de empregos com 1.000 novas vagas -",
-    "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQbmhfdFZIZllLU3JBM2Y1SG1GSS1hWTQ3MGpCUDRvLThad1pQa1p1Xzc2cFROd2ZBaUJqeWZuekoxWElkM0FEWTUtdU1Ba3pDNHlHckhWVk10aWVNSHNJN1I2eVpzME9fUkpodEFlZFNiQlQ5eHR0UnhSMzNtN1RwUU5nUW85NE5PV1g4bUhYaElmd0p3MW1TLUFLOFh0S0VJdlZRWU9QaG5QSlViY0tNT05lNnBnQjRqOXItUjR1OENhN0lfTUV4X0toVjlBQWo2dXd3T0dOQ3ZzSV9GQnBuTjkwb29JLTN3c2V6alI2cURzNXFjTWp1VHBpYmtWSW1SZGJyUXVsX0RBbHdlZ3kxTzNJVFRfNTBlTVpyT1RaRjhOS2o00gGzAkFVX3lxTE1XWGp6X2MxeU5jaldtbG1yTGIwZnFUQWxla0tiR0NBb3M4YjlCYkwxS1JEc29rOWtyelU3YU15TzlWTlBOWXo1aTNMbXItaTBxaWhRdEhibjFmSkVuMVE4dHdxOXlNY1FMRVJ2aVZXSU9HdkFOaTduYm9TSWVoSVNxQ2FDOG85VHJmb2g3WEEyd0ZkMk5GaXJWem9sYzdXclhOWTBlZ1hRbjJCYy1VWFBCLTh5VGc4VEZPNHcwdWpzd2Q4Z2lGamRXemtyMW9fQVV2M2QxMWtRdE9qaXJoend3WjB1OUpmRTVCSGZZcGFQRU5YTkVJVzdVNWE3XzZFdTR2X3RMUTBySFJpWjZXV1VPQjN6bFNucUtPNVJ4MTUzcEhXVWppTGRPVFl6NTdRQWtUcXM?oc=5",
-    "resumo": "Visconde do Rio Branco se destaca na geração de empregos com 1.000 novas vagas&nbsp;&nbsp;G1 | Fonte original: Vagas",
-    "fonte": "Vagas",
-    "cidade": "Visconde do Rio Branco",
-    "categoria": "Vagas"
-  },
-  {
-    "titulo": "Zona da Mata - Pirapetinga: pirapetinga (MG): Lula é o mais votado no segundo turno - Congresso em Foco",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSHY4RENVQVBiTHN2RmxINVJ2RGZQRVhIQ250aFMtTzN0eVRCb3lQRDNVeHM4b0M4UmJKSTRZY3ZhRk1NX3Bfc05HTk51WDR1aExheGJpTkdOYlNnTm40VGNBMkFFZWZOQ0N2dk01Qk1ZZkItbC1HQ1pxdTRQYTh3UjFHTnlxVHN6OHJzUUhCMnNIZGxDSlRjZ0JkWTQxQXpU?oc=5",
-    "resumo": "Pirapetinga (MG): Lula é o mais votado no segundo turno&nbsp;&nbsp;Congresso em Foco | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Pirapetinga",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Atualização em São João Nepomuceno: programa Mulheres Mil: IF Sudeste MG abre inscrições para cursos gratuitos em São Jo",
-    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPY3VScnoyNkN3WXFDNFJZRlpGLVBkYW9pOURIMTFxYzlRUURyb3JYWm94WHEtRXRtaVJSbWRmNFMybF9QOFJIdFdhOVNwTS0yVjZtSnhnQnRINVBXTFR0QmtfT0pYSXE3Ni1qcXAtN0xvbmhEOUQ3VjFNWkdYV0d6c2g1SjNtZHZEc0hROVY4NzM2UnVLd1d4LWhvM2o0WWZBTFJ6aW1UZlo0bVBiSGhYWk53YTdLWHJoWFNFcEdSRVhZWDV2UHZsTktIX1JEcXpjbXBJdXN4SlZoOUFGUUpTblVCVUppZVU?oc=5",
-    "resumo": "Programa Mulheres Mil: IF Sudeste MG abre inscrições para cursos gratuitos em São João Nepomuceno&nbsp;&nbsp;IF Sudeste MG | Fonte original: Vagas",
-    "fonte": "Vagas",
-    "cidade": "São João Nepomuceno",
-    "categoria": "Vagas"
-  },
-  {
-    "titulo": "Resultado das eleições 2026 em Astolfo Dutra (MG): como foi a votação no 1º turno -",
-    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQQlhmak1kRVRQSVNYeWVwdVlJM2szakR0X0gtSjFsRVV6WnN5djFlWVFRNzlVOGtKNVNiUmQ4WHJiaVR1U2xlZV9CbU1BREl5c09NLU5sdUctOVlwSjk4RW10T0FOd0dxTnc2VmcwWlA1S0NpUjBTb1k3MmVNLUlSLWZWUTI3ZDhzSXk5SkJoUmY0OXFwMHRfenkzOVVqTUo3UlZZa0h4cFAzQlFndTBmRzA5a2YxbHJ5c3hMSHpNenV0TnA1SWR1OUVSNlp5QjA1SmNsOVFqcFVFYXo2a1ljQ3ZJLU9ISVlfZWfSAfgBQVVfeXFMTVVMeVRScl8yWXhfMVN0Wl9XekhLUmI5X1JnbXJYY2dSSjNsZWVHT1MwSU5BM0l4bUMtRVFkNENHYTVEX2FYOHBPNS1YX2Z6OVNyOUpBcURvM3dCeEdtbER1LVQ5X2JnZjBBa3pwdUhJclN6NTJFblFnV3ozUDMzN1dxMWxBZjE1LTlwX0VFQVYwVFVIdnl1R29Dek9ZeXQ4UHJueWhKc2g3eG9zQ0xIdjFJNmlHQWkxSkhZVm9VWS1pRE56aUN5VXBsbUs3dVBFcmNvSjVOXzZwakRQTU9rU0pfRVhWc2h0RVd5aWVpTDAweklYUGZlSkk?oc=5",
-    "resumo": "Resultado das eleições 2026 em Astolfo Dutra (MG): como foi a votação no 1º turno&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Astolfo Dutra",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Núcleo de Direito do campus Rio Pomba promove o evento \"Direito na Praça\" - IF Sudeste MG",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSWUyMk9zVl9yQVFFVzJGeE05OVFfRkNSaVN5TEFybENhc19YOVE5NEJtQ3dQZ2xDM2xmSUhrZ25hclduWkY5WW02eTZvYXpXWFNZNHdvWUdLcm1PRUo0RVBPZmNTN2d5LUNMQjAtMW5OS2VmNmRrSmFlQW9FUmxTQ09feVJ4cktuem92bFprOFY3aHBQLUpLdzl3OFZIMUhQR2Y2R3BsbHJ0ZUp5NU5JUFJuOGpzRmZ4QXVVdA?oc=5",
-    "resumo": "Núcleo de Direito do campus Rio Pomba promove o evento \"Direito na Praça\"&nbsp;&nbsp;IF Sudeste MG | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Rio Pomba",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Atualização em Tocantins: lula ganha em Tocantins (MG); confira como a cidade votou - Congresso em Foco",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUFpPUkVWZi00TEoyU1dBQVRhSU9tSERvVFBWWFo4YW5TZkVndGNqamRZOG5ndk0wblc0WVlCS1hmMXJ2Y084dkpiRUgybkpJX3lVRlVFdWk3ZS1BVXRQUUtsMnJ2SWEwN3l2ODJRWGd3Y3oyR2hKZFkyV1pIcEZ0bVF1c05QTnhWellIZmJ3bzJZVjJ2VVJLWkdlLU41VTQ?oc=5",
-    "resumo": "Lula ganha em Tocantins (MG); veja como a cidade votou&nbsp;&nbsp;Congresso em Foco | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Tocantins",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Em Ubá, eleições 2026: quem foi mais votado em Ubá (MG) no 1º turno - O GLOBO",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOM0t3WEQyeFhkbTFnVmhUMFRGWEEzalJEQmN0Qm9kZ0FTZzU4V2hINFdrNFFIZnpmQnpBZmk3VXdHV2Fxb09iaGZUZFpGamhlaUNBR19CUlg2bzlQVC03ckplNmQyODVucXB6VzFIZ05TQWhHeGRPZHZlZ0NVNzlNMjdVeG84U3NGSFdib19VMjJPVVVoQ0J0bXBfVVYwWXE2c0dvMUd6SlJ2dWdoSmowYldEbFdBN19IbUgxVmVYTHdmcExQemJv0gHWAUFVX3lxTE8wUFJCSWJrSjBSZ2k0OWl4dk8wQ1BpNzY1QzlpLUltcHptbzNDR2xSLTg3MEx6TDFVSU1Ubi1YM3A5N3d6NVZubl9KTnYtZGVpNGdrMER0SWVkYWRXU0xjTEtvZTFEU3pBQVZXalJENGM1LXpNeHU3QU9VQWgyMzRiSEdkNXhxcFlzRlpzbFNFTGhuNDNKOTZKRmZ5SEEtZkJ2TjE1NDlzdXNwaVhGR1JsZjBqY2R1UHVYeDJ0bVJycTVMSUJTclRaMWZSLXBWNlpJM1kwNWc?oc=5",
-    "resumo": "Eleições 2026: quem foi mais votado em Ubá (MG) no 1º turno&nbsp;&nbsp;O GLOBO | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Ubá",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Chuvas: maioria dos alagamentos já escoou em Juiz de Fora e equipes da PJF seguem mobilizadas - Prefeitura de Juiz de Fo",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAwc0hQbF9rMUhfc1BzWTlrcUNsZ1NJMVZlT1ZBX1preThFZEdrNmRUN29pNzA1SDZGOHFSUk1wdW9iMjRBb2xDS1JscGZBWVVUeDEzN0dZUjhXZmZTVW45dkc3VXBqSXJXVC1DeEhlYXMtamJvOTh2SWplMA?oc=5",
-    "resumo": "Chuvas: maioria dos alagamentos já escoou em Juiz de Fora e equipes da PJF seguem mobilizadas&nbsp;&nbsp;Prefeitura de Juiz de Fora (PJF) | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Juiz de Fora",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Em Além Paraíba, processo Seletivo Prefeitura de Além Paraíba-MG 2024 - Ache Concursos",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVHM2QVU1d056OUMya0ZoMjVBVnJTWWJIT2EyUElfTE1Sbm80QXVvSjBLekllOXF6TWNJNmlHVFhGZkt1dkVHaF9ndkVBTjRETThsRHpuempBbkFKSWpnaXJaSkNTQ3lidHA1ZzU0dHIxenZTaEY3aDlWU0pwam9USmotUTNZZkhjemJUczQxMjlueFc5SDBFUG41azNyTldJWVZUMEptXzJWYTFtSWFFZXlzN3Y?oc=5",
-    "resumo": "Processo Seletivo Prefeitura de Além Paraíba-MG 2024&nbsp;&nbsp;Ache Concursos | Fonte original: Vagas",
-    "fonte": "Vagas",
-    "cidade": "Além Paraíba",
-    "categoria": "Vagas"
-  },
-  {
-    "titulo": "Visconde do Rio Branco (MG): siga resultado da apuração do 2º turno para presidente na cidade - UOL Notícias",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQczV5bjVsLVlacVlzajNDRWY4d2U0SWYtbFVpb210TUJkc1R0dTRKTUVVT0lOSkliQjhzMjFBbGs3X1NOREVxYkxnWW5sOGlYVk1QVWhHWlc3M1RSN283d2dGVUJiTlRPcU5xNkNlZVFzZkNGY0lXbWRZRElXTl9pWjdFS3k2R3FMMTRXTDk5czl1aXJvUHAwYTBoa21JV0hZYzA0dlRGSVJDNjZsOERrcg?oc=5",
-    "resumo": "Visconde do Rio Branco (MG): siga resultado da apuração do 2º turno para presidente na cidade&nbsp;&nbsp;UOL Notícias | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Visconde do Rio Branco",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "VÍDEO: Portal cai durante temporal e interdita acesso à cidade em Minas -",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQblliSjg5Uml3dTlNcXpoM0ktQzI4UTFscXRvYjJOaW5HZDVnbGxuUWtCSFYzWkc0aWFzXzZQRWRaclVfZ0lkWGt2dnZkR3l5QW9kYmRfZlZuWG5HOEYtdUdZYXUydkVsQl9sVkVUVFNlNjBPZU9WbGNUY3VaTGxYb0Ftb0JNRHhSY1dpYVp6ZkFoYy1KZ2F2eC13aEZQZ0xKbDVHc3Z6ZVVpOHhqaVhvRERCSTl0YnduTW9RRFpQOXBpeVY2VFZVbE40OVbSAdsBQVVfeXFMTk51cEJVZnloZDQwNEdoRmxrN1BfWU5zQWtaUDVXSFdPZzNWY1d5LUI1dnplS0Y1ODdIbHgwajl0NWd0bExjaXVMaXUxN1JfakxBMVdVU2dFaGE1X0dFWmxrMWJieWQ3NGw4dnRRUkhmeTBSQWluTU43bGwwX244a01wWGktWUFGMFhqUk4yZk5pVHNkdm04eWk0c0FuMGdNUFUyOEtSRE5YWUd1c0h5N1Rvd3loX0NTUG5VN3BDSF9TQWhqVjY0YlJST1Z0d25vakpmWEFlcnhKT0Fv?oc=5",
-    "resumo": "VÍDEO: Portal cai durante temporal e interdita acesso à cidade em Minas&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Rodeiro",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "DMAES Ponte Nova MG abre processo seletivo com 1 vaga para operador de estação - Qconcursos Folha Dirigida",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOEx3OXVOVUNOVjJyWG9JY0YwVk51U2JudDNheTlGbGZMWkdXeTJzM1h1YkExNUFYblIwLXdxTWM0WExzWTZLREJMbVUxQTNuWTFDTVJrUlZpaHlMZTBKN2tPSzhydlBVSV95M2xUekZJMTlUTmRPbEtMZlgwUm9pZlNBZDVDb1lkaDNwSS1nMTB4Z280ZF9CQkZ5VEVLTnV6cjVEZE5udmpleXNxUWc?oc=5",
-    "resumo": "DMAES Ponte Nova MG abre processo seletivo com 1 vaga para operador de estação&nbsp;&nbsp;Qconcursos Folha Dirigida | Fonte original: Vagas",
-    "fonte": "Vagas",
-    "cidade": "Ponte Nova",
-    "categoria": "Vagas"
-  },
-  {
-    "titulo": "Concurso Secretaria de Saúde de Muriaé (MG) - Monster Concursos",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOUVWVVJLeGRjMUN0THp4VHJlWEJfZmVOUi0tS19faDBoaGI4a09KMV9yZklYZVVHSi1vc21ibHBtS0RkaTFlaXh4Q2xxWF9EVDFEdWRLUUIxNVhzSEZnZ2JNcENaUW9rcXVPaTRic0swMWxrSkJWREt0cDFrbGpxTnNERHoxSXNudnQyeEpPR00?oc=5",
-    "resumo": "Concurso Secretaria de Saúde de Muriaé (MG)&nbsp;&nbsp;Monster Concursos | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Muriaé",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Zona da Mata - Laranjal: resultado das eleições 2026 em Laranjal (MG): como foi a votação no 1º turno -",
-    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQckYzZVZpNUQ1MWNzM2xwZENiQlFseG5xMDYwZWJVVUNxekpobUFZNnNrQU5FZmdtV3k3NVNzMjNqRGljRjRoUVBCcUpjNjctcmFhcXFMUjhzRWc3UTJDRVZQeU94aGFlUnlvdnNYNUhhRGk0ZjYtVnVIQS1IbVpsUjJLM0ljZFozdXFaU19lakh5RnV5Rmxycm9IVmd0bUpERGFINmdrbmVwdDFNTDVoVnctbm8xdVVxMnVYUEdtVHJCdVJKTFctU0dOdVV5dGU2aElBalVLTXFwR1I5WVJKREtBSdIB8gFBVV95cUxNUmJzTDVhcTdoRXJnUEFKclI5SEQ2bnlaVS10RHJRaE9nejFfQ050YlVEMGJmeTBfNjAtbjFvaFRpMkxfa3B3eFFlLTlmZkwyRll2UXpiVG52Wm1kV3FaamVlWEdxRWNEcnVwSHdNaXBDdWRlSHVuQlczbFB2VHNqOElnZEh2all6c2Q4U19fU01aR2VwaTBzaVRWZC1GN0xYVU5QRGw3dFhFVjB5UXdPT1lFSVh3ZVo2bWhZbFlkNDY4d0ltRi12elVkRHZIWnpfNzJzR0EzSXpYQlJKUzhMOEhjblFrY3V1cEkteUg2amE3QQ?oc=5",
-    "resumo": "Resultado das eleições 2026 em Laranjal (MG): como foi a votação no 1º turno&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Laranjal",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Em Leopoldina, prefeitura de Leopoldina - MG divulga edital de processo seletivo para Médico ESF - PCI Concursos",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVzdyemNGbFN2M3U1Y2VEdlpGR0NMTHZsQkc1b0VHZXdqcnRjdG91Si1pektjZHljOTJLVVVlOFFFYjA0Nmo5WjhWb2kxMTFCUzdlRDBybzEzSjI5S3ZNVE0tZGlGZlRmOEg3YWJuNC0tbDlCcDBIVWZyXzhialFsLUlLM0NsLTNFRmxCRm8ycDJqazRPNXVjUmJKcjNLUUFhM3lBcVR6VXlTazNkTFM5MHdWcm9YNnhXUUZGZw?oc=5",
-    "resumo": "Prefeitura de Leopoldina - MG divulga edital de processo seletivo para Médico ESF&nbsp;&nbsp;PCI Concursos | Fonte original: Vagas",
-    "fonte": "Vagas",
-    "cidade": "Leopoldina",
-    "categoria": "Vagas"
-  },
-  {
-    "titulo": "Atualização em Miraí: mPMG denuncia prefeito de Miraí por 157 contratações temporárias irregulares - RCWTV",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNampNbFoxZmd1S1EweUdSVk9aMlUtYXZ3Q1lBaFVuTmlPM201aFhMRjZ3cllkajRCOTZ2T2VMVTYyalVSMVpnRGxrUGxMcHd2TlROeEllbEh2ZGExX2xsU3djZTFyczRKUG1TVHRJemtNR3Y1NmhidVhtT1BBYnZkSlhJeG1QcVRtckdyYnJoQ3pfVUlfNXZ0dnFJZmgxZ3ZSMHJDQkNSZXdWMUpDN3c?oc=5",
-    "resumo": "MPMG denuncia prefeito de Miraí por 157 contratações temporárias irregulares&nbsp;&nbsp;RCWTV | Fonte original: Vagas",
-    "fonte": "Vagas",
-    "cidade": "Miraí",
-    "categoria": "Vagas"
-  },
-  {
-    "titulo": "Pif Paf oferece vagas de estágio em Belo Horizonte e outras cidades de Minas - Diário do Comércio",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9NWmhoMnRWa0dXN0NxYVNySnRfRFR2ZVo1a3poc01TdmlEaHBrNWZtQmR6WDU2SlZ3RW9QVW1FYkJVX0RQVDlrY2lvbVEwRWJTWkRFeVZxZTBBWU80elhvclZKMEdzUHo2Y3ppTElmYzRKYUhS?oc=5",
-    "resumo": "Pif Paf oferece vagas de estágio em Belo Horizonte e outras cidades de Minas&nbsp;&nbsp;Diário do Comércio | Fonte original: Vagas",
-    "fonte": "Vagas",
-    "cidade": "Visconde do Rio Branco",
-    "categoria": "Vagas"
-  },
-  {
-    "titulo": "Astolfo Dutra: processo seletivo Prefeitura de Astolfo Dutra MG tem 1 vaga para técnico em enfermagem - Qconcursos Folha",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSUpjZVp0YmFPZ2tsdlR1a3JKdUdrVm95aE9OUEYxb1dRLXMtQ1JtUXFaLWV1eTkxQlNqMzc1Z0p1SVdfWDJvdXNITnpEcHdXdHRGbWpqQXBwOFEyaTAzc2FGT1R5NnpWbjJKakxWYTV3QjRpVlYyZ3lsVFV3VF8zRFZTYUducDI3WTNmck5aWVZVXzBDTDUtQnNRelBwWWdfWWVqa2ZVaUQ2VVo3cVg4TTFfalNlaXVK?oc=5",
-    "resumo": "Processo seletivo Prefeitura de Astolfo Dutra MG tem 1 vaga para técnico em enfermagem&nbsp;&nbsp;Qconcursos Folha Dirigida | Fonte original: Vagas",
-    "fonte": "Vagas",
-    "cidade": "Astolfo Dutra",
-    "categoria": "Vagas"
-  },
-  {
-    "titulo": "Atualização em Ubá: preço da gasolina em Ubá (MG) tem alta; veja agora valor - UOL Economia",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNb2U0a3F0NDRUUk9jaWdJQTFkT0M3RTJ2Vlg5ZVF2S21haW9zZ0Ryd09lTzQ4NVJpcWN5bDBkVkRPTHNLZVJ0dXZuS3BvbTl0eWJDZURid2twcS1nY3JWeXdaOGhmU3F5ekxUSkhBclZhb1F0MzZ6akxTSlNtVGNheXVfWUd1LVdGVWIyczY0bDFJXy1kRkVPbzN6QUdadDZYUXZxbHlXNERSVy1DNVFvNA?oc=5",
-    "resumo": "Preço da gasolina em Ubá (MG) tem alta; confira valor&nbsp;&nbsp;UOL Economia | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Ubá",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Chuva forte provoca alagamentos e deslizamentos em Juiz de Fora (MG) - CNN Brasil",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVENabXR2WDJINjh0OUt0R28yem96Ukd3WnNkdlhUVEY5VDhHaFlicWlWbXFfa3lGZ2JvdjFDeUczZXJfMVlBc0VsNzVIVTkxbHVnS1dOTVdGWFdpVE1FMTc5VUg0TkJMLXNOamN5Z1lYd3JBOXVxSFZzTmZqTG1pYThCLTJMV2VMSGZiTU93a0RGSG93QzZUTnZiREZjb2QzYmRidzFaaFJzN1F2N2pUa2N3SU5fV1E?oc=5",
-    "resumo": "Chuva forte provoca alagamentos e deslizamentos em Juiz de Fora (MG)&nbsp;&nbsp;CNN Brasil | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Juiz de Fora",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Lula ganha em Itamarati de Minas (MG); confira como a cidade votou - Congresso em Foco",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMTdONTZPb1M5RG9YbGRkR1NvdkgtYUhCYmNxVmhfNmxxbndzeWZrUVNWYXc0SC1FQ3VfdjhITS1VbmpyMGJRZEtnOTNtSWJseXJOOE9fTzNfWk1xTVQ5YjRMamdWNW9MWC1jM0NNb21DalFrZ2tBWWFDaGVUbnp5MlpuTEM4WmpNaFVPc1h3UENHVHYtUmVoYTg3LTdkMmVjUk5RT1ZqdzJFYkhZdXVz?oc=5",
-    "resumo": "Lula ganha em Itamarati de Minas (MG); veja como a cidade votou&nbsp;&nbsp;Congresso em Foco | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Itamarati de Minas",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Aprovada antecipação de R$ 6,5 bilhões em crédito a exportadores",
-    "link": "https://www12.senado.leg.br/noticias/materias/2026/12/02/aprovada-antecipacao-de-r-6-5-bilhoes-em-credito-a-exportadores",
-    "resumo": "Empresas exportadoras e seus fornecedores, afetados pelas barreiras comerciais dos Estados Unidos, terão acesso mais rápido a R$ 6,49 bilhões em financiamentos. O Senado aprovou ne | Fonte original: Senado Federal",
-    "fonte": "Senado Federal",
-    "cidade": "Brasília",
-    "categoria": "Brasil"
-  },
-  {
-    "titulo": "Zona da Mata - Palma: pF faz operação contra compra de votos com cestas básicas e gasolina em MG - Metrópoles",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORmVNMENRZmNJeTIwVkhiM3kzWFBRWkRQdmE5Zmt4YmtROVlpU05oQ3FEZWkwNDY2Z0Z5YmRVeG5TNnJnVlJmYzdUOHoxc3gxaVQ4QzllS2dlQ1V0eVdtSEJMT2lIcFd5cDFFcG1qeXJLRTlwcTU0aUNsUHpUY19LU093aEtVY1BMMGhlY1JqTDdBU0hXMHdoSFpILVJIanI4QWJybGxJN3preEpNYnFGN3JMTnBVT2J6NkNjWWRlXzgyamNO?oc=5",
-    "resumo": "PF faz operação contra compra de votos com cestas básicas e gasolina em MG&nbsp;&nbsp;Metrópoles | Fonte original: Zona da Mata",
+    "titulo": "Atualização em Palma: resultado das eleições 2026 em Palma (MG): como foi a votação no 1º turno -",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNc2xWd1A2WTEwMnZ3ZU5JSmF0YjhWX0hlOHVrLXByR09fdGFkSkRtVGFUU0NpNXMzTVZJeHAwWjJuejlxaWh0TkF3bE1RUnJLZmRPSzdfNnBCOXA3RDh5QmJzTFpSa1FRbUg5cllMTDM4SjIxNko1UDBQajZBclF0VUhnalZxMFh2N0NaR09TNFFpY1FiY2l2a3FHNVJ3cUd2eGh2d3g1QmtvMElNY0x3ZWZWSXdBbVhoYXNwQUstb1U0eURISjBkTFhiX081aEZCdGlNaVJCNFdzQUpGYm9B0gHuAUFVX3lxTFBoRXNfZnNuenZncmdGeWhQMUtmVDRXTkhLbHNfYV84Z2hmdTNtdndSaGxMdDZhYTYwN1d2Z0RPdGdCUk8zQVRFTWlzU0RzN1ZqY2pJOTdyeGNhVTFMdXNMVThGVks2QXhkYVo2TDZad0UyWlBjajRCTWRrNmlsbThwbGp1TDBuQ0JEaHI2QU9ER2pSY1ZqdkRKWlJTbnE5em5hdkhfYmo2Ym52MXh4WFlhTkhMM01NejZlbmktUVFwcFJhVC1NVFpEZllBVW9OS1NFUi10RGQ4Z1VXdjI0NVNqWnBaa0RvRUl4eDFzRmc?oc=5",
+    "resumo": "Resultado das eleições 2026 em Palma (MG): como foi a votação no 1º turno&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
     "fonte": "Zona da Mata",
     "cidade": "Palma",
     "categoria": "Zona da Mata"
   },
   {
-    "titulo": "Zona da Mata - Tocantins: tocantins (MG): siga resultado da apuração do 2º turno para presidente na cidade - UOL Notícia",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMlh0TkM2aDFpS21abVM4WE9wSGxSTjNoLV9xUTl6b2Z5NG02M05aaUdCc2hEUWtySWNZZmMxOWpYZmZrWGNpX0lrZ0UxRmJMRDZMaWR1MF9KSlBTbVpPZ3BqMy1uZ2hQaGhkeU0wNEprMUNjWUhEZWJBLWRZeFBJZ3pZZk9NdXJ6WmZReG14S1RQUGR6VjdNN2RjbE9VNVE?oc=5",
-    "resumo": "Tocantins (MG): siga resultado da apuração do 2º turno para presidente na cidade&nbsp;&nbsp;UOL Notícias | Fonte original: Zona da Mata",
+    "titulo": "Resultado das eleições 2026 em Manhuaçu (MG): como foi a votação no 1º turno -",
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPLUFOUUhyUWxiZjBvUnVMVWRvMS1Yc25NR3E2NGpXVUpoZXNnam4xalk5Z3JxZlFWVHpVOGU1M1N5TFF1aWZiWGVXeml2OWVsR250T3JGWGFYTDBmaWMyVzdYNEs3QnVQRW93M2lxQzcwTVhPemhQWlFNX1hiTjZWRjhWYTQxWlc5TEhkakVCSm0wLVl5anRPWTUzVzFPWHJXVmRySkNXZlFTVkZIWDF5Q1FpdEtZdEx1Qnd1bmNlbl9Rakc1QjFNSm5FLVF1QTdVYVdfcHJtc0NFYnVxUGNySS15a9IB8gFBVV95cUxPT2NKLTEtUk1rdEZMOEYzWlRUa1pnRlA4TUdLOWtNM3pIbk9PRC1Nd181Q183d2g3M2U1ZG5hWWhTX1gwT0I5amkyaXptR1JTZUk0MDRoSm8yLUxjZ0tXWFRuWEtwSEotVnZ6a0VaVzhIeWpZUXY3b3ItU1BfNHBhZllxV2drOXBLYXd2TWxjWG5nVlpuSWlNZktjdnV0alVNeDZXN2tILW9xWERpZk5oQXVMQWhCSE4wYlVjLWVQMDV2Q2R4dDh2Z0lFUkcxcmVWZFotME9QOXZ4ZEhKRWR5NE5kVHdleTFYcGJ0Q1REUGxrQQ?oc=5",
+    "resumo": "Resultado das eleições 2026 em Manhuaçu (MG): como foi a votação no 1º turno&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Manhuaçu",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Atualização em Brasília: vídeo: Aprovada inclusão do Fundo do DF na Constituição",
+    "link": "https://www12.senado.leg.br/noticias/videos/2026/12/aprovada-inclusao-do-fundo-do-df-na-constituicao",
+    "resumo": "Senadores aprovaram, nesta quarta-feira (2), proposta de emenda à Constituição que inscreve expressamente o Fundo Constitucional do Distrito Federal no texto constitucional, hoje r | Fonte original: Senado Federal",
+    "fonte": "Senado Federal",
+    "cidade": "Brasília",
+    "categoria": "Brasil"
+  },
+  {
+    "titulo": "Em Manhuaçu, campus Manhuaçu abre inscrições para Processo Seletivo 2027/1 com cursos técnicos, graduação e pós-graduaçã",
+    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPblJYVWtwUE0xc01ob0lrelFJVjhoVE9TajlHYnBVSjdMTVJMX0llZjVzU2poY1lwMEJ1YjVTTUFiTVNmZnFkSHZ4NGlYYkdQbWtkU0pmTFN2QzFHOUpZWEJXQ3JfM0JfUHdfSVFLRlkxeklnWllBV3l1UmN5dVF2bW1xYUZYM0I3U0lCR1B4SXd3c3BNbDZaUmJUby1FVkNYM3ByM2dYZ05iOHUxT2g3c1MyQWdXN1dxU0xDOUFvaGkyVGU4OHJESV9lRlRsLXg2aHhOM1VXMVRYMzdJWDFqcjFEeUd5cUZLZXU2aA?oc=5",
+    "resumo": "Campus Manhuaçu abre inscrições para Processo Seletivo 2027/1 com cursos técnicos, graduação e pós-graduação&nbsp;&nbsp;IF Sudeste MG | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Manhuaçu",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Crianças participam de ação natalina em Visconde do Rio Branco - Portal TJMG",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeWhFNlAxWXptZ2FRaWo0NnVmWDlLTzd0azM3QUdKYWJGSGxZNm9fc29mMTdqZmlRaGt1RWhsV0N5Z3ZGWlliZkZ3Rm9tcm9VLW03VzhJbW55T2RWcWozeVZfaXhaQUZuMzI3NzhOdFBSaFp5WW9oem5HQXhKand2bVJEdWlleXZUVko4dnY0VnJuLVVhaGdjalBzZUs0d0k1N09hUVp5eU11aC1IVWlfVw?oc=5",
+    "resumo": "Crianças participam de ação natalina em Visconde do Rio Branco&nbsp;&nbsp;Portal TJMG | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Visconde do Rio Branco",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Em Viçosa, viçosa abre seleção para 129 vagas de emprego; confira como se inscrever -",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaG40NzFOaS0tZk0wbllCdy1ZeGN3cTBJR3JVVGFWcHdadko5eW1aMGJpWXJubUJ4T0gxbnVjQzA1endvbnlVdklPcDR4djdLSlptUGJlbDh0dVBSRHR0dURjZkMwYl9HTnRPdll4Tl9ETVduc3Z4SlpKWE9PSkFxa3REUGVrekhub2lTb3YwUHJULTdTSFF5RkRSRURuZ0dGRmgwdlU3dmtidnA2dnROZHFDczMzU2JBNmIw0gHKAUFVX3lxTE1DTXlpaXYzVTJVZWRDQ1RBNnB3blFVcXdMZkVyR0hKbVZKN3lxQ2EtQlhCdU1xM0p2Y01iOEtjQWg0TnFOZExfMlhkTGdxS0RtSWEzVDVheWJJWlRUVnpiSWF2cjBGdHZmQ3BiWTgtMmJnbmlmcEZaWW0wRUYwN0lRUVV2dTctelcxTzdTUC1KM0NhamNxeThCcU5EajVNTGQ2MHc0cXdVbk1NS08xaldISzZPaWE3bk13alVicm1IMFhXcHRWRWVrZEE?oc=5",
+    "resumo": "Viçosa abre seleção para 129 vagas de emprego; veja como se inscrever&nbsp;&nbsp;G1 | Fonte original: Vagas",
+    "fonte": "Vagas",
+    "cidade": "Viçosa",
+    "categoria": "Vagas"
+  },
+  {
+    "titulo": "Lula ganha em Tocantins (MG); confira como a cidade votou - Congresso em Foco",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUFpPUkVWZi00TEoyU1dBQVRhSU9tSERvVFBWWFo4YW5TZkVndGNqamRZOG5ndk0wblc0WVlCS1hmMXJ2Y084dkpiRUgybkpJX3lVRlVFdWk3ZS1BVXRQUUtsMnJ2SWEwN3l2ODJRWGd3Y3oyR2hKZFkyV1pIcEZ0bVF1c05QTnhWellIZmJ3bzJZVjJ2VVJLWkdlLU41VTQ?oc=5",
+    "resumo": "Lula ganha em Tocantins (MG); veja como a cidade votou&nbsp;&nbsp;Congresso em Foco | Fonte original: Zona da Mata",
     "fonte": "Zona da Mata",
     "cidade": "Tocantins",
     "categoria": "Zona da Mata"
@@ -344,235 +64,11 @@
     "categoria": "Vagas"
   },
   {
-    "titulo": "Brasília: senado aprova crédito de R$ 925 milhões para enfrentar impactos do El Niño",
-    "link": "https://www12.senado.leg.br/noticias/materias/2026/12/02/senado-aprova-credito-de-r-925-milhoes-para-enfrentar-impactos-do-el-nino",
-    "resumo": "O Plenário do Senado aprovou nesta quarta-feira (2) a medida provisória que abre crédito extraordinário de R$ 925 milhões para ações de abastecimento e segurança alimentar destinad | Fonte original: Senado Federal",
-    "fonte": "Senado Federal",
-    "cidade": "Brasília",
-    "categoria": "Brasil"
-  },
-  {
-    "titulo": "Zona da Mata - Pirapetinga: resultado das eleições 2026 em Pirapetinga (MG): como foi a votação no 1º turno -",
-    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQOWZ2MjRuYm1faXNHRExUcjA1M0dWNl8xeEpiVUwwOGxoNEluWGEyRXg0X3hnRmhZV2tUbkc1TUUwUVZfQkRfeUdpem1GSE0tTWlpQ3JIMm1HemJzTzFGME5KcXJyZ1Nic3hCazRpLXNhb1d1OEtCZUJqOTNmTDBBVzVwMnZmYjFTdXJLeldMQXFZN2VEbUhEVTVoQjh3X3gzODFFOUZzZVdGMmxRV0hETlFkLU93bEhlOTVhYm10bDdMY2lodnJjMzl1SkcxZG9tXzFCVDFIUFl4MVlZN0hkNXRIMG9FejDSAfYBQVVfeXFMTXZLa0JDZ2IwcjNEYXZoUmpZV0NtelY2X2pjUmxPM3czT1JkRzNoNG0wTEFGcDQ3ck1EUUVDVkJmbktnT2Jfamx1RTJhYTVKaW43YldXYU13bmw0eXdwbEZJajBtb0QxR25FTXVoUTdNdzhqeTdtbUJGY3BRbVdCXzQ4R3BOdmltUWhRcVhSR2hMT2pURHVfekxMZWtEQnByMS1DSmdLcVNtZl9wSUFuYjhhNkxVdGNMWGxQNDZHbUlrU0lLSGFUdkt2U1FJMVZzb2NId2hYNkVob3E3eHlrT1c1cVZXUGUyU010WlJBeHdQTDhiVV9n?oc=5",
-    "resumo": "Resultado das eleições 2026 em Pirapetinga (MG): como foi a votação no 1º turno&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Pirapetinga",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Processo seletivo CISLESTE Muriaé MG abre 1 vaga para motorista - Qconcursos Folha Dirigida",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOHhxZS1XMHVhYlF5ckRISXF1WVJJNEdyeTg2TXBqWmZNZjgwcmdILXJxejVKdEhhUHNnMUV1cTFkWklLd2cya0NHUTV5dFo4a0VLVmJHX0laYTF1TlIyWjJya3B1UDVVM0FFdXo3MC1kM3A5eTF4ZXlGNTZVVGM3NnY3TUJoOXlwa3hkQkNVb3BPdGJfbFUyV093?oc=5",
-    "resumo": "Processo seletivo CISLESTE Muriaé MG abre 1 vaga para motorista&nbsp;&nbsp;Qconcursos Folha Dirigida | Fonte original: Vagas",
-    "fonte": "Vagas",
-    "cidade": "Muriaé",
-    "categoria": "Vagas"
-  },
-  {
-    "titulo": "Prefeitura de Laranjal MG abre processo seletivo para dentista com 1 vaga - Qconcursos Folha Dirigida",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQM3d4QUZlUHFHRkdRc0l3ZFBDV1pvTjZRNDR1MTlZWFFBb2I0alBlenRJNm13TFI2blhTaGNIT2dqZFlQbXJyNk52bHdPZV93U29SMFBsWmY2eTdlUFBLcEhWeFphV3d1aGg5bmprYlZCWEZCcDlRV1FGdVAwOXhhVE8tNFpKQjFyQmVMWVRzekJSbmo2bFNxLWhKNTNKVDV3OUhRUE93TQ?oc=5",
-    "resumo": "Prefeitura de Laranjal MG abre processo seletivo para dentista com 1 vaga&nbsp;&nbsp;Qconcursos Folha Dirigida | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Laranjal",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Argirita: argirita (MG) escolhe Lula para presidente no segundo turno - Congresso em Foco",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMmhfLUdRaUYwMjQwemhvbWZmajV5X09FdVpTVmZsZlk5SGkxMkxOZjczajRBTkEyRnphcUhDTGtIUzdYc3ppTkhRbE1JbzFKLVFIVmI0NUFpbUp0NGdraXNBYjdLR2FqdTNlbGFxQmp0a3NDQTZVSmtrX2VxLXVlVVA1anQ2OGgtSXFZMnNxeXd3cS10eFdFRGdpWGljcGZYTldGdUNjaw?oc=5",
-    "resumo": "Argirita (MG) escolhe Lula para presidente no segundo turno&nbsp;&nbsp;Congresso em Foco | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Argirita",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Ponte Nova: prefeitura de Ponte Nova (MG) publica edital de Processo Seletivo com salários de até R$ 4,1 mil - FiiBrasil",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWVBPMjh1MGxPdHNWX0g4eEh2QTRNc05mOWp1eTNFOVU1WE1mTmRyWFFFZE5NRmhWUFowZnpOZ1pHT29pZVE2Q0JRbC0wc0pKRHMtR0RIU3JKcUtpRUg5cTk0RFFVTXkxYS10MEJBZW9QMlBiLUlmRGFQeVg2eTRfYWMza0l3WlhRdkhSQU1BY2NzZlA1c1F6U1gtVQ?oc=5",
-    "resumo": "Prefeitura de Ponte Nova (MG) publica edital de Processo Seletivo com salários de até R$ 4,1 mil&nbsp;&nbsp;FiiBrasil | Fonte original: Vagas",
-    "fonte": "Vagas",
-    "cidade": "Ponte Nova",
-    "categoria": "Vagas"
-  },
-  {
-    "titulo": "Em Visconde do Rio Branco, resultado das eleições 2026 em Visconde do Rio Branco (MG): como foi a votação no 2º turno -",
-    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOQ1VzbUdha2lNRFd2MUtEYVBabHNRdGxyS1ZueHA1QTNncTJ6T1ZQN29pZlZUNlJjZmMtWC1hUVBrZ2huMFhUelRLRk5WNXpGN3UyNzJQUnQwZXdkUW1EYnFGT1E0N1M0VXQzbnN1VXFtV3dWeEhvYnpOZmt0VlA3NW5FNU9rblMyR3R3M1BmZUhqSV9LbWxhOFVfLVZjcHRmR2lQaGt3clY4ODRFYVh1YzNrMVJWMFlCNEhNZnM4bWtRZXlISnNhMVh1WDVMeGg5dnZaX3lucllLZG40SFpvLU9sVEVUM0JXUGFSNHRKUjJXU3lCX2fSAYQCQVVfeXFMUGprVHBiQzhZM1NpcVFXQjk3bVJjb0dkM1RCWDdEMmVTay1NNFh6NjZiOFRpZkR0eUVGVzJlaVBNTVE5N2gyN2NGMW50Q01vVFlkRXI5emtITW5YRnUxeTlRUFNaTHNpV3dqVWlmVXY2ZmNXUHdzWC0yTy1nRGVGNnNSZUw3clVJbGlwY2NhcVdReFZ0NTVPaV95c1JiT2NuQUZSQk9MdDRJOVFWOEg2aWY4SlBsZnExSzAxbVZyTG9LNkFIMzVXYXRhTGx2STlwZFVsOUZLaUN4ZWsxRDdQRUo1bUxKQWFVVmNJNTRNTUlyNkVKLWN6OUFsbC0yblgzYWthUGk?oc=5",
-    "resumo": "Resultado das eleições 2026 em Visconde do Rio Branco (MG): como foi a votação no 2º turno&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Visconde do Rio Branco",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Consórcio Intermunicipal Multifinalitário CIS-VERDE abre concurso para assistente administrativo - Qconcursos Folha Diri",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPODJBcjREUTFtaFdidER2aTZ3N0lPaFdnemFpa3o0a0ZtMEhYMkpzRUJpNVdwUWQ4bTBVenJlM2treE5pOXhUcHQ2TFFEUkhSV2xIT3QxMjRfaXVtbXdSTmxLUmJPVkRRUUZkQ2xiR1VqcDZPUl91RlYxS0V5eEJjLWtsTVhJc1p2cC1nbi1WSC1UUUUyRjVtVWFSWUVoU3hhLTRaVEZwWTVfLWcwdzZNamJHaHVWRDZEYlZOX0RnTU5PRHNodHc?oc=5",
-    "resumo": "Consórcio Intermunicipal Multifinalitário CIS-VERDE abre concurso para assistente administrativo&nbsp;&nbsp;Qconcursos Folha Dirigida | Fonte original: Vagas",
-    "fonte": "Vagas",
-    "cidade": "Carangola",
-    "categoria": "Vagas"
-  },
-  {
-    "titulo": "Atualização em Miraí: prefeito é denunciado por contratar 157 servidores temporários mesmo com concurso vigente em MG -",
-    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMmpXTnI4d19lWDczV3ExS0xSVnNwOVhHeGxmRDcySDJOWk5vWGI3NkZwc3dOZTBpVFFTbkEzQkFJMTJEYkFLXzBjbDBMZ0VmWEhpdzlHVmdSMDRDR0tDQmtSRHRQbkV0Q2g2dnNfNjgzWXUwZUVHbVZ1aE11N1BYdVRUQXV1MGtuTHdZa2x0QnA2Z0Zld0ZXRG9EMGpGTGNJNGFtbXRJNmZrZVNXT1l6X0h4NzdqbjlZOWRmOHIwY0FsZmpjXzVIMzgwU0h0N1VkLW5iQUtEMzU1YzV4aXJYWGJrN2xWWWV2elVOSk930gH8AUFVX3lxTE42cm5LNVVZSENJbk00WGpTQlVsOExEcGNadV9UakFjeS1vX3JZLUJsZV93UzFfcnNCbTZ1NFhhRWxMTkxnbTNoV2ZuVnlCWXhDZFEwbmZ4R29GR3NxTV9ld3lISlBuaWFEX0tCcmtUa2JUQ3NHbXZNR3JqT3pLQjZmMUFaYW9iRWNQYk9HNTlVTU15WldiVVBGY1pxd1RMT2JKaEJZczBnSzcwSE9sZW03a2dkTHBFbFNxZlpLVkNPVUNrYkQ0SDJjVUw1TTdDYXc4RXZFaEZ1UnFkUTJTRU9qeFNSckVBRzAzNkZCWlV3LWduMk5HaUVJdkd6eQ?oc=5",
-    "resumo": "Prefeito é denunciado por contratar 157 servidores temporários mesmo com concurso vigente em MG&nbsp;&nbsp;G1 | Fonte original: Vagas",
-    "fonte": "Vagas",
-    "cidade": "Miraí",
-    "categoria": "Vagas"
-  },
-  {
-    "titulo": "Em Além Paraíba, eleições em Além Paraíba (MG): confira a apuração do 1º turno - O GLOBO",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZXFXaF9ydldfVG1fWkozYWVYd01rVWFZV0tZd3p4cTFxanRNMWpUOTllY1oxeWJNSmxYSFJ3VmQ4TTU1MDFDbGRRSXd6NF9nN3dCV3BLSDR3Z0R6WVQ1a3FCYm9kaXZVVXZuVWQ5M2NXRGo5ekhDYnAxQncyS1RLSmk5VW45bnBxZWdCbC1ORDY3Mzdpb3ktU2hqT3FnTXVxZzNoLWlzQTY5cXdoeVFkQW5NOTV3cFBYeUsybFNtaHV5X3UyM1HSAdQBQVVfeXFMUHlGamV5am9BSHhyb1IxaFhKVktMbkxVc19JLXYxSzVMQXUtNmsxWVRJcTJIakEzcTBUcjlwRElGUWZHMjZYcVRYeUxUUnZqcURMeVZkVkxxTkZwMlYzYnQyd0tmZ2xZWWhpWi1aeVFaWDVLQnZ3c2VZSDhJSUs2QTV1UFJxd0pmZ0dOOEdlYVhleXRmNG53TklITnlMWm40UnhPMjhhb012REg1QWNTNHBHLUd6TGQyVWF3Wl9JU2h1bG5jOHBGeEFySHRuaVdaRTZucl8?oc=5",
-    "resumo": "Eleições em Além Paraíba (MG): veja a apuração do 1º turno&nbsp;&nbsp;O GLOBO | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Além Paraíba",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Em Carangola, sEMASA de Carangola - MG abre processo seletivo para o cargo de Encanador - PCI Concursos",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaExsanUzM3JPNm0tRHg2dHlQR042b2tlbC1KVHJuSHU4dWNVc002WFRueHJEaXFyUlBEbG1IUjU4TW9KZVd6eUZhM0RTZVpCVVU1eXlhN25qNmhnNWw2d1k4VGZ0U2dybENCd1JjMlFHcGlPSHRnd1M2QmliUnNjY0ZhMnlJR3ZaTGJtSF9Xb2V2SS1IMzdxbXFuWTJNM1kwY0wxVk5oMVJFVnFaNDZpR0pR?oc=5",
-    "resumo": "SEMASA de Carangola - MG abre processo seletivo para o cargo de Encanador&nbsp;&nbsp;PCI Concursos | Fonte original: Vagas",
-    "fonte": "Vagas",
-    "cidade": "Carangola",
-    "categoria": "Vagas"
-  },
-  {
-    "titulo": "Resultado das eleições 2026 em Recreio (MG): como foi a votação no 1º turno -",
-    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeko3ek1QSVZlMUpYYXptNW1meHlQRjY5R0Yzd0ZLQWpvWTdPbWxfNEhDR1VnT2ZnZDEtTnhEdVduMHZ4RU54TlM3ZENwNmJ6VEJvQ2RpendsWVVpU001b0pqSUdzTEI3NEFBS2Q0akdqTHAxM2Y0eUNiMFZ0MlpidHpVYkhFWGpIamZuTFdUS0VmcUdDenJHQ1NnYmh6eUNkbjBKVUZHRzdwVV9kSUNKckxhZ1k4VmttcVp4bnN6QUs1WDdjSUEtUmtuZ0hKVmpSN3ZCUnh3TEs5T0ctUUJ2OGFB0gHwAUFVX3lxTE9BYmhxc0liXzdxVUNybloyT1ZxWGVrbmo3a0FGM2VhSkVDa0tmaVEzV1IwRHdKU1YxOFNhYUZyUEJHT041SXFlXy1MQ0FiLTg3ZDBHSW0zXy1Vc0Y1aTN2QmpuOC1fWDZZNU9iaEJTSmJhNHBUc2FxYmhBSXZINWVWb2xQcnJyTFNrQmJuNlA0c2ZtTUpzTjI1RXZyNUpFN0lsUkxCLTdVWnM5dWpfWEpteTN6RC14Mk9jNnRfM1ZCS3hmZ1N1YzcxZFJrczlnTEhPNmpKWG4wMENHUm5oYTVhYkpKUlB3cmd2WWQ1NEp4UA?oc=5",
-    "resumo": "Resultado das eleições 2026 em Recreio (MG): como foi a votação no 1º turno&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Recreio",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Zona da Mata - São João Nepomuceno: prefeitura de São João Nepomuceno - MG abre 13 vagas em novo Processo Seletivo - PCI",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdjZ1S1BTMzNuX051NWdfVXFhUU9IelZNWVpNXzZ1RXg0Ql94djltUTJOOU00SkRyZ1dyc2pHQUVNa0hiS3VpM09aQjRQeFFkbUkwb3AwYmFnUGhqYnV6b29HYm5LdWNqM0ZjQ2FscDNlRW9nX0o5QWpTclgwS3cwREMtVDZpelg0X1lPWXNnX05KMXZrOWpCM2NHNHNHT0lVYUljTkVlSVNCaTh4a0NLWm5qNUI2UWxX?oc=5",
-    "resumo": "Prefeitura de São João Nepomuceno - MG abre 13 vagas em novo Processo Seletivo&nbsp;&nbsp;PCI Concursos | Fonte original: Vagas",
-    "fonte": "Vagas",
-    "cidade": "São João Nepomuceno",
-    "categoria": "Vagas"
-  },
-  {
-    "titulo": "Em Carangola, carangola (MG): confira resultado da apuração da votação para presidente na cidade - UOL Notícias",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRW55X0RiREJ0TVdXXzI0MURLWWxUWlVFVmJOWmxOeDBoVUs2SlFsejI1OEQzb2tQa2J4X0ktY2doREhSRlpwS0lnTU1GQlpMTnZvSUN1TjdlN0dZOThaX0RnX21sN0ZFOWJ3bmZmcTdvbzBqXzVOMFJqLWJBNHJ2Z1A0RVJEZXRvVXNzSWIzWQ?oc=5",
-    "resumo": "Carangola (MG): veja resultado da apuração da votação para presidente na cidade&nbsp;&nbsp;UOL Notícias | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Carangola",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Em São João Nepomuceno, mG-126, em São João Nepomuceno, opera em meia pista para substituição de bueiro - DER-MG",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTGNfVGxUMDI3blFwU3FTQ1V3WE9xY3M5RmtRVXdsc2JtQ3VDMkhEV3hCbE5tbWtwRnlFUV80RXJpblhsUkh5UVItZkljTlI2V29xTDBVN0EySkc4UGhnMUM2U1pCZEk2RHhjZ3hGNUhuTGN2QmlfRWhMLThXbWtLT1VZUmQ0SUUzZk1pQmxxeXdoUGNpdWs4T2d4cTBLN2xiYkxUMUNZa3JOOHVrWFl5NkxyMG80b0lH?oc=5",
-    "resumo": "MG-126, em São João Nepomuceno, opera em meia pista para substituição de bueiro&nbsp;&nbsp;DER-MG | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "São João Nepomuceno",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Zona da Mata - Recreio: prefeitura de Recreio MG abre concurso com 2 vagas para monitor escolar e motorista - Qconcursos",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZ0NZTmdQTWtQdDFQVU54YlpoT2dHMTFzcTlaX1BVVjFlMnplVlZzT0FnOW56TGtMYjA2dkQ0RWhpWGlGS0w4WWJzbm84MWxOWVAtQ3Q5MDg0ZllVMkVqYnNmSXVhZncyYVd1NEh5SjVMSnBCUHIxcElBeVZTaGxWTzZVam5adGVVR2liQ1JrNUFKajBad0xXcU5BUi0wWm5GUlFXMXI1V0R0UmFyNkdmaVFyTmk?oc=5",
-    "resumo": "Prefeitura de Recreio MG abre concurso com 2 vagas para monitor escolar e motorista&nbsp;&nbsp;Qconcursos Folha Dirigida | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Recreio",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Tempestade coloca Juiz de Fora (MG) em alerta máximo - Agência Brasil",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcVVFTlYtNUFEUlluR2ZMbFo3TFpWbWhNUEYtNUEwVGw1UzBKLW9DUlZfVEtiT3hoVllsZG9NZkk5STRaRnNpR1RRcktuN3pVZFljVVZkaDBHNDdGWW9PX09SVllNaTlURFA0ZEkwMVBBamlMMFhDYU9TNzVXWFRFVXRjUHFOTlNRRlEwMXppdjd1YVEtM1JsTmZJMmVpMWtGZXBRejgzTkk?oc=5",
-    "resumo": "Tempestade coloca Juiz de Fora (MG) em alerta máximo&nbsp;&nbsp;Agência Brasil | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Juiz de Fora",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Atualização em Viçosa: lula vence a eleição presidencial em Viçosa (MG) - Congresso em Foco",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdkJzRVJIZnBkZjJiblo0Q0FHR0xxZFhqb3dlS0tQa040V2p3dFltU21DTHN1NXV4ZGZjQXFqdFhkS2EydEdHQlVqYVdCWGZwOUgzRUF6VEcwY2NnT2ZmNXgtV0l5LXUwTlRrVFdoak16cERzMGF6UENNUDI2aWgyMWV0TnZoaVFxX2liNXVtY2p6ZjBYQW9nQXkzRU4?oc=5",
-    "resumo": "Lula vence a eleição presidencial em Viçosa (MG)&nbsp;&nbsp;Congresso em Foco | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Viçosa",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Santos Dumont (MG): confira resultado da apuração da votação para presidente na cidade - UOL Notícias",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSzFGaEE4ekYtUXBGQmF1cEpPLTk1dURRV1UyQ1QxcmxQQ1kxdGFfVmdmZ0FsaE9uZTdPQTRndng5NDlQRUk4ZUp2NFdHY3Zqa09mblFFQUNqeFRRR0hpZmlPcEk5Q3dPSWhMblNxYmVxcjhCTmlBYXlpcHV2QnVHNlV5aEI4ZEFoRlFMN2dENGJZWjZC?oc=5",
-    "resumo": "Santos Dumont (MG): veja resultado da apuração da votação para presidente na cidade&nbsp;&nbsp;UOL Notícias | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Santos Dumont",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Vagou JF tem vaga para pintor de acabamento e outras oportunidades de emprego - Prefeitura de Juiz de Fora (PJF)",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5QZEdhVVBnRUtEN2VkSmRoYjBGNmw0NU5qSGVyektOUUhyRWZnVVBDNWxkajlKa0ZxVUZTQ1J2cnBNYUw4bkZLc2MzVUZKYl9ia3JxX0xreUJncmJybTNjczJTbTQyTjF5ODItcHI3S3dWbGRWSWZFMHNxZw?oc=5",
-    "resumo": "Vagou JF tem vaga para pintor de acabamento e outras oportunidades de emprego&nbsp;&nbsp;Prefeitura de Juiz de Fora (PJF) | Fonte original: Vagas",
-    "fonte": "Vagas",
-    "cidade": "Manhuaçu",
-    "categoria": "Vagas"
-  },
-  {
-    "titulo": "Zona da Mata - Ubá: iF Sudeste MG publica novas vagas em edital de cursos técnicos a distância - IF Sudeste MG",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRkFVQzhYdm5NNmZPNXF0eU1VRVUzV0g0NGlJZFc4R1RVTzhIWmhGTXFPQ01MT2ctYjJ4QzdFS3I5TjJ5VnFWMlc2YXpsMUdZZ09sYlJHWURncFowNDJaLVVNVU51b1N6UDFGUW1uaVoxX0pEcEUxeGo1SnlOWXVPTmUzM1hLajFfY2lqbVZKX0NLNDhITlFmaEMycXFreXp1VjFTYlluSk9INFRSbUZxSmdCZVViTVNEblY3QXVHRjdqSGt1U2loOWln?oc=5",
-    "resumo": "IF Sudeste MG publica novas vagas em edital de cursos técnicos a distância&nbsp;&nbsp;IF Sudeste MG | Fonte original: Vagas",
-    "fonte": "Vagas",
-    "cidade": "Ubá",
-    "categoria": "Vagas"
-  },
-  {
-    "titulo": "Resultado das eleições 2026 em Palma (MG): como foi a votação no 1º turno -",
-    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNc2xWd1A2WTEwMnZ3ZU5JSmF0YjhWX0hlOHVrLXByR09fdGFkSkRtVGFUU0NpNXMzTVZJeHAwWjJuejlxaWh0TkF3bE1RUnJLZmRPSzdfNnBCOXA3RDh5QmJzTFpSa1FRbUg5cllMTDM4SjIxNko1UDBQajZBclF0VUhnalZxMFh2N0NaR09TNFFpY1FiY2l2a3FHNVJ3cUd2eGh2d3g1QmtvMElNY0x3ZWZWSXdBbVhoYXNwQUstb1U0eURISjBkTFhiX081aEZCdGlNaVJCNFdzQUpGYm9B0gHuAUFVX3lxTFBoRXNfZnNuenZncmdGeWhQMUtmVDRXTkhLbHNfYV84Z2hmdTNtdndSaGxMdDZhYTYwN1d2Z0RPdGdCUk8zQVRFTWlzU0RzN1ZqY2pJOTdyeGNhVTFMdXNMVThGVks2QXhkYVo2TDZad0UyWlBjajRCTWRrNmlsbThwbGp1TDBuQ0JEaHI2QU9ER2pSY1ZqdkRKWlJTbnE5em5hdkhfYmo2Ym52MXh4WFlhTkhMM01NejZlbmktUVFwcFJhVC1NVFpEZllBVW9OS1NFUi10RGQ4Z1VXdjI0NVNqWnBaa0RvRUl4eDFzRmc?oc=5",
-    "resumo": "Resultado das eleições 2026 em Palma (MG): como foi a votação no 1º turno&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Palma",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Zona da Mata - Itamarati de Minas: resultado das eleições 2026 em Itamarati de Minas (MG): como foi a votação no 1º turn",
-    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxORGY5ZU9CQ2ltM24za0hONEFoQ0tKbm93Q29tQ2NnTUcybmxEMDJUakpHN0FOaUw1ZjRNcXpJR0RPMEhGLV9zY2pHYkkwQVFmWEY1c3ZDamcySEJ6d3pwU0Q3QS1ZOGlOWjV1QmZlRngyNElZa0ptWXhPSkhyYWxGMENuQk40MlFTaC1uN1ZHWm9EVGVpOXhNeExCODlZQVh1aUNZTW54TlpSYXB0eUIzUDhScjJpNFRHaEt1SzM5WjhOdlR0SW8zSENURGtyaDFZQVRMSGNOYTJINFlHUjBXS2h2elFaQjRxUFphaGM4ZDLSAf8BQVVfeXFMTkEyYWplc2ZKMGpCc3NCZjJOdVczNlpQMEh1THdod1IwazNkN0FTcEIyOXpDWjkzVmRDUjV4eTBkLWtXTUlOUGR6YWFPazlzSm40blNzbVdhUFpwZVNzZldfNWVvQ042eGpUYUctYndnSXUzZ2E4ekE2TnMtY2lqa0FYRkw5Q0k2NC1iS2RhYTNvQTl6VExfZ2xjeEo1SVQ5ZDZFU0xtOC0wREd2Ql9mMnVyaXhDZkd5X0pJQlhacllpV3NPRnVHUS1JS3ZPZFBrUDAyZHdNc3g5XzRxNDVYRDhhT24tRjVjdW5iOGtqVTMtdFBjUHRNNDhBWjA4Wktz?oc=5",
-    "resumo": "Resultado das eleições 2026 em Itamarati de Minas (MG): como foi a votação no 1º turno&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Itamarati de Minas",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Zona da Mata - Manhuaçu: resultado das eleições 2026 em Manhuaçu (MG): como foi a votação no 1º turno -",
-    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPLUFOUUhyUWxiZjBvUnVMVWRvMS1Yc25NR3E2NGpXVUpoZXNnam4xalk5Z3JxZlFWVHpVOGU1M1N5TFF1aWZiWGVXeml2OWVsR250T3JGWGFYTDBmaWMyVzdYNEs3QnVQRW93M2lxQzcwTVhPemhQWlFNX1hiTjZWRjhWYTQxWlc5TEhkakVCSm0wLVl5anRPWTUzVzFPWHJXVmRySkNXZlFTVkZIWDF5Q1FpdEtZdEx1Qnd1bmNlbl9Rakc1QjFNSm5FLVF1QTdVYVdfcHJtc0NFYnVxUGNySS15a9IB8gFBVV95cUxPT2NKLTEtUk1rdEZMOEYzWlRUa1pnRlA4TUdLOWtNM3pIbk9PRC1Nd181Q183d2g3M2U1ZG5hWWhTX1gwT0I5amkyaXptR1JTZUk0MDRoSm8yLUxjZ0tXWFRuWEtwSEotVnZ6a0VaVzhIeWpZUXY3b3ItU1BfNHBhZllxV2drOXBLYXd2TWxjWG5nVlpuSWlNZktjdnV0alVNeDZXN2tILW9xWERpZk5oQXVMQWhCSE4wYlVjLWVQMDV2Q2R4dDh2Z0lFUkcxcmVWZFotME9QOXZ4ZEhKRWR5NE5kVHdleTFYcGJ0Q1REUGxrQQ?oc=5",
-    "resumo": "Resultado das eleições 2026 em Manhuaçu (MG): como foi a votação no 1º turno&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Manhuaçu",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Resultado das eleições 2026 em São João Nepomuceno (MG): como foi a votação no 2º turno -",
-    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQMHJUZ2l2QnlNNmdsWEY1TEg3Mmp1ZDkzZXhCa3ZkdE1jOWFpVF9MVE5la2c2cGd3NWpleGdrR3cxVHBhalhTZmNEblJVSWRJXzdGekx3WjA4UWVLYkJqaU1xamFhajVGY081YW1HSEd5aG10RlRjTDJfVk54c0JRUnZWRlJpQjJRZ3JZZk5yejBYeExCeEZuWmdhSUpJZWxPWGNxeVRyWWtSZ21rWnVob1V6UUVmTzdRZW1mbmN6WmxCNmxGN1JxRjNhbW8zdHpMQnRZTEJYMjIwSDhzY3E0My1LSXVTTzNzU2pidlRRck42d9IBgAJBVV95cUxOeHY0N0pwMDUtQjBqMHB4YmZXYVNLazNoQmpfSjZxRldYTjl6dlJWUzJrQUkyMklfcjZ5dnl3UzFrTlZid3pKZ0ZHWkduek9wMW5DbEQ0R0hGNUc2MklCUmNCMnlBaHBKWlJuVnlwLURPTG1qWmtYYWgwOVhIeWd3djVDeWdWZ3JwUDhFSm1KR01wMmNucE9hdUp4UWxYSlVTcDE1TkFjU2pVRjZGQXZaaVJuMWZmMlpsLWhnWHVrb0RDaTh4QTZxTHNyNmFNalI3RGp6QlB6eXdpeXZiVVNLUHI3OEQzLWYxMUctLWJSV3FiNll1UWN3RE52OXBiRzZ3?oc=5",
-    "resumo": "Resultado das eleições 2026 em São João Nepomuceno (MG): como foi a votação no 2º turno&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "São João Nepomuceno",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Em Guidoval, resultado das eleições 2026 em Guidoval (MG): como foi a votação no 1º turno -",
-    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWmhTeWJ1MnBLTWtub1p0bGNqZXI1Y1BKdDM2TC1tb3ZWamduV0RrRGRuenFGZlliRmxOUUR1QTBwUWthVEtVY2FWODFraVdKSkMyS2Rpck5oQTd3Q1liTEUxV3Y4TnNRSWxtbU4yeEVhelJFbHBERkNTaldTODJITTBOS1JFVGNhc2dDYm5EMUk1R180bkJlZmdjczUzT0dGN1BPbHBaOEhHSUhuYkxTOTVDcXpONTEybVpvb2E4cS1nQU4tNEhLWTI1TlVPTUg2UGxpajM4NGlTMFFQMUt5M21tMNIB8gFBVV95cUxPNFVXWjJ4UUdFQTdTcG9tZ0NtWlhzQmcxRlZqa2hFNXNiSGFGNkUtM3poTF94UVRKSjBYQ0FaanNNS0xIdXJ6MHU2cVNwTkljWmZhUF9RN0NmczN2WWtyNXYtb0U5UmVGTFhhNURuVkFhSy1KS2tsX2pvUS1VT2NhY3pZcnI2MkUzUmNEWHUwRjNlLVRXQVhLQlVVaHg1SjRBUU1NS192YW5nUkFqWVpZZmFpN2V0QXNidmFUcW0tWE9vLTd2YXRGTGo5TmRBclljbGc3ZFU2ZmxjQVhUWlRodll6VnQtQkEwYmJrdk04Q2phZw?oc=5",
-    "resumo": "Resultado das eleições 2026 em Guidoval (MG): como foi a votação no 1º turno&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Guidoval",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Campus São João Nepomuceno oferece curso gratuito em Educação Inclusiva - IF Sudeste MG",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWmY2VlYwUkZOSUlWNC1vX2VaOUFfcko3R243NVBGT2RxUzM4T2dUUHdldjhHWEl3RFlncjhXMzJ3M3lyaVMxbE5RVnE5c2taek1xWC1BSldldXViRzZtSGtHVW11MFZlSHlzbXc1d2VVUlQ0NjQ2UjFtQVE5N3hRbGlRYWJWOXY0LU9RZTVFamN2Y1BrQkNFU3RIdl9LYTB0aGRqNFVCXzlub3E4U3NxbDBNWDdxYWdRR1NXMl9DaWNlMnIydnFB?oc=5",
-    "resumo": "Campus São João Nepomuceno oferece curso gratuito em Educação Inclusiva&nbsp;&nbsp;IF Sudeste MG | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "São João Nepomuceno",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Resultado das eleições 2026 em Cataguases (MG): como foi a votação no 1º turno -",
+    "titulo": "Em Cataguases, resultado das eleições 2026 em Cataguases (MG): como foi a votação no 1º turno -",
     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOaGFwaWt1TEJNOGZQTURDSFBLOGIweDgtQXozQmtxdDFVdXdYamZvLWFVMUk5Y2lkMnVWTFpJQlJtMF9Dc3FqbDcxRnJSOHRxUUszMk5wZFd3WXFHVEl4bjNGT1RUblBvNkF6UHNGcHlITUs5ZXpMYW1lU1UtZGhfVDVUVERncUJxaElFM2pCWUNRQk9wc0hBdkhJZkhaZE1meXhwcFNtZVNjN1NuTlhOdmoyR1M3NGE5d2Q3Uy1rZk5TR0JOOVYyM1NjQ3picGh6U0J3V0ZBSkxvQTY5aHl5akJudVNld9IB9AFBVV95cUxQanp2WDU2SWktZTR4SnJXMFJWTGpCTW1zQUZBZDVyenNFYzVGQ2Y5V1BSYVpzNDM5QWNOVHR2ckJ5T2tFQVhLR1BmVzlhTkZxdXZLZlVFejV4XzF5azlNdXVFYll6RFQxUWNhOXZVbUN6X0d4V2dnS05pZU5WYkFjeFZzTEcyM28tVWFscWxqdVZZcy1Td2FoZm9yYzY0YUwxdEFKR2VoaDlhNkIzRG1YZlBtd25ZSXgwWVRjTHNyX3FNV3ptQzMzWE1tYTVIcF9wWC1iTTFWbHFMNFpjUm0tWTJCb0JFQU5EeFQzelhheXd4SWJ2?oc=5",
     "resumo": "Resultado das eleições 2026 em Cataguases (MG): como foi a votação no 1º turno&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
     "fonte": "Zona da Mata",
     "cidade": "Cataguases",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Em Ponte Nova, governo de Minas entrega obras da nova sede do Hemonúcleo de Ponte Nova - Agência Minas",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZGFfSnp4TnVic0NIT1ZhRnlqNmg0eU8xZ3p0ejUxQkRkaS1uUkxXQ2Y2LVFEWF9KTWE3dG13WEhpODZNTTB1Yzd6N0lYSThIN2dzUFhuQnBNTW1hVkhzTWpwbGk2VE5LNExWNGpCejZQVWFzZ3BfWnBXWHgyc3lzVXI5MFQ5dG4ySmZZMDdzLThad19VNHd2cFFkeWtadFVHN2taN3ZlRG9KbzNUSzVLRzBSSGN0QjdoSl9mZmNR?oc=5",
-    "resumo": "Governo de Minas entrega obras da nova sede do Hemonúcleo de Ponte Nova&nbsp;&nbsp;Agência Minas | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Ponte Nova",
     "categoria": "Zona da Mata"
   },
   {
@@ -584,55 +80,255 @@
     "categoria": "Zona da Mata"
   },
   {
-    "titulo": "Em Cataguases, concurso Câmara de Cataguases MG: confira os gabaritos! - Estratégia Concursos",
-    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5YNm5Tb2tmVVEtSFdfWGE5NGpTTDRzb3A3TndZM1VHWlNQVU5JM3Y4SjBMSXJlSUJZamN1elBDRXUzUTlmVnhCRFNJajZ4azJhU0ZtZkpNV2xfWmE1RzBxTElOQVd6NVZwS1hWekZPaUlPNWFPdmRQbmhmYk90UdIBgwFBVV95cUxOY3J6aWJ6UVpESHB0NGJDV3Q4eGdKb1hvSmtHVDhBbV9HQ00xZU1RZDdHUjJFSnYxVUQxZDFud19uQmc0LVl1OV9aN0ZnQmxpNVlfdUlWMl83WUJSeUdsLUtVYUVJMDFTRnlQZUk4NFlsa0Rlb2lhWXlsR2tRRjVnOWNaOA?oc=5",
-    "resumo": "Concurso Câmara de Cataguases MG: veja os gabaritos!&nbsp;&nbsp;Estratégia Concursos | Fonte original: Zona da Mata",
+    "titulo": "Atualização em Astolfo Dutra: colisão frontal em trecho em obras na MG-285 deixa motociclista morto - RCWTV",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcGVmbnBUSjdBRm5vNFNNZFlyRmJaYzRGQ3JUMnhHSmJyd1lmdFdoZ1pPdnZ6emRXS0UxUzlIYTk1R2hVbld0ZGRPRjBjQzlqU19vOFJ0QndjOWk3bEhIZkJCU1l3UndUdk0tOFkzbWQ4WkcxbVItbjdEU3d3Q0RVWkctellucTVwS2VQYWRoUWNzNURkVlVaQ0tMNEFyNEh4eEcyTQ?oc=5",
+    "resumo": "Colisão frontal em trecho em obras na MG-285 deixa motociclista morto&nbsp;&nbsp;RCWTV | Fonte original: Vagas",
+    "fonte": "Vagas",
+    "cidade": "Astolfo Dutra",
+    "categoria": "Vagas"
+  },
+  {
+    "titulo": "Quanto custa a gasolina em Viçosa (MG) nesta semana? confira preços - UOL Economia",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc2Y1ZnlLbEM2Z3NxQmlqYjAtbUk3Y3h2UDJxdmh3VzdhUE8xa3dUVm1UZU5SM3BEdTNCWEZKT0RvWExXMlE0XzBqc19pVWN3LVJGeEI1WXJwQWR0RnkxdkU1RVN5Z1Z6VHVvUTNPZGJlWkZGR3JoRTZDc1kwOUlZQy1YNFJhTGpRb2xZaGN1X2pWU1EzNDh5TG0tanAxODg1U1ItZmtMcHpQYVIxTXNLVGxkR2VfT012Q1U3eXJvcw?oc=5",
+    "resumo": "Quanto custa a gasolina em Viçosa (MG) nesta semana? Veja preços&nbsp;&nbsp;UOL Economia | Fonte original: Zona da Mata",
     "fonte": "Zona da Mata",
-    "cidade": "Cataguases",
+    "cidade": "Viçosa",
     "categoria": "Zona da Mata"
   },
   {
-    "titulo": "Em Várzea da Palma (MG), Lula vence com 50,67% dos votos válidos - Congresso em Foco",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbXRHZGpWbnJwei1LU1dZY1NVMDdZOThxTDJ5Q0ZWVkxibzdsWkxrTDRkSEFyWVpKc1lTY040eXBBb2M3LUZEU1ZuWkx6dHZOODk0M19mVDIwUktqNjBXRVhlUFB5dE4xMFhHQ21OR2N1SU5YVUJTLTFZZ3JsRTJteXZQUkVfOGtwc2k1aDF2QjFmQm1Sb2RqZkk2cVcyaHdNVWdlTnIzVTB0Y1U?oc=5",
-    "resumo": "Em Várzea da Palma (MG), Lula vence com 50,67% dos votos válidos&nbsp;&nbsp;Congresso em Foco | Fonte original: Zona da Mata",
+    "titulo": "Zona da Mata - Visconde do Rio Branco: previsão do tempo Visconde Do Rio Branco MG. 14 dias - Meteored Brasil - meteored",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CNE5yZkFxbVQ1UWIwOUpJOFFPVEZ1anJyNlFWc0lRYTFSNXdxakkzMFRQQUNDOTBpYjFLcHRBLWhhMzNPTkRDV0lJMWswbXZXZkpoYkVmaVd4UHJ1OGNzSzRzUGM?oc=5",
+    "resumo": "Previsão do tempo Visconde Do Rio Branco MG. 14 dias - Meteored Brasil&nbsp;&nbsp;meteored.com.br | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Visconde do Rio Branco",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Resultado das eleições 2026 em Astolfo Dutra (MG): como foi a votação no 1º turno -",
+    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQQlhmak1kRVRQSVNYeWVwdVlJM2szakR0X0gtSjFsRVV6WnN5djFlWVFRNzlVOGtKNVNiUmQ4WHJiaVR1U2xlZV9CbU1BREl5c09NLU5sdUctOVlwSjk4RW10T0FOd0dxTnc2VmcwWlA1S0NpUjBTb1k3MmVNLUlSLWZWUTI3ZDhzSXk5SkJoUmY0OXFwMHRfenkzOVVqTUo3UlZZa0h4cFAzQlFndTBmRzA5a2YxbHJ5c3hMSHpNenV0TnA1SWR1OUVSNlp5QjA1SmNsOVFqcFVFYXo2a1ljQ3ZJLU9ISVlfZWfSAfgBQVVfeXFMTVVMeVRScl8yWXhfMVN0Wl9XekhLUmI5X1JnbXJYY2dSSjNsZWVHT1MwSU5BM0l4bUMtRVFkNENHYTVEX2FYOHBPNS1YX2Z6OVNyOUpBcURvM3dCeEdtbER1LVQ5X2JnZjBBa3pwdUhJclN6NTJFblFnV3ozUDMzN1dxMWxBZjE1LTlwX0VFQVYwVFVIdnl1R29Dek9ZeXQ4UHJueWhKc2g3eG9zQ0xIdjFJNmlHQWkxSkhZVm9VWS1pRE56aUN5VXBsbUs3dVBFcmNvSjVOXzZwakRQTU9rU0pfRVhWc2h0RVd5aWVpTDAweklYUGZlSkk?oc=5",
+    "resumo": "Resultado das eleições 2026 em Astolfo Dutra (MG): como foi a votação no 1º turno&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Astolfo Dutra",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Juiz de Fora: juiz de Fora registra segundo melhor saldo de empregos para outubro desde 2020 - Prefeitura de Juiz de For",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5NRWVBTkhaMkhCVXRwQnROeS1GazBTeFowbGVtNzRCTFAxTXNnZjJRZ0lSbVhCNlFqUWc3UXpoZWdJckgySldVb1hiOXoteUVNVGxWTG1YV08welp4eGtrS3ZkckxWcXZPS2hjMTdtMEN3aUhoLXc?oc=5",
+    "resumo": "Juiz de Fora registra segundo melhor saldo de empregos para outubro desde 2020&nbsp;&nbsp;Prefeitura de Juiz de Fora (PJF) | Fonte original: Vagas",
+    "fonte": "Vagas",
+    "cidade": "Juiz de Fora",
+    "categoria": "Vagas"
+  },
+  {
+    "titulo": "Atualização em Santos Dumont: mais de 500 oportunidades de emprego estão disponíveis no Vagou JF nesta sexta-feira, 28 -",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9mRzNWN0Y2OFNRUl9FelVPSjlvOWlGYVdtSzBrU2dNVW5UMmJFMlVoaEJuY3BKd01sbldCaGRjS09TaDctWk9kendZV3VtS1NsT2lidW9RX0Jjd0ZwdmdYTDY2ejN4bFF6cFpZbFBqcXpMd2ZHeDFCcm5WRQ?oc=5",
+    "resumo": "Mais de 500 oportunidades de emprego estão disponíveis no Vagou JF nesta sexta-feira, 28&nbsp;&nbsp;Prefeitura de Juiz de Fora (PJF) | Fonte original: Vagas",
+    "fonte": "Vagas",
+    "cidade": "Santos Dumont",
+    "categoria": "Vagas"
+  },
+  {
+    "titulo": "Zona da Mata - Visconde do Rio Branco: visconde do Rio Branco se destaca na geração de empregos com 1.000 novas vagas -",
+    "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQbmhfdFZIZllLU3JBM2Y1SG1GSS1hWTQ3MGpCUDRvLThad1pQa1p1Xzc2cFROd2ZBaUJqeWZuekoxWElkM0FEWTUtdU1Ba3pDNHlHckhWVk10aWVNSHNJN1I2eVpzME9fUkpodEFlZFNiQlQ5eHR0UnhSMzNtN1RwUU5nUW85NE5PV1g4bUhYaElmd0p3MW1TLUFLOFh0S0VJdlZRWU9QaG5QSlViY0tNT05lNnBnQjRqOXItUjR1OENhN0lfTUV4X0toVjlBQWo2dXd3T0dOQ3ZzSV9GQnBuTjkwb29JLTN3c2V6alI2cURzNXFjTWp1VHBpYmtWSW1SZGJyUXVsX0RBbHdlZ3kxTzNJVFRfNTBlTVpyT1RaRjhOS2o00gGzAkFVX3lxTE1XWGp6X2MxeU5jaldtbG1yTGIwZnFUQWxla0tiR0NBb3M4YjlCYkwxS1JEc29rOWtyelU3YU15TzlWTlBOWXo1aTNMbXItaTBxaWhRdEhibjFmSkVuMVE4dHdxOXlNY1FMRVJ2aVZXSU9HdkFOaTduYm9TSWVoSVNxQ2FDOG85VHJmb2g3WEEyd0ZkMk5GaXJWem9sYzdXclhOWTBlZ1hRbjJCYy1VWFBCLTh5VGc4VEZPNHcwdWpzd2Q4Z2lGamRXemtyMW9fQVV2M2QxMWtRdE9qaXJoend3WjB1OUpmRTVCSGZZcGFQRU5YTkVJVzdVNWE3XzZFdTR2X3RMUTBySFJpWjZXV1VPQjN6bFNucUtPNVJ4MTUzcEhXVWppTGRPVFl6NTdRQWtUcXM?oc=5",
+    "resumo": "Visconde do Rio Branco se destaca na geração de empregos com 1.000 novas vagas&nbsp;&nbsp;G1 | Fonte original: Vagas",
+    "fonte": "Vagas",
+    "cidade": "Visconde do Rio Branco",
+    "categoria": "Vagas"
+  },
+  {
+    "titulo": "Compra de votos em Várzea da Palma (MG): PF cumpre 8 mandados - UOL Notícias",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPN1A4cm9HYWRLN29vdURrZlItMmlfUGE3cjBxcFRCS0NvVzVObnFKZG5CN1MyZmxsQ1hBZVN2bjRtNWg1blNYaGNmem5BSmU3SmFLTWdMY3VaUHRVRF9Vam1SMUdkeGZhcVJHU0pGeWxVOFo2UVhhdVpIbWo0cFhGLVZpTGlKSjBIN3UxajFhR2ZYMkl2ZjVkU0o3ZEhaTm5Jbm5iTzVLa2pQNXl4Uml5eXVjdkRQemNiUEgtQzlMWS1sMTNkb0V3ZHNWZU5CaUhWcFVYMw?oc=5",
+    "resumo": "Compra de votos em Várzea da Palma (MG): PF cumpre 8 mandados&nbsp;&nbsp;UOL Notícias | Fonte original: Zona da Mata",
     "fonte": "Zona da Mata",
     "cidade": "Palma",
     "categoria": "Zona da Mata"
   },
   {
-    "titulo": "Rio Pomba: acidente na MG-133: Idoso morre depois de batida entre carro e caminhão em Rio Pomba -",
-    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaTJVSU4xSFZPY1UwbGN6eE9OSXp0OWc2a2tmTVA1bVFTZ1Y4Q2JSb0lVMHdYNW9HMlFkQVM2S3laZjNPamV4ZExfazY1V1dOVXFYY0JIWE96MEZvMTF0VHc4SFNtaGtCaVBWT2QydEI3SnFzNTRZUmlSYjdjREhNeEpNdWlyTW84YXB3Y2gxU3hIU0t2R2hsUm94U242RTdzVnhnTXVTX2NmRU5udGd5RWM5dGVIWkdhbjlMWEdFejVxUGxNVlVFb2hqZzFsejJSbXpURlYxY9IB5gFBVV95cUxOanhiamlaWUxjbHdmN3BMeldyeVZpY1FPaEhyczAtYTFSb2ZRQmUwSlMwUE5MeU01RkM0LWFvMi1uV2pHNGRKVUlGWGlpeGRjeDlDVjNLRDNVOFdSTUkyVTJSYWhtZmpFTHJuZXhFSGpCVmZoc2dPMFVPOTFsbVg1RTdkUVdYaTJIcDFVTXdBSkdKSjNhN0o1NFRWei15RDdlTkZyU1pJbDB0ZDktSzRGN1ZQWlhBOGwxZGFjVjFNT25jWDBvOUxtSVZmWWpDTnp4UFNpODVBSVRGcjM3WTYwX2NQNXR4UQ?oc=5",
-    "resumo": "Acidente na MG-133: Idoso morre após batida entre carro e caminhão em Rio Pomba&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Rio Pomba",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Viçosa abre seleção para 129 vagas de emprego; confira como se inscrever -",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaG40NzFOaS0tZk0wbllCdy1ZeGN3cTBJR3JVVGFWcHdadko5eW1aMGJpWXJubUJ4T0gxbnVjQzA1endvbnlVdklPcDR4djdLSlptUGJlbDh0dVBSRHR0dURjZkMwYl9HTnRPdll4Tl9ETVduc3Z4SlpKWE9PSkFxa3REUGVrekhub2lTb3YwUHJULTdTSFF5RkRSRURuZ0dGRmgwdlU3dmtidnA2dnROZHFDczMzU2JBNmIw0gHKAUFVX3lxTE1DTXlpaXYzVTJVZWRDQ1RBNnB3blFVcXdMZkVyR0hKbVZKN3lxQ2EtQlhCdU1xM0p2Y01iOEtjQWg0TnFOZExfMlhkTGdxS0RtSWEzVDVheWJJWlRUVnpiSWF2cjBGdHZmQ3BiWTgtMmJnbmlmcEZaWW0wRUYwN0lRUVV2dTctelcxTzdTUC1KM0NhamNxeThCcU5EajVNTGQ2MHc0cXdVbk1NS08xaldISzZPaWE3bk13alVicm1IMFhXcHRWRWVrZEE?oc=5",
-    "resumo": "Viçosa abre seleção para 129 vagas de emprego; veja como se inscrever&nbsp;&nbsp;G1 | Fonte original: Vagas",
+    "titulo": "Santos Dumont: iF Sudeste MG abre processo seletivo para professor substituto em Santos Dumont MG 1 vaga - Qconcursos Fo",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQ3dqSTRFWS1JZ244bmVzQWRwZDhSSHlMMHU1cTFZbzJrTjl1blRsU2F1SXRhSkdpTndFU1ZIaEo0UzUtNldHcGNMQ2FfSjRZcGtMV3BZSHdhaHc0R25NWlhHdFpwZ08zZkFwWDNTVDVIRU1POHBhR3AzRmNfTWxNVHVWbjVqV0tQSndLSmhRc1pDNU94eEdLcm5IcGpBTmM4WVQ4Y090S0lnaGZRQUM0WkFFZjBFaUEyeDVrUA?oc=5",
+    "resumo": "IF Sudeste MG abre processo seletivo para professor substituto em Santos Dumont MG 1 vaga&nbsp;&nbsp;Qconcursos Folha Dirigida | Fonte original: Vagas",
     "fonte": "Vagas",
-    "cidade": "Viçosa",
+    "cidade": "Santos Dumont",
     "categoria": "Vagas"
   },
   {
-    "titulo": "Em Brasília, senado aprova sessão de debates sobre demandas dos municípios",
-    "link": "https://www12.senado.leg.br/noticias/materias/2026/12/02/senado-aprova-sessao-de-debates-sobre-demandas-dos-municipios",
-    "resumo": "O Senado aprovou nesta quarta-feira (2) um requerimento para uma sessão de debates sobre as pautas prioritárias dos municípios brasileiros (REQ 826/2026). A solicitação foi feita p | Fonte original: Senado Federal",
+    "titulo": "Resultado das eleições 2026 em Argirita (MG): como foi a votação no 1º turno -",
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUkszdVNBUU9pbDc3XzBPVmRLQzVqTDNvV0hWSkgxNHhOMldhbndzaEhvTGFoa0RVNHlYdUwtSE03Si1ZZHF6bzBRelZ1QzR4YzJZVDB1NHdmOGpRcE1va3lsUFd3WWYweUJNN2VqSTM1R1NvbFNsVlhNd0h2Z3pnZXRqczY3cHlYQWsxekN3UkhNeXJQLVl6QWVwWUtQWDZoNU5aMzNPYVJueVpVWFRrY3VnLVZucXlBZHhpMzBfM19BX0xUY3BzdjJiQWtnYW9UR2JXT0ZtYzhEczkyNUVZUm1RSdIB8gFBVV95cUxQaURTbVpXRlcwdTZ6U09xZlJNY2JOdXZZN2lOZzFqSkUzQURGT1NXOWUxTHZJNGpONWw0VEhzQm5lZ1ZVSklWcnpRb1E3SDJ0c0Z5dFpRVzZGa1pSNGpKeE1uMXo0Q3JwUzdzSVBvY01ySW9sZHVFeEpUamU1X1BPMldweDRkTFkza3NMM3ktSmxIbllyS1VSelRjVTdtZDZMZmtUb0ZDX3dnZHlUMXNLSThSc3BYX2hOa2ZiOFZzZFdPSGhWbERoc1hQQzBsMENjcTRTT0Y0d0htZDJCOW56RFBoV1dUdXRNdGN3RDZIRXRFdw?oc=5",
+    "resumo": "Resultado das eleições 2026 em Argirita (MG): como foi a votação no 1º turno&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Argirita",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Laranjal: prefeitura de Laranjal MG abre processo seletivo para dentista com 1 vaga - Qconcursos Folha Dirigida",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQM3d4QUZlUHFHRkdRc0l3ZFBDV1pvTjZRNDR1MTlZWFFBb2I0alBlenRJNm13TFI2blhTaGNIT2dqZFlQbXJyNk52bHdPZV93U29SMFBsWmY2eTdlUFBLcEhWeFphV3d1aGg5bmprYlZCWEZCcDlRV1FGdVAwOXhhVE8tNFpKQjFyQmVMWVRzekJSbmo2bFNxLWhKNTNKVDV3OUhRUE93TQ?oc=5",
+    "resumo": "Prefeitura de Laranjal MG abre processo seletivo para dentista com 1 vaga&nbsp;&nbsp;Qconcursos Folha Dirigida | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Laranjal",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Atualização em Guidoval: resultado das eleições 2026 em Guidoval (MG): como foi a votação no 1º turno -",
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWmhTeWJ1MnBLTWtub1p0bGNqZXI1Y1BKdDM2TC1tb3ZWamduV0RrRGRuenFGZlliRmxOUUR1QTBwUWthVEtVY2FWODFraVdKSkMyS2Rpck5oQTd3Q1liTEUxV3Y4TnNRSWxtbU4yeEVhelJFbHBERkNTaldTODJITTBOS1JFVGNhc2dDYm5EMUk1R180bkJlZmdjczUzT0dGN1BPbHBaOEhHSUhuYkxTOTVDcXpONTEybVpvb2E4cS1nQU4tNEhLWTI1TlVPTUg2UGxpajM4NGlTMFFQMUt5M21tMNIB8gFBVV95cUxPNFVXWjJ4UUdFQTdTcG9tZ0NtWlhzQmcxRlZqa2hFNXNiSGFGNkUtM3poTF94UVRKSjBYQ0FaanNNS0xIdXJ6MHU2cVNwTkljWmZhUF9RN0NmczN2WWtyNXYtb0U5UmVGTFhhNURuVkFhSy1KS2tsX2pvUS1VT2NhY3pZcnI2MkUzUmNEWHUwRjNlLVRXQVhLQlVVaHg1SjRBUU1NS192YW5nUkFqWVpZZmFpN2V0QXNidmFUcW0tWE9vLTd2YXRGTGo5TmRBclljbGc3ZFU2ZmxjQVhUWlRodll6VnQtQkEwYmJrdk04Q2phZw?oc=5",
+    "resumo": "Resultado das eleições 2026 em Guidoval (MG): como foi a votação no 1º turno&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Guidoval",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Atualização em Ponte Nova: dMAES Ponte Nova MG abre processo seletivo com 1 vaga para operador de estação - Qconcursos F",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOEx3OXVOVUNOVjJyWG9JY0YwVk51U2JudDNheTlGbGZMWkdXeTJzM1h1YkExNUFYblIwLXdxTWM0WExzWTZLREJMbVUxQTNuWTFDTVJrUlZpaHlMZTBKN2tPSzhydlBVSV95M2xUekZJMTlUTmRPbEtMZlgwUm9pZlNBZDVDb1lkaDNwSS1nMTB4Z280ZF9CQkZ5VEVLTnV6cjVEZE5udmpleXNxUWc?oc=5",
+    "resumo": "DMAES Ponte Nova MG abre processo seletivo com 1 vaga para operador de estação&nbsp;&nbsp;Qconcursos Folha Dirigida | Fonte original: Vagas",
+    "fonte": "Vagas",
+    "cidade": "Ponte Nova",
+    "categoria": "Vagas"
+  },
+  {
+    "titulo": "VÍDEO: Portal cai durante temporal e interdita acesso à cidade em Minas -",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQblliSjg5Uml3dTlNcXpoM0ktQzI4UTFscXRvYjJOaW5HZDVnbGxuUWtCSFYzWkc0aWFzXzZQRWRaclVfZ0lkWGt2dnZkR3l5QW9kYmRfZlZuWG5HOEYtdUdZYXUydkVsQl9sVkVUVFNlNjBPZU9WbGNUY3VaTGxYb0Ftb0JNRHhSY1dpYVp6ZkFoYy1KZ2F2eC13aEZQZ0xKbDVHc3Z6ZVVpOHhqaVhvRERCSTl0YnduTW9RRFpQOXBpeVY2VFZVbE40OVbSAdsBQVVfeXFMTk51cEJVZnloZDQwNEdoRmxrN1BfWU5zQWtaUDVXSFdPZzNWY1d5LUI1dnplS0Y1ODdIbHgwajl0NWd0bExjaXVMaXUxN1JfakxBMVdVU2dFaGE1X0dFWmxrMWJieWQ3NGw4dnRRUkhmeTBSQWluTU43bGwwX244a01wWGktWUFGMFhqUk4yZk5pVHNkdm04eWk0c0FuMGdNUFUyOEtSRE5YWUd1c0h5N1Rvd3loX0NTUG5VN3BDSF9TQWhqVjY0YlJST1Z0d25vakpmWEFlcnhKT0Fv?oc=5",
+    "resumo": "VÍDEO: Portal cai durante temporal e interdita acesso à cidade em Minas&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Rodeiro",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Itamarati de Minas: resultado das eleições 2026 em Itamarati de Minas (MG): como foi a votação no 1º turno -",
+    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxORGY5ZU9CQ2ltM24za0hONEFoQ0tKbm93Q29tQ2NnTUcybmxEMDJUakpHN0FOaUw1ZjRNcXpJR0RPMEhGLV9zY2pHYkkwQVFmWEY1c3ZDamcySEJ6d3pwU0Q3QS1ZOGlOWjV1QmZlRngyNElZa0ptWXhPSkhyYWxGMENuQk40MlFTaC1uN1ZHWm9EVGVpOXhNeExCODlZQVh1aUNZTW54TlpSYXB0eUIzUDhScjJpNFRHaEt1SzM5WjhOdlR0SW8zSENURGtyaDFZQVRMSGNOYTJINFlHUjBXS2h2elFaQjRxUFphaGM4ZDLSAf8BQVVfeXFMTkEyYWplc2ZKMGpCc3NCZjJOdVczNlpQMEh1THdod1IwazNkN0FTcEIyOXpDWjkzVmRDUjV4eTBkLWtXTUlOUGR6YWFPazlzSm40blNzbVdhUFpwZVNzZldfNWVvQ042eGpUYUctYndnSXUzZ2E4ekE2TnMtY2lqa0FYRkw5Q0k2NC1iS2RhYTNvQTl6VExfZ2xjeEo1SVQ5ZDZFU0xtOC0wREd2Ql9mMnVyaXhDZkd5X0pJQlhacllpV3NPRnVHUS1JS3ZPZFBrUDAyZHdNc3g5XzRxNDVYRDhhT24tRjVjdW5iOGtqVTMtdFBjUHRNNDhBWjA4Wktz?oc=5",
+    "resumo": "Resultado das eleições 2026 em Itamarati de Minas (MG): como foi a votação no 1º turno&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Itamarati de Minas",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Brasília: vídeo: Senado dará nome de Eunício Oliveira a novo espaço cultural",
+    "link": "https://www12.senado.leg.br/noticias/videos/2026/12/senado-dara-nome-de-eunicio-oliveira-a-novo-espaco-cultural",
+    "resumo": "O novo espaço cultural do Senado, que será inaugurado na quarta-feira (9), em Brasília, receberá o nome de Senado Cultural Senador Eunício Oliveira. A homenagem ao ex-presidente do | Fonte original: Senado Federal",
     "fonte": "Senado Federal",
     "cidade": "Brasília",
     "categoria": "Brasil"
   },
   {
-    "titulo": "Em Ubá, 21º BPM promove palestra sobre Outubro Rosa em Ubá - RCWTV",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOa0JxTkJCWnE5M0d2alNDX25QQlNlbHhzR1ZvUnZqQ0FrQVhlcjZDM1N0WHdUWlVJMDh5VEZGa1dtVFdXRDFmcXhib2NaMVBGOUZ5ZXM0NWlaU0ZUUk9Fc1FvbmNKWkhsSm5PWTRydWY4bFJLRmY5Y2d1M2liamMybkktc2VsRTVHaUE?oc=5",
-    "resumo": "21º BPM promove palestra sobre Outubro Rosa em Ubá&nbsp;&nbsp;RCWTV | Fonte original: Vagas",
+    "titulo": "Zona da Mata - Carangola: sEMASA de Carangola - MG abre processo seletivo para o cargo de Encanador - PCI Concursos",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaExsanUzM3JPNm0tRHg2dHlQR042b2tlbC1KVHJuSHU4dWNVc002WFRueHJEaXFyUlBEbG1IUjU4TW9KZVd6eUZhM0RTZVpCVVU1eXlhN25qNmhnNWw2d1k4VGZ0U2dybENCd1JjMlFHcGlPSHRnd1M2QmliUnNjY0ZhMnlJR3ZaTGJtSF9Xb2V2SS1IMzdxbXFuWTJNM1kwY0wxVk5oMVJFVnFaNDZpR0pR?oc=5",
+    "resumo": "SEMASA de Carangola - MG abre processo seletivo para o cargo de Encanador&nbsp;&nbsp;PCI Concursos | Fonte original: Vagas",
     "fonte": "Vagas",
-    "cidade": "Ubá",
+    "cidade": "Carangola",
     "categoria": "Vagas"
   },
   {
-    "titulo": "Acidente entre caminhões deixa um morto e provoca interdição da BR-116 -",
+    "titulo": "Miraí (MG): confira resultado da apuração da votação para presidente na cidade - UOL Notícias",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPU0tZTmJzdDV4ZzFlVVNqdjAyV3ZEc0lxMXo0MDJPV2xhcENxd1BGZkVLLUI0M2ZYZ3dXUTdYVTFfRkJId191bXAxTHBDbUVLdEJ4RFptQ0h3a0hsMmpUc1NsM3phejdvUXdaOVNHLUR3QVFYWU01SmRvSTdJZmZ1d3JDX1MtUTE4UUE?oc=5",
+    "resumo": "Miraí (MG): veja resultado da apuração da votação para presidente na cidade&nbsp;&nbsp;UOL Notícias | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Miraí",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Amigo de Palhinha relembra infância do ex-jogador no interior de MG: 'vivia com a bola' -",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNODMyQzYxamVINlRYRjZkbTljMGFyd0wwTFcyalJiTGgwRERtU3BRRWJoZGxuQ05IXzFjQ19pMk5Cd0IzUl91NV9pb3RhYXZVOGpDeGVQV3R1eU4zd2JGWGhhMENMbE5HeUlwbjY2OGg2eFprRUk0cmJPYkNRTGptc2tyRW1wcFZ4V1dWN3dYQThwS1cwZDNlR0paVHMxME9EMHBqeGNNY1k4U2tQd3lQaFF2UDBPa3FpYmxDVGpDQTFGai16U1FJTHpRSlFmQ3FCeVNlaldrRjRvV19KeG1r0gHuAUFVX3lxTE1hQXpJc0Q0YTd0U0lfLVNKeWl6N2ZRMlpKNHZnYlFsS2Q1TnF3M2M5ejNTMzlyeWwzUERNaXdrLVlBMWltWjZrbl9Ba2dHMkJOZWRwa0Z4bHFPZ0FDOURWQjc4TmJoTU0xWXh6ZXl6cnhTYXJNRXNDc1pWRTVidUg0TjdabGZDTVd0RVdFWGVHTEtRUXhZS0ltZDlpaHpCYUprYTk3ZVctRHFyUEJzQWNWRFhOZ05aLWpWdEVTVmFPX3JlZVlyXzBBSkVpVU9FUjMzWExMZkEwbllWb0Z6VThrcTMzVTVuY3dWT2NQb1E?oc=5",
+    "resumo": "Amigo de Palhinha relembra infância do ex-jogador no interior de MG: 'vivia com a bola'&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Carangola",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Cataguartes encerra 2026 com mostra de videoclipes e noite de MPB e blues em Cataguases - Jornal Além Parahyba",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNc25qdjBweXpoTnhBZ2MwVVBSUHVvbktpSDNnZ0lmSmFNaG02a0FwaDR6VUtnVERNN25TREtveHJJYXU1eDB3Y3Uxc1BBSGFvMmNMMGs3RXJiYy1GencwNDgxdzVHR1lXUXc5SFZ2RzVzRWFPN2xGTUJDQXNtUFRtcTZOX1VfbXBkYXRNd096NUNkR011M3ZmM0REd3c5M1lCVDFDQlRBUzNzcHg1MFBTMnVFNGhLaWdqUm5SMjdrZU5pQVY4MnowQlRqSHZrOE0?oc=5",
+    "resumo": "Cataguartes encerra 2026 com mostra de videoclipes e noite de MPB e blues em Cataguases&nbsp;&nbsp;Jornal Além Parahyba | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Cataguases",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Resultado das eleições 2026 em Santos Dumont (MG): como foi a votação no 1º turno -",
+    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOOEwzcGtvR25YOU5EemlsQzdTYURVa2V0Vm1jVUlvUGkxM3hSaFZDMkhGVWdVbVowSE1HYmc5czNleDhmLVBPOEZhdnFOWDVRQk41MEhFb0k5ZFljZGJxMFlNcmNjYVpCNE1OM2Vuem9zUlpnYkVSLWV4emRWUU9YWE9Pa2ZkSlB6NmtPSk93STJqUmR0czQ0eTd1aTZjSG5leUpZTHdrdzBSaDBkZ3VBQ090NklRX1dhUXBVSllqaTBtVnlNbG1IZlJ2LTY2R2s1VjhBdXdtSElObWpjRGR4OHo0V2dIR0hLUmfSAfgBQVVfeXFMUHhrQUNuLV9jcndJUi1JYURTcHBRZDRxRXVnUE9xckpBQXl4cFpsR1RpQWttb084S29FVjYtdW4xWTc4TGo5dlRvcWwzQjRQWm5IX0hpSGFzZXVMeU9YZ0dpU2hBZmxjTlF0SC0tY09iQkF1WlkxM3JQa29xUmNNRzI0cHFWUFlTb2xZUll4MThhRjFoYjFsUkFXTERJVVpaYTFOUTlOSld2TEF2NzZIb1BGcmpZLTFabDBLUndSOHNseW44QlZ6QjV5UmpfajA5ZlN2WXJzamtPaXc0Z0dKLTB1X2tlUlRpRWJEMXpJVF90bEo3YVhqOVk?oc=5",
+    "resumo": "Resultado das eleições 2026 em Santos Dumont (MG): como foi a votação no 1º turno&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Santos Dumont",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Lula ganha em Itamarati de Minas (MG); confira como a cidade votou - Congresso em Foco",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMTdONTZPb1M5RG9YbGRkR1NvdkgtYUhCYmNxVmhfNmxxbndzeWZrUVNWYXc0SC1FQ3VfdjhITS1VbmpyMGJRZEtnOTNtSWJseXJOOE9fTzNfWk1xTVQ5YjRMamdWNW9MWC1jM0NNb21DalFrZ2tBWWFDaGVUbnp5MlpuTEM4WmpNaFVPc1h3UENHVHYtUmVoYTg3LTdkMmVjUk5RT1ZqdzJFYkhZdXVz?oc=5",
+    "resumo": "Lula ganha em Itamarati de Minas (MG); veja como a cidade votou&nbsp;&nbsp;Congresso em Foco | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Itamarati de Minas",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Atualização em Juiz de Fora: aos trabalhadores da Prefeitura de Juiz de Fora - Prefeitura de Juiz de Fora (PJF)",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAwaEJieVJCM2dKVmNDSm5lTnlyS0dOdFIzeklqaEJBX05udFk5RmVTZlNNc2ZwWThfRzAyTmpzWWlNYmpPRl9waFBQQVlXakRnRzFJYThzUU9FVkFIQlp3TmdaQTBRUm9IM3BVNWdyUExxdzBVdGw1ZTNWdw?oc=5",
+    "resumo": "Aos trabalhadores da Prefeitura de Juiz de Fora&nbsp;&nbsp;Prefeitura de Juiz de Fora (PJF) | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Juiz de Fora",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Mulher de 37 anos é atingida por trem no Mariano Procópio, em Juiz de Fora; trânsito está bloqueado -",
+    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNYzQ3WHltVUVXWVQ0MnUxV0JGMDRvbVZRUXdYVXcwMDFMY2Jyb1VhTGpIWUc5Q3d5YjlZUXdydTV6QVlwcFRWWUN5T3c5SmRwbU5lWmpfaXZLVnBEdkpkQ2cxWWVRMW9RQ1B5QnBnQmpHVEhXeWhxZ29LS3FyejRaQWdYbkwzeGtxSWNCaldCQjRXb3M4am5TWDFRRnhNVWRVclBhakh4eFNfU2JCYTFFVkxYczNqbTQtY2tuNjhvaERROEFNZDlzYWNPZzY5aVRPOVpnTEZwMWx5MVdpWEFPZk93alNpeE5tTUJCZzRxM3PSAf8BQVVfeXFMTlAyRDJFYkV5YjlDckE4VUVPQkh1Mi1vMG1wT19NbGZWS2hKWkhIZWVvRVZTaGx1TEFJbmFWTUFMcDVOUmZxYnl6elJrTTJ1aHdNM2dpdzhJOG1Uc0ItRWo1MzhrUDg1WjBzVzA4QzlJUUVsRWliajRSaVY1NDhqX3pKdzJLMGRSZVhlOWdqZ0tYei13YWNCOTlGVER0T1gwVWl6YkhIOFVjMHlnaXpfT3FGZFpXOGYwNlZsSUVfN1pGaTA2cFpHMFQ0ZGpKdDNNWUlqenBSNVo5SV92ekJpcmlEX0drS3FmVWdUVXVuTG5sM0dMdTA3MUNMclBPZ2Y4?oc=5",
+    "resumo": "Mulher de 37 anos é atingida por trem no Mariano Procópio, em Juiz de Fora; trânsito está bloqueado&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Juiz de Fora",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Processo Seletivo Prefeitura de Além Paraíba-MG 2024 - Ache Concursos",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVHM2QVU1d056OUMya0ZoMjVBVnJTWWJIT2EyUElfTE1Sbm80QXVvSjBLekllOXF6TWNJNmlHVFhGZkt1dkVHaF9ndkVBTjRETThsRHpuempBbkFKSWpnaXJaSkNTQ3lidHA1ZzU0dHIxenZTaEY3aDlWU0pwam9USmotUTNZZkhjemJUczQxMjlueFc5SDBFUG41azNyTldJWVZUMEptXzJWYTFtSWFFZXlzN3Y?oc=5",
+    "resumo": "Processo Seletivo Prefeitura de Além Paraíba-MG 2024&nbsp;&nbsp;Ache Concursos | Fonte original: Vagas",
+    "fonte": "Vagas",
+    "cidade": "Além Paraíba",
+    "categoria": "Vagas"
+  },
+  {
+    "titulo": "Em Rodeiro, rodeiro (MG) escolhe Flávio Bolsonaro para presidente no segundo turno - Congresso em Foco",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUm1SWGdQc0J3Wms3bnRiZlN2MUR2Y0k4bEVNbEVEX2RaR1BnTlRDWjkwdVdCNmNfR1oyNmRJaHBDSVhhVjNtSWdVU2pNaklnQzRhZ0pjZHdCaHFTYWM0TUI1cFJ4Y1lncFhOblpsY3gzMXZVV2cwXzlaUzIybnlSb3hBWmppWFctUE96NVNHbV9QQVg1YmR5T3MyT0laSVk4QWp6TmdlQzRtMG9vMWNlMFRmNXZVdw?oc=5",
+    "resumo": "Rodeiro (MG) escolhe Flávio Bolsonaro para presidente no segundo turno&nbsp;&nbsp;Congresso em Foco | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Rodeiro",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Vagou JF tem vaga para pintor de acabamento e outras oportunidades de emprego - Prefeitura de Juiz de Fora (PJF)",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5QZEdhVVBnRUtEN2VkSmRoYjBGNmw0NU5qSGVyektOUUhyRWZnVVBDNWxkajlKa0ZxVUZTQ1J2cnBNYUw4bkZLc2MzVUZKYl9ia3JxX0xreUJncmJybTNjczJTbTQyTjF5ODItcHI3S3dWbGRWSWZFMHNxZw?oc=5",
+    "resumo": "Vagou JF tem vaga para pintor de acabamento e outras oportunidades de emprego&nbsp;&nbsp;Prefeitura de Juiz de Fora (PJF) | Fonte original: Vagas",
+    "fonte": "Vagas",
+    "cidade": "Manhuaçu",
+    "categoria": "Vagas"
+  },
+  {
+    "titulo": "Atualização em Manhuaçu: inscrições abertas para Programa de Estágio Remunerado do IF Sudeste MG - IF Sudeste MG",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPa253UG50Zy1ZSzVTNUp1aHJteUlhX3dqRFFBYl96YzZrLVRHV01xN2lfWUVBQ2t4U1A2ZnA4TGMxWFVVZ2dzcDFtY2ZEcnFGSVZmS1FOUmNlZHp3elF4ejMzdnZGR0xZQnl1RDBGLWgwVXdfU0NkOEZ6QkQ1MjNLc1FBd1ExNmxhOEhRamJNTTZTMmRzYk5JUzdXQUdqcTQ0b3U5dkNwWXY5YnRVNE5vblVHQm5oc0N4X0xGaTV4RnV3bV84ZWFv?oc=5",
+    "resumo": "Inscrições abertas para Programa de Estágio Remunerado do IF Sudeste MG&nbsp;&nbsp;IF Sudeste MG | Fonte original: Vagas",
+    "fonte": "Vagas",
+    "cidade": "Manhuaçu",
+    "categoria": "Vagas"
+  },
+  {
+    "titulo": "Em Ponte Nova, governo de Minas entrega obras da nova sede do Hemonúcleo de Ponte Nova - Agência Minas",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZGFfSnp4TnVic0NIT1ZhRnlqNmg0eU8xZ3p0ejUxQkRkaS1uUkxXQ2Y2LVFEWF9KTWE3dG13WEhpODZNTTB1Yzd6N0lYSThIN2dzUFhuQnBNTW1hVkhzTWpwbGk2VE5LNExWNGpCejZQVWFzZ3BfWnBXWHgyc3lzVXI5MFQ5dG4ySmZZMDdzLThad19VNHd2cFFkeWtadFVHN2taN3ZlRG9KbzNUSzVLRzBSSGN0QjdoSl9mZmNR?oc=5",
+    "resumo": "Governo de Minas entrega obras da nova sede do Hemonúcleo de Ponte Nova&nbsp;&nbsp;Agência Minas | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Ponte Nova",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Resultado das eleições 2026 em São João Nepomuceno (MG): como foi a votação no 2º turno -",
+    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQMHJUZ2l2QnlNNmdsWEY1TEg3Mmp1ZDkzZXhCa3ZkdE1jOWFpVF9MVE5la2c2cGd3NWpleGdrR3cxVHBhalhTZmNEblJVSWRJXzdGekx3WjA4UWVLYkJqaU1xamFhajVGY081YW1HSEd5aG10RlRjTDJfVk54c0JRUnZWRlJpQjJRZ3JZZk5yejBYeExCeEZuWmdhSUpJZWxPWGNxeVRyWWtSZ21rWnVob1V6UUVmTzdRZW1mbmN6WmxCNmxGN1JxRjNhbW8zdHpMQnRZTEJYMjIwSDhzY3E0My1LSXVTTzNzU2pidlRRck42d9IBgAJBVV95cUxOeHY0N0pwMDUtQjBqMHB4YmZXYVNLazNoQmpfSjZxRldYTjl6dlJWUzJrQUkyMklfcjZ5dnl3UzFrTlZid3pKZ0ZHWkduek9wMW5DbEQ0R0hGNUc2MklCUmNCMnlBaHBKWlJuVnlwLURPTG1qWmtYYWgwOVhIeWd3djVDeWdWZ3JwUDhFSm1KR01wMmNucE9hdUp4UWxYSlVTcDE1TkFjU2pVRjZGQXZaaVJuMWZmMlpsLWhnWHVrb0RDaTh4QTZxTHNyNmFNalI3RGp6QlB6eXdpeXZiVVNLUHI3OEQzLWYxMUctLWJSV3FiNll1UWN3RE52OXBiRzZ3?oc=5",
+    "resumo": "Resultado das eleições 2026 em São João Nepomuceno (MG): como foi a votação no 2º turno&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "São João Nepomuceno",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Zona da Mata - Muriaé: prefeitura de Muriaé MG publica edital de processo seletivo para farmacêutico na Vigilância Sanit",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQR1hXYVRxTkRia3VoSzZhQ2JLcXZLVVhSenhBSVBjTDhjSFowMG1oOWt6eWMwVXlZd2NaNUpRa05feEtDemIwcnNtTk9QdHlkMGhjdDFiVllOc0xBMjV6bktPRkpRc1M5b2d1cnp1Zi1Md3JqRkV2REd4Rmk3bGNZTFh0WmdnTTJCQVNVcnJJdkRfcjBpVE5JRWgtSFJsbV9PYVUxTTFPZkZ0TjVxN0Y1cG9JN0pfZzFOZVFFSENmbk1FUGR0eGNRS194eTg?oc=5",
+    "resumo": "Prefeitura de Muriaé MG publica edital de processo seletivo para farmacêutico na Vigilância Sanitária&nbsp;&nbsp;Qconcursos Folha Dirigida | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Muriaé",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Leopoldina: acidente entre caminhões deixa um morto e provoca interdição da BR-116 -",
     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOT3dickVPNjlTbm1EaEVVYjFlNXc1dXEzYzIwX0RtYXc2dXFVczJRSHVUczlRdjBJdnVnUjNHWkEtbF9vTGowQjFEUTU4VG9fRUFFWmFmYTVweVduSkhWdDN1RmNSTmJ3Y0Q5VDZOQWcwRzhyS2o3T3ljVVNoWFV0bVZtYUxiV1BSZFNadHhJa0dUVmhwczRlMnV4aHR5SjQxZEdwNFNnOTh4VHdUUlAyT3pzVE9uSGppWHNuVHlCbFJEN2c0YjVtM2FZUFnSAdsBQVVfeXFMT1ZMMXBncURscmtONjR4UmxPeC1pVnFVdDVxNjQtR3pJNUVVd01mdkUtN0huUE5MUnVNSnIxZWtuTldZRkNJNi1ZbGdReFE4VTltTmJtd2xxR3BMNE9XX1R2Y3kwVkJaeFZJbWNTeFlwS0oxLUN6Q05hMGVjTVJmT2dRY0lVSDRtR2pnNUI1a1czWUJjeENKX21sYzZzOHhraV9oZjhWb001V1NCeGNRSExrVHZtZmpQUDd6RkhaeEJQMi0ycVdUdnJzekl1UXNDV1MwZl9xcWp0LWc0?oc=5",
     "resumo": "Acidente entre caminhões deixa um morto e provoca interdição da BR-116&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
     "fonte": "Zona da Mata",
@@ -640,23 +336,55 @@
     "categoria": "Zona da Mata"
   },
   {
-    "titulo": "Sinistro de trânsito na MG-285 deixa um morto e um ferido em Astolfo Dutra - RCWTV",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPXzNCaExRaG9nbU1QbDMwejludjJCcjlSWTdZeFJaTVlHdHA2dTNGVGF3TGZTeUpMVXJCMkc4WGh0QTU3emtfdTFkSi1tY2w5dFFBNEdjYnhHNEpDYTZnek5kMEFPdmMwUHl0WDVZaWZCMk9UbS1uZGVQVXM5bFJqVFZuM1BFUUFQY2otLWRVV21xazlHOHJnS0tCSTdJcnNnMFVrUzluaGtmSTA?oc=5",
-    "resumo": "Sinistro de trânsito na MG-285 deixa um morto e um ferido em Astolfo Dutra&nbsp;&nbsp;RCWTV | Fonte original: Vagas",
+    "titulo": "Em Juiz de Fora, vagas de emprego em Juiz de Fora hoje (03/12): 15 oportunidades - RCWTV",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1nVG5UeU5XSzZFQlNzdEJXZjF0ek5wekJqblNNMTZFRFlzT19HUjBrakJHS1dzWlZ6WkZEelpyTkFJZnlBYVlkZi0yajVNbmx0VzNFR2VZbjZHNm1DWVhrZ0hFVmh0VWUxVkgwcFFBeEpvTGM?oc=5",
+    "resumo": "Vagas de emprego em Juiz de Fora hoje (03/12): 15 oportunidades&nbsp;&nbsp;RCWTV | Fonte original: Vagas",
     "fonte": "Vagas",
-    "cidade": "Astolfo Dutra",
+    "cidade": "Juiz de Fora",
     "categoria": "Vagas"
   },
   {
-    "titulo": "CRAS do Goiabal inicia aulas de informática em Além Paraíba - Prefeitura Municipal de Além Paraíba, MG",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZnFDRHdMVVRsSjVTWEhCanA1OS14WnNQeC1KRk1oNUprSEgyajJqdHNZNm92MWNiU20wQjNUMVBFNTZ5UU05Sjk3c1U4bU45aDFRdDZLMG1RaWp4Tl9DTWs5Q2hOckJhX0MwMEtrZlZVWkpEQWZFTUpQWjNVNTk5YV8xOVpwdllSREd5cVF2dVJtQ3FEOVYtZUZvMnJMT0Zq?oc=5",
-    "resumo": "CRAS do Goiabal inicia aulas de informática em Além Paraíba&nbsp;&nbsp;Prefeitura Municipal de Além Paraíba, MG | Fonte original: Zona da Mata",
+    "titulo": "Consórcio Intermunicipal Multifinalitário CIS-VERDE abre concurso para assistente administrativo - Qconcursos Folha Diri",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPODJBcjREUTFtaFdidER2aTZ3N0lPaFdnemFpa3o0a0ZtMEhYMkpzRUJpNVdwUWQ4bTBVenJlM2treE5pOXhUcHQ2TFFEUkhSV2xIT3QxMjRfaXVtbXdSTmxLUmJPVkRRUUZkQ2xiR1VqcDZPUl91RlYxS0V5eEJjLWtsTVhJc1p2cC1nbi1WSC1UUUUyRjVtVWFSWUVoU3hhLTRaVEZwWTVfLWcwdzZNamJHaHVWRDZEYlZOX0RnTU5PRHNodHc?oc=5",
+    "resumo": "Consórcio Intermunicipal Multifinalitário CIS-VERDE abre concurso para assistente administrativo&nbsp;&nbsp;Qconcursos Folha Dirigida | Fonte original: Vagas",
+    "fonte": "Vagas",
+    "cidade": "Carangola",
+    "categoria": "Vagas"
+  },
+  {
+    "titulo": "Leopoldina: processo seletivo Leopoldina (MG): 20 vagas para agentes de saúde e endemias - Meu Preparatório",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaEhJMmVxNlY0V3NoYmVoT0czdFZFYmRTUjZIQWU5UUF2My0xZ1BDaFFneHE2WEVFYWt0a0NSanVOQ0dWSC13ZzNGTUFlRmN3S25RSkptNVp5X1VkaGxQclZmWTYyTU5POEFmTjVsZ1d3U0RpUzREZ0RMU2Z5N0RlTmF3TVpnT3E5UHQ0eEdoQ0JyRko3WUJvdFJfMmFtcW9aYzVoVWQwazN2R0ItSGFwMklqVHBkQ0RmbUVleUFUaGY?oc=5",
+    "resumo": "Processo seletivo Leopoldina (MG): 20 vagas para agentes de saúde e endemias&nbsp;&nbsp;Meu Preparatório | Fonte original: Vagas",
+    "fonte": "Vagas",
+    "cidade": "Leopoldina",
+    "categoria": "Vagas"
+  },
+  {
+    "titulo": "Tempestade coloca Juiz de Fora (MG) em alerta máximo - Agência Brasil",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcVVFTlYtNUFEUlluR2ZMbFo3TFpWbWhNUEYtNUEwVGw1UzBKLW9DUlZfVEtiT3hoVllsZG9NZkk5STRaRnNpR1RRcktuN3pVZFljVVZkaDBHNDdGWW9PX09SVllNaTlURFA0ZEkwMVBBamlMMFhDYU9TNzVXWFRFVXRjUHFOTlNRRlEwMXppdjd1YVEtM1JsTmZJMmVpMWtGZXBRejgzTkk?oc=5",
+    "resumo": "Tempestade coloca Juiz de Fora (MG) em alerta máximo&nbsp;&nbsp;Agência Brasil | Fonte original: Zona da Mata",
     "fonte": "Zona da Mata",
-    "cidade": "Além Paraíba",
+    "cidade": "Juiz de Fora",
     "categoria": "Zona da Mata"
   },
   {
-    "titulo": "Zona da Mata - Ponte Nova: eleições 2026: quem foi mais votado em Ponte Nova (MG) no 1º turno - O GLOBO",
+    "titulo": "Prefeitura de São João Nepomuceno - MG abre 13 vagas em novo Processo Seletivo - PCI Concursos",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdjZ1S1BTMzNuX051NWdfVXFhUU9IelZNWVpNXzZ1RXg0Ql94djltUTJOOU00SkRyZ1dyc2pHQUVNa0hiS3VpM09aQjRQeFFkbUkwb3AwYmFnUGhqYnV6b29HYm5LdWNqM0ZjQ2FscDNlRW9nX0o5QWpTclgwS3cwREMtVDZpelg0X1lPWXNnX05KMXZrOWpCM2NHNHNHT0lVYUljTkVlSVNCaTh4a0NLWm5qNUI2UWxX?oc=5",
+    "resumo": "Prefeitura de São João Nepomuceno - MG abre 13 vagas em novo Processo Seletivo&nbsp;&nbsp;PCI Concursos | Fonte original: Vagas",
+    "fonte": "Vagas",
+    "cidade": "São João Nepomuceno",
+    "categoria": "Vagas"
+  },
+  {
+    "titulo": "Cataguases: concurso Câmara de Cataguases MG: confira os gabaritos! - Estratégia Concursos",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5YNm5Tb2tmVVEtSFdfWGE5NGpTTDRzb3A3TndZM1VHWlNQVU5JM3Y4SjBMSXJlSUJZamN1elBDRXUzUTlmVnhCRFNJajZ4azJhU0ZtZkpNV2xfWmE1RzBxTElOQVd6NVZwS1hWekZPaUlPNWFPdmRQbmhmYk90UdIBgwFBVV95cUxOY3J6aWJ6UVpESHB0NGJDV3Q4eGdKb1hvSmtHVDhBbV9HQ00xZU1RZDdHUjJFSnYxVUQxZDFud19uQmc0LVl1OV9aN0ZnQmxpNVlfdUlWMl83WUJSeUdsLUtVYUVJMDFTRnlQZUk4NFlsa0Rlb2lhWXlsR2tRRjVnOWNaOA?oc=5",
+    "resumo": "Concurso Câmara de Cataguases MG: veja os gabaritos!&nbsp;&nbsp;Estratégia Concursos | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Cataguases",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Ponte Nova: eleições 2026: quem foi mais votado em Ponte Nova (MG) no 1º turno - O GLOBO",
     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNlVmNWZGU2hLcnpack5MNkp2c000cVp1YXdObjJFdGlMbkZxQkJyQWtOLXA1VHdHTVdqSnR5MkV3WXFqeEtwd1lqZFUwR0N2cDBxM2ctU2c5THBjWUdaeFNMNmx1MVVScDlXb2hXSnZoYVJkYTVFaC1vcXR2WXJLem5qU1FlSTltZE90MzBqd0ZFWkRJTHpDMldGNzRYT1pvSVZZMnBkUHlxSmZHS25La0M1T3ZhNUY2ZnFEaTl4X2d4dEpKZEx6ZnA3azlBVWFW0gHfAUFVX3lxTE9oSEdQbzdhZEtWejVndGkyU0g3MDRfV3R5U2pGc2NDLVpkbzZDa3FQM1g4VHh3X0RwUDVJMEE5ZHRxdlduSXVYU2FKUDh6NG9DTl9hYnNHNFdpUk9WdlU5dEgtdXpJTUZCMkJpRkxxVTk2SlZJQl9mdzg5SlVJSU54Sng5UXRpWDNtWVVoVGZEMzFVSVVudUF3Y0dvY1hOR09OQ1Y5NTJxeklTRUN4YmJMby1VeUNJVlI3bkMzWVpsWVhESXBEeG84SGpMSDAtUWV1eThheVpCc0NiNUx4MWM?oc=5",
     "resumo": "Eleições 2026: quem foi mais votado em Ponte Nova (MG) no 1º turno&nbsp;&nbsp;O GLOBO | Fonte original: Zona da Mata",
     "fonte": "Zona da Mata",
@@ -664,27 +392,35 @@
     "categoria": "Zona da Mata"
   },
   {
-    "titulo": "Em Rodeiro, prefeitura de Rodeiro - MG abre seleção com salários de até R$ 17.412,12 - PCI Concursos",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRGxsWW9wU1MwYXEtMzdyTlJtcEQ0QTdGRUZOcWpua1BlS0V5a3ZqSWVwYnpnRmlnTDJfUjQ0eWQ2V2g1R0pfMEFwajRpdGVIOC1CMFBMN3E5WldSWkNaa21abUpaQUFoN05taUVnME9iemxaQ0hpSTNabGgtMlNybWs1ZG1wNkU2bG9PeERpNk5ySktWbXNzSEQ5NlFaSnlJMHo1TF9QZw?oc=5",
-    "resumo": "Prefeitura de Rodeiro - MG abre seleção com salários de até R$ 17.412,12&nbsp;&nbsp;PCI Concursos | Fonte original: Zona da Mata",
+    "titulo": "Em Rio Pomba, iF Sudeste MG promove XII Seminário de Internacionalização no Campus Rio Pomba - IF Sudeste MG",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPY3BsTGo1OFAzOW9KNGZWcWdpQVItM3I2RmlveUdwc3pDeDdhMEJvd3piWWZiN3VBNUdVYUZHZnJscXd2WHduUnh2YjNhVkJtSWVTYnduMDJXS25VbGVIbG9hM2FWbDNUbHAyMkM4WU03VDdnNVI4QmVjOWo4cjN1OHRoUnlPbllNdG1hM1h4XzZuM2puLVRobUV6WTJOOE85REdORk9hQ2Z1bVZsVmw3Tzd3M3EycTl2NThNSEFGYlFuV0VoZ2lrdHEzRkx2MU13?oc=5",
+    "resumo": "IF Sudeste MG promove XII Seminário de Internacionalização no Campus Rio Pomba&nbsp;&nbsp;IF Sudeste MG | Fonte original: Zona da Mata",
     "fonte": "Zona da Mata",
-    "cidade": "Rodeiro",
+    "cidade": "Rio Pomba",
     "categoria": "Zona da Mata"
   },
   {
-    "titulo": "Pirapetinga (MG): confira resultado da apuração do 2º turno para presidente na cidade - UOL Notícias",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOHVValRIcUtfV2IyUE1TXzlrOXhrT1QwYndsWHloN1RGYWFxRVhCZWR0dEtQQkRLZkpOdEpsS01uMGRwc1BRRkctLVM1RFlvSGZncGJQNTdUbUNFZGdXSFdBQWxGS3lycmdHbExqd1BVVGFYUEtoQmliY2ViNFVtdS1faXd4WDZNZXJtcmxfaXBUUFZraFI0S3lYX2pHMkM0cEdOSjFSTDhCWWJtam96eA?oc=5",
-    "resumo": "Pirapetinga (MG): veja resultado da apuração do 2º turno para presidente na cidade&nbsp;&nbsp;UOL Notícias | Fonte original: Zona da Mata",
+    "titulo": "Resultado das eleições 2026 em Miraí (MG): como foi a votação no 1º turno -",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNd0hWQ0t1LWJXaVlHTTJ6Y2dpVUMtUFFSRTlrWnRQdEVwTEZsM0dxSk5DWUNfQWN2N2hJMzVqckN4TUNBYXZJSjdPYXJPTVRyNDZCeFBoQW92Unk2QzFzOEF0MGFhLVItSjVVVWlaUnNMbU5RWmowXzlNSEdNTlJhMG5zN2g0UWk4RG0zanF4d3pvRnRmOGxCd0NYc25XZmo1YXRaR0FyWkFkazQ5a21DMlNocjJ6amhkT094Y2I5NFlZdXlvU1ZjTXZkVUczLWJvVk1yLVFkZlZhM01NMW1N0gHuAUFVX3lxTE9YeDVkY0o1aWxzLXN5T3BOQ3ZLUjJqeFZ1QTZLRDh0Z1VYNTdGSXRJVUhkMkh2Rzk3OUFDRm1Gb2hBS3B6WUkxLUhWYUR0Q3NURUg1Wkgyak9KaGFSM2RtcDZSNzVYazBEOTdkZkZGUEZWZHZGTWRmS05McmpWZW9mc3dZbzFsS2tVb2lpR3A5d0ZYWktsRUtFQmgxYUhVazJzdGpxSVNlS3hiTnprM0ZfM2FOR0lvTm5TTG1aLUo2UWY5UV93S2ppM0xtSlNHd0NCRXFtV0FiT1AxeHhZcTRxcTltdGJ6SlVCYTRFaEE?oc=5",
+    "resumo": "Resultado das eleições 2026 em Miraí (MG): como foi a votação no 1º turno&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Miraí",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Atualização em Pirapetinga: resultado das eleições 2026 em Pirapetinga (MG): como foi a votação no 1º turno -",
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQOWZ2MjRuYm1faXNHRExUcjA1M0dWNl8xeEpiVUwwOGxoNEluWGEyRXg0X3hnRmhZV2tUbkc1TUUwUVZfQkRfeUdpem1GSE0tTWlpQ3JIMm1HemJzTzFGME5KcXJyZ1Nic3hCazRpLXNhb1d1OEtCZUJqOTNmTDBBVzVwMnZmYjFTdXJLeldMQXFZN2VEbUhEVTVoQjh3X3gzODFFOUZzZVdGMmxRV0hETlFkLU93bEhlOTVhYm10bDdMY2lodnJjMzl1SkcxZG9tXzFCVDFIUFl4MVlZN0hkNXRIMG9FejDSAfYBQVVfeXFMTXZLa0JDZ2IwcjNEYXZoUmpZV0NtelY2X2pjUmxPM3czT1JkRzNoNG0wTEFGcDQ3ck1EUUVDVkJmbktnT2Jfamx1RTJhYTVKaW43YldXYU13bmw0eXdwbEZJajBtb0QxR25FTXVoUTdNdzhqeTdtbUJGY3BRbVdCXzQ4R3BOdmltUWhRcVhSR2hMT2pURHVfekxMZWtEQnByMS1DSmdLcVNtZl9wSUFuYjhhNkxVdGNMWGxQNDZHbUlrU0lLSGFUdkt2U1FJMVZzb2NId2hYNkVob3E3eHlrT1c1cVZXUGUyU010WlJBeHdQTDhiVV9n?oc=5",
+    "resumo": "Resultado das eleições 2026 em Pirapetinga (MG): como foi a votação no 1º turno&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
     "fonte": "Zona da Mata",
     "cidade": "Pirapetinga",
     "categoria": "Zona da Mata"
   },
   {
-    "titulo": "Lula vence a eleição presidencial em Ubá (MG) - Congresso em Foco",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONE1LUm5zQTU5NWc4dVRKNlpMYWo5SXE5eFdmMno4NUZnU3FSMndIZXNHWkkxUWF3YnhUS2diYjl3NUd0b1pYSDNIcnNaQm5wakpMRU9YYzVMakttUnhIZ0cyQ0ZDZmZqOHlYelZmQXpkdlZWaE4xd2gwRzV5ZklCOG1fRXdmU05IR0l3NUVHelU0QzJO?oc=5",
-    "resumo": "Lula vence a eleição presidencial em Ubá (MG)&nbsp;&nbsp;Congresso em Foco | Fonte original: Zona da Mata",
+    "titulo": "São João Nepomuceno: mG-126, em São João Nepomuceno, opera em meia pista para substituição de bueiro - DER-MG",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTGNfVGxUMDI3blFwU3FTQ1V3WE9xY3M5RmtRVXdsc2JtQ3VDMkhEV3hCbE5tbWtwRnlFUV80RXJpblhsUkh5UVItZkljTlI2V29xTDBVN0EySkc4UGhnMUM2U1pCZEk2RHhjZ3hGNUhuTGN2QmlfRWhMLThXbWtLT1VZUmQ0SUUzZk1pQmxxeXdoUGNpdWs4T2d4cTBLN2xiYkxUMUNZa3JOOHVrWFl5NkxyMG80b0lH?oc=5",
+    "resumo": "MG-126, em São João Nepomuceno, opera em meia pista para substituição de bueiro&nbsp;&nbsp;DER-MG | Fonte original: Zona da Mata",
     "fonte": "Zona da Mata",
-    "cidade": "Ubá",
+    "cidade": "São João Nepomuceno",
     "categoria": "Zona da Mata"
   },
   {
@@ -696,71 +432,39 @@
     "categoria": "Zona da Mata"
   },
   {
-    "titulo": "Em Argirita, argirita (MG): siga resultado da apuração do 2º turno para presidente na cidade - UOL Notícias",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRGVpdTJLLURHVFVMZDN4RU1XcHR0X2JpY2R5aEJkZ18wMk9Ba1V1YlNpTWVfQ2h5UlNkVHJtbDNxUmNab19uREUyOWQ5TW0wN2RWYkZHdDBxcHUxZFVZS1ZKSzdJQ1J3VFpaVU9oQ1Y4ZFAwWmIxM3pKay1DRzBLdnY2MHctWjgycC0tVlBNWVpKWU1sNDhDeXRBZVp3UQ?oc=5",
-    "resumo": "Argirita (MG): siga resultado da apuração do 2º turno para presidente na cidade&nbsp;&nbsp;UOL Notícias | Fonte original: Zona da Mata",
+    "titulo": "Prefeitura de Ponte Nova (MG) publica edital de Processo Seletivo com salários de até R$ 4,1 mil - FiiBrasil",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWVBPMjh1MGxPdHNWX0g4eEh2QTRNc05mOWp1eTNFOVU1WE1mTmRyWFFFZE5NRmhWUFowZnpOZ1pHT29pZVE2Q0JRbC0wc0pKRHMtR0RIU3JKcUtpRUg5cTk0RFFVTXkxYS10MEJBZW9QMlBiLUlmRGFQeVg2eTRfYWMza0l3WlhRdkhSQU1BY2NzZlA1c1F6U1gtVQ?oc=5",
+    "resumo": "Prefeitura de Ponte Nova (MG) publica edital de Processo Seletivo com salários de até R$ 4,1 mil&nbsp;&nbsp;FiiBrasil | Fonte original: Vagas",
+    "fonte": "Vagas",
+    "cidade": "Ponte Nova",
+    "categoria": "Vagas"
+  },
+  {
+    "titulo": "Concurso Guarda de Leopoldina MG: SAIU! Inicial de R$ 3,2 mil - Estratégia Concursos",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9zbG5wbXlkQjcxbjB4cUdkQS1lSW9LRTZfQUNtNkYyUF9Od3A2YWpycGZwcmM5TXB1dm9wSkxVTnZ4bjFQWHBmbEdTbjQwS0pSUFhUUHBHb2F0bTlKNFNZOGVHUnRkZkh0STFkUUtoUEpRTDBhX1E1WVE5U0Nid9IBgwFBVV95cUxNeXB0RHBDdm5EbFZ6NUtScjRveHFuTVJsVXV3Zlc4YkVWTU12My1jNlU3S1ZoRmtSOGRMY1dvOFktZzhLMU00LWs5aThmNnk3bDVGUEk3Q3Rzb1VtQlpRR2VKVFRBR0NpTlo5SjNjYU02SVRSVDAzQktWVVJCVHZsLXlCTQ?oc=5",
+    "resumo": "Concurso Guarda de Leopoldina MG: SAIU! Inicial de R$ 3,2 mil&nbsp;&nbsp;Estratégia Concursos | Fonte original: Zona da Mata",
     "fonte": "Zona da Mata",
-    "cidade": "Argirita",
+    "cidade": "Leopoldina",
     "categoria": "Zona da Mata"
   },
   {
-    "titulo": "Atualização em Guidoval: em Guidoval (MG), Lula vence com 57,18% dos votos válidos - Congresso em Foco",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQX2wyQzFXcFhZVHFPSl9xc3FXZ0hMQTJFLUwzWUhNRnY4eDZWUlhJR2tVNXF5eUt4QVVEVHBFa09LbldDREZteERuNEs3czJZYXkyTmZRQ1ZlVWJpR3lyOER2a1lSaW9LcjB5UDVHNlo3TkZYMWRNUjV2WndGNGp6a1AzbVVBUWdlS01hUjZsN0ZURlBWQ1VfUTNJQUdNNEVMQkE?oc=5",
-    "resumo": "Em Guidoval (MG), Lula vence com 57,18% dos votos válidos&nbsp;&nbsp;Congresso em Foco | Fonte original: Zona da Mata",
+    "titulo": "Em Ubá, preço da gasolina em Ubá (MG) tem alta; veja agora valor - UOL Economia",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNb2U0a3F0NDRUUk9jaWdJQTFkT0M3RTJ2Vlg5ZVF2S21haW9zZ0Ryd09lTzQ4NVJpcWN5bDBkVkRPTHNLZVJ0dXZuS3BvbTl0eWJDZURid2twcS1nY3JWeXdaOGhmU3F5ekxUSkhBclZhb1F0MzZ6akxTSlNtVGNheXVfWUd1LVdGVWIyczY0bDFJXy1kRkVPbzN6QUdadDZYUXZxbHlXNERSVy1DNVFvNA?oc=5",
+    "resumo": "Preço da gasolina em Ubá (MG) tem alta; confira valor&nbsp;&nbsp;UOL Economia | Fonte original: Zona da Mata",
     "fonte": "Zona da Mata",
-    "cidade": "Guidoval",
+    "cidade": "Ubá",
     "categoria": "Zona da Mata"
   },
   {
-    "titulo": "Laranjal (MG): siga resultado da apuração do 2º turno para presidente na cidade - UOL Notícias",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbC1Dd2JuX1padTlualMxeTBlQThJblV6aTFiQjR5U3RzXzZUOW5oRmNtcEpXMHh3Ynp3b05RM1htMUJ3MVdJc21QV1RxMTBpUVdCLUlkWVZsQWw0UkFnRlJDUFd0VTVzYkpBRjN4d1VhTTRPSjNMM1M1WXBheXBGNzdUdnh2TGp2WU1lZHBoeUJEY3J0dW5SWGpFam8xQQ?oc=5",
-    "resumo": "Laranjal (MG): siga resultado da apuração do 2º turno para presidente na cidade&nbsp;&nbsp;UOL Notícias | Fonte original: Zona da Mata",
+    "titulo": "Campus São João Nepomuceno oferece curso gratuito em Educação Inclusiva - IF Sudeste MG",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWmY2VlYwUkZOSUlWNC1vX2VaOUFfcko3R243NVBGT2RxUzM4T2dUUHdldjhHWEl3RFlncjhXMzJ3M3lyaVMxbE5RVnE5c2taek1xWC1BSldldXViRzZtSGtHVW11MFZlSHlzbXc1d2VVUlQ0NjQ2UjFtQVE5N3hRbGlRYWJWOXY0LU9RZTVFamN2Y1BrQkNFU3RIdl9LYTB0aGRqNFVCXzlub3E4U3NxbDBNWDdxYWdRR1NXMl9DaWNlMnIydnFB?oc=5",
+    "resumo": "Campus São João Nepomuceno oferece curso gratuito em Educação Inclusiva&nbsp;&nbsp;IF Sudeste MG | Fonte original: Zona da Mata",
     "fonte": "Zona da Mata",
-    "cidade": "Laranjal",
+    "cidade": "São João Nepomuceno",
     "categoria": "Zona da Mata"
   },
   {
-    "titulo": "Resultado das eleições 2026 em Tocantins (MG): como foi a votação no 1º turno -",
-    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQ1lNR240NkREaG82cndaMHR0X1NsX0JtQ0FkZDl4VC1aQzZPNnFZeGdoV2tGZ05SbzJkRFpFeDYyQzg5RzJVMEZHY0FqWlN4RzBDQjZSM19YcDFrY1FsaFhKTHdIOTZDc1pwWEp5a3hTVklVQ3ZucXJsN3RBbG0zaS15NndsMi05a1JHcV96ekFoUlJnX24tZzJjdE9DR0hJRTF4QVo5X1ljTUoxN2Y1MkhfV2ZZM3MycHFMb2ZnRXU3eFg0WEI4X1MwZHpmWHZCeUhUX1BZVDhhT3VCanFFaUJZZ2HSAfMBQVVfeXFMT2dDbnl2aFA3WmpfblJkUGFSR2U1Q1lPWVY5LWJmVGJYRUlUbC1KR1h4MGRGQmlXVFFfOGpENFVndHUwZ0lMZVRMakdRbzFZLTNnbmtDNTdJdHprSTAzSG9raGdUMm41N1FsSk13VEp2azhjSXBrSVVmOWlzWXZIZVRiNkxlT1k4VHZETlU0bWFZX25kVGRCZXdCOXZzdGt6ZDNJVF9sdDZnZ1VwcTZnc0JmdUlKYUUxanhwQllLcTFTaTB0endiRXNTbXY3b1kxSmtKLVRlNVdidVZOZFFnai15SGZnbHRfcS1sMDJMREUtU1h3?oc=5",
-    "resumo": "Resultado das eleições 2026 em Tocantins (MG): como foi a votação no 1º turno&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Tocantins",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Manhuaçu: campus Manhuaçu abre inscrições para Processo Seletivo 2027/1 com cursos técnicos, graduação e pós-graduação -",
-    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPblJYVWtwUE0xc01ob0lrelFJVjhoVE9TajlHYnBVSjdMTVJMX0llZjVzU2poY1lwMEJ1YjVTTUFiTVNmZnFkSHZ4NGlYYkdQbWtkU0pmTFN2QzFHOUpZWEJXQ3JfM0JfUHdfSVFLRlkxeklnWllBV3l1UmN5dVF2bW1xYUZYM0I3U0lCR1B4SXd3c3BNbDZaUmJUby1FVkNYM3ByM2dYZ05iOHUxT2g3c1MyQWdXN1dxU0xDOUFvaGkyVGU4OHJESV9lRlRsLXg2aHhOM1VXMVRYMzdJWDFqcjFEeUd5cUZLZXU2aA?oc=5",
-    "resumo": "Campus Manhuaçu abre inscrições para Processo Seletivo 2027/1 com cursos técnicos, graduação e pós-graduação&nbsp;&nbsp;IF Sudeste MG | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Manhuaçu",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Zona da Mata - Rodeiro: rodeiro (MG) escolhe Flávio Bolsonaro para presidente no segundo turno - Congresso em Foco",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUm1SWGdQc0J3Wms3bnRiZlN2MUR2Y0k4bEVNbEVEX2RaR1BnTlRDWjkwdVdCNmNfR1oyNmRJaHBDSVhhVjNtSWdVU2pNaklnQzRhZ0pjZHdCaHFTYWM0TUI1cFJ4Y1lncFhOblpsY3gzMXZVV2cwXzlaUzIybnlSb3hBWmppWFctUE96NVNHbV9QQVg1YmR5T3MyT0laSVk4QWp6TmdlQzRtMG9vMWNlMFRmNXZVdw?oc=5",
-    "resumo": "Rodeiro (MG) escolhe Flávio Bolsonaro para presidente no segundo turno&nbsp;&nbsp;Congresso em Foco | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Rodeiro",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Modificado no Senado, Estatuto do Aprenafirma volta para a Câmara",
-    "link": "https://www12.senado.leg.br/noticias/materias/2026/12/02/modificado-no-senado-estatuto-do-aprendiz-volta-para-a-camara",
-    "resumo": "O Plenário do Senado aprovou nesta quarta-feira (2) um projeto de lei que institui o Estatuto do Aprendiz e reorganiza as regras da aprendizagem profissional.\nDo ex-deputado e atua | Fonte original: Senado Federal",
-    "fonte": "Senado Federal",
-    "cidade": "Brasília",
-    "categoria": "Brasil"
-  },
-  {
-    "titulo": "Motorista morre depois de caminhão cair em abismo na MGC-265 -",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTHJsLTJJWHg2ZEdPZ2I4dFFaTWJySjN1SGROVGNIenV6TGRQaElnWWV4ZVhGb3BGb3hrT1RkZi02ZTlvRS0tck0yLTZTSEZ0OHRlbEJVNzFhR2xSNXZCQnVvVHV3QVdZVFVLMEUxM0d3OHJvNFhPT3V2OVExY0lDQXJ2TGM1Y2hRd01RTk11dTY5Rjl6Y1ZTREw4TlZSbmpkNElObS1rT2M5R1VOZmF2ZHFSX3Z1c1lJMHBRatIBywFBVV95cUxQbHd0a2Q4dUtGVy1IV3Y1ektnblMwYW1URTNLbUJ2RmNadUllcHpWWFpGRDdraWNMNElsMjA3X2t0UzJQTUFmb25udkU1dFhJa2VFZlo5VENoZGI2aXJrWE9RRjg3TEZiSm5GMmlMU3lHWjVxRTkybjFrRkp0UHdGSG9kaUlKUDZCZE5TN0cwSWJoUEdKN0ZiWEVmVDE4am9MbzBjeS00YmRrLVNvbzZ6b3V0VXh0RnZqTGl3Tk5SVnBDaWRQcW93aWhnYw?oc=5",
-    "resumo": "Motorista morre após caminhão cair em abismo na MGC-265&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Rio Pomba",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Em Santos Dumont, aLMG sedia reunião do conselho da Medalha Santos Dumont - Portal da Assembleia Legislativa de Minas Ge",
+    "titulo": "Zona da Mata - Santos Dumont: aLMG sedia reunião do conselho da Medalha Santos Dumont - Portal da Assembleia Legislativa",
     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcGFuZWpqLWphejV4VEUzR01Da3FWdzY2SUNzNjNSR3F4UjFpaXRWdWI2YTFQZm9hN2xwV3dMSWdMOWNzWXV6OE82WWJ6ZjV6OS1ZRUFaRXkyYmpiVUVNMkJsN1o5UENDb1VsaEVrWGQ0TmRmcF9NbjBkQ2F3bm53TnlubVQ1bjA0QkxaLXNBVVlFVktITElCUURRVXh4VUlQQi03TGRCWkhkVjI0MTU4?oc=5",
     "resumo": "ALMG sedia reunião do conselho da Medalha Santos Dumont&nbsp;&nbsp;Portal da Assembleia Legislativa de Minas Gerais | Fonte original: Zona da Mata",
     "fonte": "Zona da Mata",
@@ -768,59 +472,11 @@
     "categoria": "Zona da Mata"
   },
   {
-    "titulo": "Muriaé: prefeitura de Muriaé - MG abre seleção para farmacêutico na vigilância sanitária - PCI Concursos",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcldHYk1xYzUyYU5OaUhCVnQ3aTBYc2c4QXhJQUl4OE9SV3hCQUZwVFVpM0ZtMjdlbjN6WEVrR3h2TlR3OXVFOWJoclJvLS1YRXVObXdDQVJXNkFBVjlJR1VxOHJ5QXB0RDBBQTM3YmVfekpNNEg3OUx3azFDR2Mzb0xqLVJTM2xsNUZWRkg3TlVDQ3hvTWo0WllWN1RNdzY5QUhXbURZc2ZDcDZTakhEYjFJVjNLWFNyWkNB?oc=5",
-    "resumo": "Prefeitura de Muriaé - MG abre seleção para farmacêutico na vigilância sanitária&nbsp;&nbsp;PCI Concursos | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Muriaé",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Crianças participam de ação natalina em Visconde do Rio Branco - Portal TJMG",
-    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWlI2aFR5enVzNEhRcTFDSk1uR1FJRDBwWFY5NjkwYUxlejBydEFtbk1zaEhsTkZmalpxTmMzSFdpbktMOXl2cXN3cVF3NXhfM01fRUZ6cWtvWml4UTNfcnJneDJvNXZRRDg1eFZmODhsc1BGRXVtX3B4c1VRV1Fvelhad1VES0tPZXpfcEhOdHkzMlBFNmdMY1Rlb0lQRFBYRVVINlVIZWhoRVF4ZmdMb0xjSmhPNWtYb2c0UmF1U1N0RFJkNVVYTGdrREN5b0FKbGRzeTBNa3RJa1JQNjV5LQ?oc=5",
-    "resumo": "Crianças participam de ação natalina em Visconde do Rio Branco&nbsp;&nbsp;Portal TJMG | Fonte original: Zona da Mata",
+    "titulo": "Zona da Mata - Visconde do Rio Branco: resultado das eleições 2026 em Visconde do Rio Branco (MG): como foi a votação no",
+    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOQ1VzbUdha2lNRFd2MUtEYVBabHNRdGxyS1ZueHA1QTNncTJ6T1ZQN29pZlZUNlJjZmMtWC1hUVBrZ2huMFhUelRLRk5WNXpGN3UyNzJQUnQwZXdkUW1EYnFGT1E0N1M0VXQzbnN1VXFtV3dWeEhvYnpOZmt0VlA3NW5FNU9rblMyR3R3M1BmZUhqSV9LbWxhOFVfLVZjcHRmR2lQaGt3clY4ODRFYVh1YzNrMVJWMFlCNEhNZnM4bWtRZXlISnNhMVh1WDVMeGg5dnZaX3lucllLZG40SFpvLU9sVEVUM0JXUGFSNHRKUjJXU3lCX2fSAYQCQVVfeXFMUGprVHBiQzhZM1NpcVFXQjk3bVJjb0dkM1RCWDdEMmVTay1NNFh6NjZiOFRpZkR0eUVGVzJlaVBNTVE5N2gyN2NGMW50Q01vVFlkRXI5emtITW5YRnUxeTlRUFNaTHNpV3dqVWlmVXY2ZmNXUHdzWC0yTy1nRGVGNnNSZUw3clVJbGlwY2NhcVdReFZ0NTVPaV95c1JiT2NuQUZSQk9MdDRJOVFWOEg2aWY4SlBsZnExSzAxbVZyTG9LNkFIMzVXYXRhTGx2STlwZFVsOUZLaUN4ZWsxRDdQRUo1bUxKQWFVVmNJNTRNTUlyNkVKLWN6OUFsbC0yblgzYWthUGk?oc=5",
+    "resumo": "Resultado das eleições 2026 em Visconde do Rio Branco (MG): como foi a votação no 2º turno&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
     "fonte": "Zona da Mata",
     "cidade": "Visconde do Rio Branco",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Oportunidade no Campus Cataguases: IF Sudeste MG abre vaga de bolsa para educação a distância - IF Sudeste MG",
-    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMXF6UkxSSnhlSHhxZlp5SkZRdmc2U2NqWVVkOFR5bVVjQ1hPYUp4ZlA4NUYzNHZVN3FLZHU3M2VTQ1YxWHN3SnF1eFhER1lNeFFoT2tLSVJ5QWFCSUpnY29lTmU2eTI2ZlhxVFZheU1tZ3dsVWMydWp3WnNEaUFUX3V2MEQxN01uUDVOZzNYNTBfcDlvS2lEU18zVnFRZFB3S2tKSFNYS0JEOGVsWUhGSjlpNGMtTFp5ZUd6ZWYwSjZucUdRWUNweTJsY0NqQmRrSmZ5aE04Q1c1MDFsanYweVFB?oc=5",
-    "resumo": "Oportunidade no Campus Cataguases: IF Sudeste MG abre vaga de bolsa para educação a distância&nbsp;&nbsp;IF Sudeste MG | Fonte original: Vagas",
-    "fonte": "Vagas",
-    "cidade": "Cataguases",
-    "categoria": "Vagas"
-  },
-  {
-    "titulo": "Zona da Mata - Brasília: crédito de R$ 360 milhões para socorro a desastres vai à promulgação",
-    "link": "https://www12.senado.leg.br/noticias/materias/2026/12/02/credito-de-r-360-milhoes-para-socorro-a-desastres-vai-a-promulgacao",
-    "resumo": "O Plenário do Senado aprovou nesta quarta-feira (2) a medida provisória que liberou R$ 360 milhões para socorrer moradores de cidades atingidas neste ano por chuvas intensas, enxur | Fonte original: Senado Federal",
-    "fonte": "Senado Federal",
-    "cidade": "Brasília",
-    "categoria": "Brasil"
-  },
-  {
-    "titulo": "Vaga de emprego em agência bancária de Muriaé - IF Sudeste MG",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTzV0VUttTEd6RE9DS0hTVlpidmRkTDNBVUp0TFhFUEtNc0FnWEd5YlpNSFpZcm5ST3A2d0VpdHFyLThVanV6eDBWYmtsbWlOV0ZYLVYzNE9CMlZ4R3JDdHpFU3k5VnkyR0IzRE1FWFFYSkVQOWV4YVhsZHV1QWo2RmtMNTJ6N0FMVjBkbUFvVHBKSGcxQ3EtMExEY1Q4UFpMWTlhTG1RaFA3MmZpMXdSYklGczNVRWZVemc?oc=5",
-    "resumo": "Vaga de emprego em agência bancária de Muriaé&nbsp;&nbsp;IF Sudeste MG | Fonte original: Vagas",
-    "fonte": "Vagas",
-    "cidade": "Muriaé",
-    "categoria": "Vagas"
-  },
-  {
-    "titulo": "Atualização em Viçosa: quanto custa a gasolina em Viçosa (MG) nesta semana? confira preços - UOL Economia",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc2Y1ZnlLbEM2Z3NxQmlqYjAtbUk3Y3h2UDJxdmh3VzdhUE8xa3dUVm1UZU5SM3BEdTNCWEZKT0RvWExXMlE0XzBqc19pVWN3LVJGeEI1WXJwQWR0RnkxdkU1RVN5Z1Z6VHVvUTNPZGJlWkZGR3JoRTZDc1kwOUlZQy1YNFJhTGpRb2xZaGN1X2pWU1EzNDh5TG0tanAxODg1U1ItZmtMcHpQYVIxTXNLVGxkR2VfT012Q1U3eXJvcw?oc=5",
-    "resumo": "Quanto custa a gasolina em Viçosa (MG) nesta semana? Veja preços&nbsp;&nbsp;UOL Economia | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Viçosa",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Zona da Mata - Ponte Nova: ponte Nova promove 1ª edição da corrida e caminhada \"Corra por Elas\" - Portal TJMG",
-    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPX3NDdUxXSzdSdGNzTGltd2dUTG9pSUZHNlBCdGk1ZWFtMGJfSnZ3SVppQnZsdXBLZnI2Y1lidHhBSS1rSDN6NzVFTWpsZTRVUVFsdHRzMXdKYmd2dG1kY3l2LURZUGFyVnYydEk5YnROd09HYmFZSHhPeEdxa1BfVG94WTFLUUE0SmFfMzAtR0w2eTJRa0FHMFFFWVBUREhzY1prME9NNm5QWUJXOUhIZjkyaHA5QnY3X0JTQmhKYldRdXBOMkdaRjJVeVpYS000RjhqSl9GWEF0YkFnV1poRzc5NXY?oc=5",
-    "resumo": "Ponte Nova promove 1ª edição da corrida e caminhada \"Corra por Elas\"&nbsp;&nbsp;Portal TJMG | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Ponte Nova",
     "categoria": "Zona da Mata"
   },
   {
@@ -832,27 +488,395 @@
     "categoria": "Zona da Mata"
   },
   {
-    "titulo": "Em Leopoldina, processo seletivo Leopoldina (MG): 20 vagas para agentes de saúde e endemias - Meu Preparatório",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaEhJMmVxNlY0V3NoYmVoT0czdFZFYmRTUjZIQWU5UUF2My0xZ1BDaFFneHE2WEVFYWt0a0NSanVOQ0dWSC13ZzNGTUFlRmN3S25RSkptNVp5X1VkaGxQclZmWTYyTU5POEFmTjVsZ1d3U0RpUzREZ0RMU2Z5N0RlTmF3TVpnT3E5UHQ0eEdoQ0JyRko3WUJvdFJfMmFtcW9aYzVoVWQwazN2R0ItSGFwMklqVHBkQ0RmbUVleUFUaGY?oc=5",
-    "resumo": "Processo seletivo Leopoldina (MG): 20 vagas para agentes de saúde e endemias&nbsp;&nbsp;Meu Preparatório | Fonte original: Vagas",
+    "titulo": "Recreio (MG): seleção para Monitor Escolar e Motorista; inscrições de 10 a 16/12 - Meu Preparatório",
+    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNNXBBVnBwRndxdmlmX0tiUy1pRWR1OXJLN1E5WEJmVHFyMXRpM3Nlb2dndXctd2NpeGNuVDc0MXlaUzhvQUR6dUZXTWN3WDNSMDd2UTRtekJ6dnZlSU1uZTJxVmQxWkcwUU1kcy1LUHVKSERtSmhrVEdyeEVJRGJ1azd5Q3YwQmhWTS1hUFZjUHVDZ0wwaWMya25RWnVYXzkxbFNuNUZfTXFIckpXblpBWDdEcVJJUnNqYUVjS2E5TC1RRkx2S2otZjl4bFpmY1RyWnVfX1ZHMUdSYTc0cUF4REFuN0IxVEZueDZlZlZKYTF4ZElyLTZGMw?oc=5",
+    "resumo": "Recreio (MG): seleção para Monitor Escolar e Motorista; inscrições de 10 a 16/12&nbsp;&nbsp;Meu Preparatório | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Recreio",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Prefeitura de Recreio - MG abre processo seletivo para Monitor Escolar e Motorista - PCI Concursos",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTHpwNElvc0F2OEVKZlM5ZjYxOHVON2RjR09GXzE4dFNSMjRVUWpLQkdteFZOb2dvYVBjVnljUE8zc1J1NXUyYmVPcXV0VVVxeF9COHNseE4tWTJxZ0RLVjlMNzFTeFVlX1VOeW5IWnBscTFmSnBDdDBPdFV4MVVHM2RJRFRMWkY4TGNnWTI0S0ROYnFZMXBlbGJOYllHaDEyd3pzazZBT2toU3F1WGhoNmZwVEZRbGhNWm5QNjJB?oc=5",
+    "resumo": "Prefeitura de Recreio - MG abre processo seletivo para Monitor Escolar e Motorista&nbsp;&nbsp;PCI Concursos | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Recreio",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Guidoval (MG): confira resultado da apuração da votação para governador na cidade - UOL Notícias",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUGJSX0FFZU9VdVk0SmtkMlR3bzRKSjY1NzdSazJOSHI4amN0ZUs5YW9CMThLYWZ2Z2NsNzVyZmhqOUMwMzVXNWRCQlIxLVBfa0xBX1E0QjRSQ2NxRWlNTUF6RkwzU2dwRGI5dDQtdjUwSk9sNXZOOWthaTlPM0RvUWF4Mm9ERnpZVG1wQ1Vn?oc=5",
+    "resumo": "Guidoval (MG): veja resultado da apuração da votação para governador na cidade&nbsp;&nbsp;UOL Notícias | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Guidoval",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Santos Dumont: santos Dumont (MG): confira resultado da apuração da votação para presidente na cidade - UOL Notícias",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSzFGaEE4ekYtUXBGQmF1cEpPLTk1dURRV1UyQ1QxcmxQQ1kxdGFfVmdmZ0FsaE9uZTdPQTRndng5NDlQRUk4ZUp2NFdHY3Zqa09mblFFQUNqeFRRR0hpZmlPcEk5Q3dPSWhMblNxYmVxcjhCTmlBYXlpcHV2QnVHNlV5aEI4ZEFoRlFMN2dENGJZWjZC?oc=5",
+    "resumo": "Santos Dumont (MG): veja resultado da apuração da votação para presidente na cidade&nbsp;&nbsp;UOL Notícias | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Santos Dumont",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Atualização em Muriaé: concurso Secretaria de Saúde de Muriaé (MG) - Monster Concursos",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOUVWVVJLeGRjMUN0THp4VHJlWEJfZmVOUi0tS19faDBoaGI4a09KMV9yZklYZVVHSi1vc21ibHBtS0RkaTFlaXh4Q2xxWF9EVDFEdWRLUUIxNVhzSEZnZ2JNcENaUW9rcXVPaTRic0swMWxrSkJWREt0cDFrbGpxTnNERHoxSXNudnQyeEpPR00?oc=5",
+    "resumo": "Concurso Secretaria de Saúde de Muriaé (MG)&nbsp;&nbsp;Monster Concursos | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Muriaé",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Zona da Mata - Viçosa: prefeitura Municipal de Viçosa MG abre processo seletivo com 108 vagas temporárias - Qconcursos F",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaGZlV2llRElUc0JoNEFnZWNaM193TnBhaDlOa2lZUVZoZXFDTnVXazJBVXBUS0dlMEhiQjBqd3JWY3JTZnRwc0xwc0dvb0R6bE1MZ214Ul95YWhZank4djUxVEl2RzhFLXVZVTFFVjM1amFudHljb1c1Wjc5S3FaXzBBbHd0RW9Idk44d2ZzX0ZraWNaWDdpRzZiLUlIcDE3VmxxWlhFcHBnNTlhS1ZJQmlsTQ?oc=5",
+    "resumo": "Prefeitura Municipal de Viçosa MG abre processo seletivo com 108 vagas temporárias&nbsp;&nbsp;Qconcursos Folha Dirigida | Fonte original: Vagas",
+    "fonte": "Vagas",
+    "cidade": "Viçosa",
+    "categoria": "Vagas"
+  },
+  {
+    "titulo": "MPMG denuncia prefeito de Miraí por 157 contratações temporárias irregulares - RCWTV",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNampNbFoxZmd1S1EweUdSVk9aMlUtYXZ3Q1lBaFVuTmlPM201aFhMRjZ3cllkajRCOTZ2T2VMVTYyalVSMVpnRGxrUGxMcHd2TlROeEllbEh2ZGExX2xsU3djZTFyczRKUG1TVHRJemtNR3Y1NmhidVhtT1BBYnZkSlhJeG1QcVRtckdyYnJoQ3pfVUlfNXZ0dnFJZmgxZ3ZSMHJDQkNSZXdWMUpDN3c?oc=5",
+    "resumo": "MPMG denuncia prefeito de Miraí por 157 contratações temporárias irregulares&nbsp;&nbsp;RCWTV | Fonte original: Vagas",
+    "fonte": "Vagas",
+    "cidade": "Miraí",
+    "categoria": "Vagas"
+  },
+  {
+    "titulo": "Argirita (MG): siga resultado da apuração do 2º turno para presidente na cidade - UOL Notícias",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRGVpdTJLLURHVFVMZDN4RU1XcHR0X2JpY2R5aEJkZ18wMk9Ba1V1YlNpTWVfQ2h5UlNkVHJtbDNxUmNab19uREUyOWQ5TW0wN2RWYkZHdDBxcHUxZFVZS1ZKSzdJQ1J3VFpaVU9oQ1Y4ZFAwWmIxM3pKay1DRzBLdnY2MHctWjgycC0tVlBNWVpKWU1sNDhDeXRBZVp3UQ?oc=5",
+    "resumo": "Argirita (MG): siga resultado da apuração do 2º turno para presidente na cidade&nbsp;&nbsp;UOL Notícias | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Argirita",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Astolfo Dutra: lula ganha em Astolfo Dutra (MG); confira como a cidade votou - Congresso em Foco",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORDBvYUd1M0xNTGNRQlNDbEs3bzVMUkcycGphYW53OFFCWUdMUzlyUS1nUlZaVlNBOE5HQ0ozaFUybEZ0bUpIQWhpOEs1cUNtaE84cUNzclMxdloybHNOX3ByanVCeGhiUXVMUC1XYWp6RS1WWGpUU09WeUtwSi1Wa3QzcnVIUUtkTnhqZTdOMjY0S21nTVVMamkzNWtqY2ZwbFBRbw?oc=5",
+    "resumo": "Lula ganha em Astolfo Dutra (MG); veja como a cidade votou&nbsp;&nbsp;Congresso em Foco | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Astolfo Dutra",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "CRAS do Goiabal inicia aulas de informática em Além Paraíba - Prefeitura Municipal de Além Paraíba, MG",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZnFDRHdMVVRsSjVTWEhCanA1OS14WnNQeC1KRk1oNUprSEgyajJqdHNZNm92MWNiU20wQjNUMVBFNTZ5UU05Sjk3c1U4bU45aDFRdDZLMG1RaWp4Tl9DTWs5Q2hOckJhX0MwMEtrZlZVWkpEQWZFTUpQWjNVNTk5YV8xOVpwdllSREd5cVF2dVJtQ3FEOVYtZUZvMnJMT0Zq?oc=5",
+    "resumo": "CRAS do Goiabal inicia aulas de informática em Além Paraíba&nbsp;&nbsp;Prefeitura Municipal de Além Paraíba, MG | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Além Paraíba",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Zona da Mata - Recreio: prefeitura de Recreio MG abre concurso com 2 vagas para monitor escolar e motorista - Qconcursos",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZ0NZTmdQTWtQdDFQVU54YlpoT2dHMTFzcTlaX1BVVjFlMnplVlZzT0FnOW56TGtMYjA2dkQ0RWhpWGlGS0w4WWJzbm84MWxOWVAtQ3Q5MDg0ZllVMkVqYnNmSXVhZncyYVd1NEh5SjVMSnBCUHIxcElBeVZTaGxWTzZVam5adGVVR2liQ1JrNUFKajBad0xXcU5BUi0wWm5GUlFXMXI1V0R0UmFyNkdmaVFyTmk?oc=5",
+    "resumo": "Prefeitura de Recreio MG abre concurso com 2 vagas para monitor escolar e motorista&nbsp;&nbsp;Qconcursos Folha Dirigida | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Recreio",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Argirita (MG) escolhe Lula para presidente no segundo turno - Congresso em Foco",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMmhfLUdRaUYwMjQwemhvbWZmajV5X09FdVpTVmZsZlk5SGkxMkxOZjczajRBTkEyRnphcUhDTGtIUzdYc3ppTkhRbE1JbzFKLVFIVmI0NUFpbUp0NGdraXNBYjdLR2FqdTNlbGFxQmp0a3NDQTZVSmtrX2VxLXVlVVA1anQ2OGgtSXFZMnNxeXd3cS10eFdFRGdpWGljcGZYTldGdUNjaw?oc=5",
+    "resumo": "Argirita (MG) escolhe Lula para presidente no segundo turno&nbsp;&nbsp;Congresso em Foco | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Argirita",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Prefeitura de Muriaé - MG abre seleção para farmacêutico na vigilância sanitária - PCI Concursos",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcldHYk1xYzUyYU5OaUhCVnQ3aTBYc2c4QXhJQUl4OE9SV3hCQUZwVFVpM0ZtMjdlbjN6WEVrR3h2TlR3OXVFOWJoclJvLS1YRXVObXdDQVJXNkFBVjlJR1VxOHJ5QXB0RDBBQTM3YmVfekpNNEg3OUx3azFDR2Mzb0xqLVJTM2xsNUZWRkg3TlVDQ3hvTWo0WllWN1RNdzY5QUhXbURZc2ZDcDZTakhEYjFJVjNLWFNyWkNB?oc=5",
+    "resumo": "Prefeitura de Muriaé - MG abre seleção para farmacêutico na vigilância sanitária&nbsp;&nbsp;PCI Concursos | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Muriaé",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Guidoval: em Guidoval (MG), Lula vence com 57,18% dos votos válidos - Congresso em Foco",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQX2wyQzFXcFhZVHFPSl9xc3FXZ0hMQTJFLUwzWUhNRnY4eDZWUlhJR2tVNXF5eUt4QVVEVHBFa09LbldDREZteERuNEs3czJZYXkyTmZRQ1ZlVWJpR3lyOER2a1lSaW9LcjB5UDVHNlo3TkZYMWRNUjV2WndGNGp6a1AzbVVBUWdlS01hUjZsN0ZURlBWQ1VfUTNJQUdNNEVMQkE?oc=5",
+    "resumo": "Em Guidoval (MG), Lula vence com 57,18% dos votos válidos&nbsp;&nbsp;Congresso em Foco | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Guidoval",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Zona da Mata - Pirapetinga: pirapetinga (MG): Lula é o mais votado no segundo turno - Congresso em Foco",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSHY4RENVQVBiTHN2RmxINVJ2RGZQRVhIQ250aFMtTzN0eVRCb3lQRDNVeHM4b0M4UmJKSTRZY3ZhRk1NX3Bfc05HTk51WDR1aExheGJpTkdOYlNnTm40VGNBMkFFZWZOQ0N2dk01Qk1ZZkItbC1HQ1pxdTRQYTh3UjFHTnlxVHN6OHJzUUhCMnNIZGxDSlRjZ0JkWTQxQXpU?oc=5",
+    "resumo": "Pirapetinga (MG): Lula é o mais votado no segundo turno&nbsp;&nbsp;Congresso em Foco | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Pirapetinga",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "IF Sudeste MG publica novas vagas em edital de cursos técnicos a distância - IF Sudeste MG",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRkFVQzhYdm5NNmZPNXF0eU1VRVUzV0g0NGlJZFc4R1RVTzhIWmhGTXFPQ01MT2ctYjJ4QzdFS3I5TjJ5VnFWMlc2YXpsMUdZZ09sYlJHWURncFowNDJaLVVNVU51b1N6UDFGUW1uaVoxX0pEcEUxeGo1SnlOWXVPTmUzM1hLajFfY2lqbVZKX0NLNDhITlFmaEMycXFreXp1VjFTYlluSk9INFRSbUZxSmdCZVViTVNEblY3QXVHRjdqSGt1U2loOWln?oc=5",
+    "resumo": "IF Sudeste MG publica novas vagas em edital de cursos técnicos a distância&nbsp;&nbsp;IF Sudeste MG | Fonte original: Vagas",
+    "fonte": "Vagas",
+    "cidade": "Ubá",
+    "categoria": "Vagas"
+  },
+  {
+    "titulo": "Laranjal: resultado das eleições 2026 em Laranjal (MG): como foi a votação no 1º turno -",
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQckYzZVZpNUQ1MWNzM2xwZENiQlFseG5xMDYwZWJVVUNxekpobUFZNnNrQU5FZmdtV3k3NVNzMjNqRGljRjRoUVBCcUpjNjctcmFhcXFMUjhzRWc3UTJDRVZQeU94aGFlUnlvdnNYNUhhRGk0ZjYtVnVIQS1IbVpsUjJLM0ljZFozdXFaU19lakh5RnV5Rmxycm9IVmd0bUpERGFINmdrbmVwdDFNTDVoVnctbm8xdVVxMnVYUEdtVHJCdVJKTFctU0dOdVV5dGU2aElBalVLTXFwR1I5WVJKREtBSdIB8gFBVV95cUxNUmJzTDVhcTdoRXJnUEFKclI5SEQ2bnlaVS10RHJRaE9nejFfQ050YlVEMGJmeTBfNjAtbjFvaFRpMkxfa3B3eFFlLTlmZkwyRll2UXpiVG52Wm1kV3FaamVlWEdxRWNEcnVwSHdNaXBDdWRlSHVuQlczbFB2VHNqOElnZEh2all6c2Q4U19fU01aR2VwaTBzaVRWZC1GN0xYVU5QRGw3dFhFVjB5UXdPT1lFSVh3ZVo2bWhZbFlkNDY4d0ltRi12elVkRHZIWnpfNzJzR0EzSXpYQlJKUzhMOEhjblFrY3V1cEkteUg2amE3QQ?oc=5",
+    "resumo": "Resultado das eleições 2026 em Laranjal (MG): como foi a votação no 1º turno&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Laranjal",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Em São João Nepomuceno, programa Mulheres Mil: IF Sudeste MG abre inscrições para cursos gratuitos em São João Nepomucen",
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPY3VScnoyNkN3WXFDNFJZRlpGLVBkYW9pOURIMTFxYzlRUURyb3JYWm94WHEtRXRtaVJSbWRmNFMybF9QOFJIdFdhOVNwTS0yVjZtSnhnQnRINVBXTFR0QmtfT0pYSXE3Ni1qcXAtN0xvbmhEOUQ3VjFNWkdYV0d6c2g1SjNtZHZEc0hROVY4NzM2UnVLd1d4LWhvM2o0WWZBTFJ6aW1UZlo0bVBiSGhYWk53YTdLWHJoWFNFcEdSRVhZWDV2UHZsTktIX1JEcXpjbXBJdXN4SlZoOUFGUUpTblVCVUppZVU?oc=5",
+    "resumo": "Programa Mulheres Mil: IF Sudeste MG abre inscrições para cursos gratuitos em São João Nepomuceno&nbsp;&nbsp;IF Sudeste MG | Fonte original: Vagas",
+    "fonte": "Vagas",
+    "cidade": "São João Nepomuceno",
+    "categoria": "Vagas"
+  },
+  {
+    "titulo": "Rio Pomba: acidente na MG-133: Idoso morre depois de batida entre carro e caminhão em Rio Pomba -",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaTJVSU4xSFZPY1UwbGN6eE9OSXp0OWc2a2tmTVA1bVFTZ1Y4Q2JSb0lVMHdYNW9HMlFkQVM2S3laZjNPamV4ZExfazY1V1dOVXFYY0JIWE96MEZvMTF0VHc4SFNtaGtCaVBWT2QydEI3SnFzNTRZUmlSYjdjREhNeEpNdWlyTW84YXB3Y2gxU3hIU0t2R2hsUm94U242RTdzVnhnTXVTX2NmRU5udGd5RWM5dGVIWkdhbjlMWEdFejVxUGxNVlVFb2hqZzFsejJSbXpURlYxY9IB5gFBVV95cUxOanhiamlaWUxjbHdmN3BMeldyeVZpY1FPaEhyczAtYTFSb2ZRQmUwSlMwUE5MeU01RkM0LWFvMi1uV2pHNGRKVUlGWGlpeGRjeDlDVjNLRDNVOFdSTUkyVTJSYWhtZmpFTHJuZXhFSGpCVmZoc2dPMFVPOTFsbVg1RTdkUVdYaTJIcDFVTXdBSkdKSjNhN0o1NFRWei15RDdlTkZyU1pJbDB0ZDktSzRGN1ZQWlhBOGwxZGFjVjFNT25jWDBvOUxtSVZmWWpDTnp4UFNpODVBSVRGcjM3WTYwX2NQNXR4UQ?oc=5",
+    "resumo": "Acidente na MG-133: Idoso morre após batida entre carro e caminhão em Rio Pomba&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Rio Pomba",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Eleições 2026: quem foi mais votado em Ubá (MG) no 1º turno - O GLOBO",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOM0t3WEQyeFhkbTFnVmhUMFRGWEEzalJEQmN0Qm9kZ0FTZzU4V2hINFdrNFFIZnpmQnpBZmk3VXdHV2Fxb09iaGZUZFpGamhlaUNBR19CUlg2bzlQVC03ckplNmQyODVucXB6VzFIZ05TQWhHeGRPZHZlZ0NVNzlNMjdVeG84U3NGSFdib19VMjJPVVVoQ0J0bXBfVVYwWXE2c0dvMUd6SlJ2dWdoSmowYldEbFdBN19IbUgxVmVYTHdmcExQemJv0gHWAUFVX3lxTE8wUFJCSWJrSjBSZ2k0OWl4dk8wQ1BpNzY1QzlpLUltcHptbzNDR2xSLTg3MEx6TDFVSU1Ubi1YM3A5N3d6NVZubl9KTnYtZGVpNGdrMER0SWVkYWRXU0xjTEtvZTFEU3pBQVZXalJENGM1LXpNeHU3QU9VQWgyMzRiSEdkNXhxcFlzRlpzbFNFTGhuNDNKOTZKRmZ5SEEtZkJ2TjE1NDlzdXNwaVhGR1JsZjBqY2R1UHVYeDJ0bVJycTVMSUJTclRaMWZSLXBWNlpJM1kwNWc?oc=5",
+    "resumo": "Eleições 2026: quem foi mais votado em Ubá (MG) no 1º turno&nbsp;&nbsp;O GLOBO | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Ubá",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Preço da gasolina em Leopoldina (MG): veja agora os valores desta semana - UOL Economia",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcGRsMWNSRmZfOTBiM2U3NkVIRXJFQVBxa2pQREFVTFJxd0k5M01IX1N3RndrODlseTNfbmh5ajNkcUgtZWJnU2swajRzYklndWI2OXk0aDVPNnBSSWZVVkIxSlRrci1lRGFERVJHU1AxTjNPS3NzV3BXcF9IT2t5alZWZGJZRlEtU3g1elJmQU9yaWdxQ1lKVzFWbFIzMFEtckF1Y1c3SmpBRDhMcERaVHJrMGo4T2Vyczc3MzRwZW1QY2k3S2c?oc=5",
+    "resumo": "Preço da gasolina em Leopoldina (MG): confira os valores desta semana&nbsp;&nbsp;UOL Economia | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Leopoldina",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Brasília: vídeo: Estatuto do Aprenafirma volta à Câmara após aprovação no Senado",
+    "link": "https://www12.senado.leg.br/noticias/videos/2026/12/estatuto-do-aprendiz-volta-a-camara-apos-aprovacao-no-senado",
+    "resumo": "O Senado aprovou a criação do Estatuto do Aprendiz, com regras sobre a aprendizagem profissional. O projeto PL 6.461/2019 traz regras sobre contratos, deveres, direitos e cotas e p | Fonte original: Senado Federal",
+    "fonte": "Senado Federal",
+    "cidade": "Brasília",
+    "categoria": "Brasil"
+  },
+  {
+    "titulo": "Pirapetinga (MG): confira resultado da apuração do 2º turno para presidente na cidade - UOL Notícias",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOHVValRIcUtfV2IyUE1TXzlrOXhrT1QwYndsWHloN1RGYWFxRVhCZWR0dEtQQkRLZkpOdEpsS01uMGRwc1BRRkctLVM1RFlvSGZncGJQNTdUbUNFZGdXSFdBQWxGS3lycmdHbExqd1BVVGFYUEtoQmliY2ViNFVtdS1faXd4WDZNZXJtcmxfaXBUUFZraFI0S3lYX2pHMkM0cEdOSjFSTDhCWWJtam96eA?oc=5",
+    "resumo": "Pirapetinga (MG): veja resultado da apuração do 2º turno para presidente na cidade&nbsp;&nbsp;UOL Notícias | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Pirapetinga",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Processo seletivo Prefeitura de Astolfo Dutra MG tem 1 vaga para técnico em enfermagem - Qconcursos Folha Dirigida",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSUpjZVp0YmFPZ2tsdlR1a3JKdUdrVm95aE9OUEYxb1dRLXMtQ1JtUXFaLWV1eTkxQlNqMzc1Z0p1SVdfWDJvdXNITnpEcHdXdHRGbWpqQXBwOFEyaTAzc2FGT1R5NnpWbjJKakxWYTV3QjRpVlYyZ3lsVFV3VF8zRFZTYUducDI3WTNmck5aWVZVXzBDTDUtQnNRelBwWWdfWWVqa2ZVaUQ2VVo3cVg4TTFfalNlaXVK?oc=5",
+    "resumo": "Processo seletivo Prefeitura de Astolfo Dutra MG tem 1 vaga para técnico em enfermagem&nbsp;&nbsp;Qconcursos Folha Dirigida | Fonte original: Vagas",
+    "fonte": "Vagas",
+    "cidade": "Astolfo Dutra",
+    "categoria": "Vagas"
+  },
+  {
+    "titulo": "Em Além Paraíba, dESFILE CÍVICO — 143 ANOS DE ALÉM PARAÍBA A Prefeitura Municipal de Além... - Prefeitura Municipal de A",
+    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPS3REenlPTGhoUVNCUk5pT1R0LUVYQS1TZGMwcUJQdzdpMGdUM2xMS0xLTFZQaG5sTEQxV2pySUZpcGllWVhKQ3FoNjMyWXQ4X1otdFYyN3Jaa2FubmhDQzh0bkZDZ3BmRDFyRXVkM2RQZ2tNQUVaaV9DSTlfdXdJYTRyWGZ2SnFCOG9TakRHMkVkMFE1NkJVODU0T21WOGxjM3pjbHBnNHFlZjRrTHM1XzVtNGk3NmxPMV9NcV9UR1FWd1c0YUVoS0NNM05CMGg1dFV4ZkVHemFRRjBpeWdBNnNnbUFhTUxuaWtKN2Zn?oc=5",
+    "resumo": "DESFILE CÍVICO — 143 ANOS DE ALÉM PARAÍBA A Prefeitura Municipal de Além...&nbsp;&nbsp;Prefeitura Municipal de Além Paraíba, MG | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Além Paraíba",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Rodeiro: prefeitura de Rodeiro - MG abre seleção com salários de até R$ 17.412,12 - PCI Concursos",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRGxsWW9wU1MwYXEtMzdyTlJtcEQ0QTdGRUZOcWpua1BlS0V5a3ZqSWVwYnpnRmlnTDJfUjQ0eWQ2V2g1R0pfMEFwajRpdGVIOC1CMFBMN3E5WldSWkNaa21abUpaQUFoN05taUVnME9iemxaQ0hpSTNabGgtMlNybWs1ZG1wNkU2bG9PeERpNk5ySktWbXNzSEQ5NlFaSnlJMHo1TF9QZw?oc=5",
+    "resumo": "Prefeitura de Rodeiro - MG abre seleção com salários de até R$ 17.412,12&nbsp;&nbsp;PCI Concursos | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Rodeiro",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "PF faz operação contra compra de votos com cestas básicas e gasolina em MG - Metrópoles",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORmVNMENRZmNJeTIwVkhiM3kzWFBRWkRQdmE5Zmt4YmtROVlpU05oQ3FEZWkwNDY2Z0Z5YmRVeG5TNnJnVlJmYzdUOHoxc3gxaVQ4QzllS2dlQ1V0eVdtSEJMT2lIcFd5cDFFcG1qeXJLRTlwcTU0aUNsUHpUY19LU093aEtVY1BMMGhlY1JqTDdBU0hXMHdoSFpILVJIanI4QWJybGxJN3preEpNYnFGN3JMTnBVT2J6NkNjWWRlXzgyamNO?oc=5",
+    "resumo": "PF faz operação contra compra de votos com cestas básicas e gasolina em MG&nbsp;&nbsp;Metrópoles | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Palma",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Em Ubá, acidente entre carro e moto na MG-124 em Ubá deixa um morto e ferido - RCWTV",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSTJWMHByeG51ZTBEZFBsVFRFSUVuVGsydVdkOVktUFRPbnI0cE0xZzZuQlJtdmtCRE1TNjdsc1JsMV84ajhvMXFsZWJtSDNKWTNKTVMyTGVERklDT05HT0J5MElQREt0MUZhczQtSjFwMFpzNnkyQWVwWXctM29hbzhjMVNzazA0UUhNS3dlNDVWeDdmWnl6eHRhMzUxVnRrXzgw?oc=5",
+    "resumo": "Acidente entre carro e moto na MG-124 em Ubá deixa um morto e ferido&nbsp;&nbsp;RCWTV | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Ubá",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Carangola (MG): confira resultado da apuração da votação para presidente na cidade - UOL Notícias",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRW55X0RiREJ0TVdXXzI0MURLWWxUWlVFVmJOWmxOeDBoVUs2SlFsejI1OEQzb2tQa2J4X0ktY2doREhSRlpwS0lnTU1GQlpMTnZvSUN1TjdlN0dZOThaX0RnX21sN0ZFOWJ3bmZmcTdvbzBqXzVOMFJqLWJBNHJ2Z1A0RVJEZXRvVXNzSWIzWQ?oc=5",
+    "resumo": "Carangola (MG): veja resultado da apuração da votação para presidente na cidade&nbsp;&nbsp;UOL Notícias | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Carangola",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Atualização em Brasília: vídeo: Indicação para ministro do STF ficará para 2027, anuncia Davi",
+    "link": "https://www12.senado.leg.br/noticias/videos/2026/12/indicacao-para-ministro-do-stf-ficara-para-2027-anuncia-davi",
+    "resumo": "Após encontro com o presidente Lula, o presidente do Senado, Davi Alcolumbre (União-AP), disse que a indicação para ministro do Supremo Tribunal Federal (STF) ficará para 2027. Em  | Fonte original: Senado Federal",
+    "fonte": "Senado Federal",
+    "cidade": "Brasília",
+    "categoria": "Brasil"
+  },
+  {
+    "titulo": "Rio Pomba: rio Pomba (MG): confira resultado da apuração da votação para presidente na cidade - UOL Notícias",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcHVJMW1sN2RZY0tOamFWWV9VTHFYdHpZN1FlYjctdEJENWR4cXo1YU1mM3VlWTFSbmhWTFRxZDc0ZFpia3ZudldvT2RLQzhlNHh3cktWUE1FSDgtU0tLMUdyZVJkcUplYWNod29VREJVaVltRmlWdVVwZ3RqbTI0N1hITlBhYzN5Z0Z1b1V2RQ?oc=5",
+    "resumo": "Rio Pomba (MG): veja resultado da apuração da votação para presidente na cidade&nbsp;&nbsp;UOL Notícias | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Rio Pomba",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Oportunidade no Campus Cataguases: IF Sudeste MG abre vaga de bolsa para educação a distância - IF Sudeste MG",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMXF6UkxSSnhlSHhxZlp5SkZRdmc2U2NqWVVkOFR5bVVjQ1hPYUp4ZlA4NUYzNHZVN3FLZHU3M2VTQ1YxWHN3SnF1eFhER1lNeFFoT2tLSVJ5QWFCSUpnY29lTmU2eTI2ZlhxVFZheU1tZ3dsVWMydWp3WnNEaUFUX3V2MEQxN01uUDVOZzNYNTBfcDlvS2lEU18zVnFRZFB3S2tKSFNYS0JEOGVsWUhGSjlpNGMtTFp5ZUd6ZWYwSjZucUdRWUNweTJsY0NqQmRrSmZ5aE04Q1c1MDFsanYweVFB?oc=5",
+    "resumo": "Oportunidade no Campus Cataguases: IF Sudeste MG abre vaga de bolsa para educação a distância&nbsp;&nbsp;IF Sudeste MG | Fonte original: Vagas",
+    "fonte": "Vagas",
+    "cidade": "Cataguases",
+    "categoria": "Vagas"
+  },
+  {
+    "titulo": "Lula vence a eleição presidencial em Viçosa (MG) - Congresso em Foco",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdkJzRVJIZnBkZjJiblo0Q0FHR0xxZFhqb3dlS0tQa040V2p3dFltU21DTHN1NXV4ZGZjQXFqdFhkS2EydEdHQlVqYVdCWGZwOUgzRUF6VEcwY2NnT2ZmNXgtV0l5LXUwTlRrVFdoak16cERzMGF6UENNUDI2aWgyMWV0TnZoaVFxX2liNXVtY2p6ZjBYQW9nQXkzRU4?oc=5",
+    "resumo": "Lula vence a eleição presidencial em Viçosa (MG)&nbsp;&nbsp;Congresso em Foco | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Viçosa",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Vídeo: Mudança na quarentena para agências reguladoras é adiada para esta quinta",
+    "link": "https://www12.senado.leg.br/noticias/videos/2026/12/mudanca-na-quarentena-para-agencias-reguladoras-e-adiada-para-esta-quinta",
+    "resumo": "O Senado adiou para quinta-feira (3) a votação do projeto de lei que flexibiliza as regras para a indicação de dirigentes de agências reguladoras federais (PL 2896/2022). Parlament | Fonte original: Senado Federal",
+    "fonte": "Senado Federal",
+    "cidade": "Brasília",
+    "categoria": "Brasil"
+  },
+  {
+    "titulo": "Em Miraí (MG), Flávio Bolsonaro vence com 52,71% dos votos - Congresso em Foco",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRk1fYVFPMlhzVGEzcndaUktqZk4yMi1Ga285cXdjbklPUTBWam9MQ1pSVWIxb0pqZFdqYU9jcW5iN0tjNm5adDVwaTlWMkt1ZzFDYVkwUWJpVU9ja1FlSjVUYmlFbFV2cEdTN0NuX3F4eXNOTm5SUFFVOTQ3T3FKVzZKaWFuRW1OM1p3c1FmVjZjSGNjZERfTTVDNUVsT19TS0RURHlPSQ?oc=5",
+    "resumo": "Em Miraí (MG), Flávio Bolsonaro vence com 52,71% dos votos&nbsp;&nbsp;Congresso em Foco | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Miraí",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Pif Paf oferece vagas de estágio em Belo Horizonte e outras cidades de Minas - Diário do Comércio",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9NWmhoMnRWa0dXN0NxYVNySnRfRFR2ZVo1a3poc01TdmlEaHBrNWZtQmR6WDU2SlZ3RW9QVW1FYkJVX0RQVDlrY2lvbVEwRWJTWkRFeVZxZTBBWU80elhvclZKMEdzUHo2Y3ppTElmYzRKYUhS?oc=5",
+    "resumo": "Pif Paf oferece vagas de estágio em Belo Horizonte e outras cidades de Minas&nbsp;&nbsp;Diário do Comércio | Fonte original: Vagas",
+    "fonte": "Vagas",
+    "cidade": "Visconde do Rio Branco",
+    "categoria": "Vagas"
+  },
+  {
+    "titulo": "Zona da Mata - Muriaé: processo seletivo CISLESTE Muriaé MG abre 1 vaga para motorista - Qconcursos Folha Dirigida",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOHhxZS1XMHVhYlF5ckRISXF1WVJJNEdyeTg2TXBqWmZNZjgwcmdILXJxejVKdEhhUHNnMUV1cTFkWklLd2cya0NHUTV5dFo4a0VLVmJHX0laYTF1TlIyWjJya3B1UDVVM0FFdXo3MC1kM3A5eTF4ZXlGNTZVVGM3NnY3TUJoOXlwa3hkQkNVb3BPdGJfbFUyV093?oc=5",
+    "resumo": "Processo seletivo CISLESTE Muriaé MG abre 1 vaga para motorista&nbsp;&nbsp;Qconcursos Folha Dirigida | Fonte original: Vagas",
+    "fonte": "Vagas",
+    "cidade": "Muriaé",
+    "categoria": "Vagas"
+  },
+  {
+    "titulo": "Em Itamarati de Minas, itamarati de Minas (MG): confira resultado da apuração da votação para presidente na cidade - UOL",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZ2VhcVo5a2JkbDVJOWY2aXptOFo4d3JLbWVONjJrdUlaQVMyWHR1T0VKVHJOYXlXVUhLYWxrQjZMSkJYSFIwYkR0d3BRaFV6d3ZvaVR5Uml4U2RKYWlLeEZtZXliT1Q3aXNQQXdaR2cxcjQ1a0ZBWDlNRlJGYWJ2YllSWDlldUhwNTlNUU9rNmR3NTlTOGVmU3UxYw?oc=5",
+    "resumo": "Itamarati de Minas (MG): veja resultado da apuração da votação para presidente na cidade&nbsp;&nbsp;UOL Notícias | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Itamarati de Minas",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Prefeito é denunciado por contratar 157 servidores temporários mesmo com concurso vigente em MG -",
+    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMmpXTnI4d19lWDczV3ExS0xSVnNwOVhHeGxmRDcySDJOWk5vWGI3NkZwc3dOZTBpVFFTbkEzQkFJMTJEYkFLXzBjbDBMZ0VmWEhpdzlHVmdSMDRDR0tDQmtSRHRQbkV0Q2g2dnNfNjgzWXUwZUVHbVZ1aE11N1BYdVRUQXV1MGtuTHdZa2x0QnA2Z0Zld0ZXRG9EMGpGTGNJNGFtbXRJNmZrZVNXT1l6X0h4NzdqbjlZOWRmOHIwY0FsZmpjXzVIMzgwU0h0N1VkLW5iQUtEMzU1YzV4aXJYWGJrN2xWWWV2elVOSk930gH8AUFVX3lxTE42cm5LNVVZSENJbk00WGpTQlVsOExEcGNadV9UakFjeS1vX3JZLUJsZV93UzFfcnNCbTZ1NFhhRWxMTkxnbTNoV2ZuVnlCWXhDZFEwbmZ4R29GR3NxTV9ld3lISlBuaWFEX0tCcmtUa2JUQ3NHbXZNR3JqT3pLQjZmMUFaYW9iRWNQYk9HNTlVTU15WldiVVBGY1pxd1RMT2JKaEJZczBnSzcwSE9sZW03a2dkTHBFbFNxZlpLVkNPVUNrYkQ0SDJjVUw1TTdDYXc4RXZFaEZ1UnFkUTJTRU9qeFNSckVBRzAzNkZCWlV3LWduMk5HaUVJdkd6eQ?oc=5",
+    "resumo": "Prefeito é denunciado por contratar 157 servidores temporários mesmo com concurso vigente em MG&nbsp;&nbsp;G1 | Fonte original: Vagas",
+    "fonte": "Vagas",
+    "cidade": "Miraí",
+    "categoria": "Vagas"
+  },
+  {
+    "titulo": "Acidente entre carro e moto na MG-124 em Ubá deixa um morto e ferido - RCWTV",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSTJWMHByeG51ZTBEZFBsVFRFSUVuVGsydVdkOVktUFRPbnI0cE0xZzZuQlJtdmtCRE1TNjdsc1JsMV84ajhvMXFsZWJtSDNKWTNKTVMyTGVERklDT05HT0J5MElQREt0MUZhczQtSjFwMFpzNnkyQWVwWXctM29hbzhjMVNzazA0UUhNS3dlNDVWeDdmWnl6eHRhMzUxVnRrXzgw?oc=5",
+    "resumo": "Acidente entre carro e moto na MG-124 em Ubá deixa um morto e ferido&nbsp;&nbsp;RCWTV | Fonte original: Vagas",
+    "fonte": "Vagas",
+    "cidade": "Ubá",
+    "categoria": "Vagas"
+  },
+  {
+    "titulo": "Resultado das eleições 2026 em Viçosa (MG): como foi a votação no 1º turno -",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMGpXbHByZkRqeWVtUUpYWEtsVjllUHJ5M1JhRkR0cldPcXRmQ0pMQ3FaWERWNUtIUkllNTQzeTlYallFUHdObnZYSV9MY3h6OTNDeGNDbzhmMUdER1RFOEdURjhWQkZ5WUdyWmtfX3laVnAwZFBoVGVtWHdDTkdMTlJmU0lwRF91cVlmQlFYQUJad0tfc3BFVDJaNEViaEdSMmdOY25UQXFkeUNnQ1l1eVFta3ZualVfcF81a1p0M1h6aGVZWXRFX0hlZkdSRWNKTzRoMjZlb2VvVjRiMnMtS9IB7wFBVV95cUxOTU1FakxZR1hvTnlUZzVEYmh4UzNSLW9fNFdlVGVRX2FoZDZpRjNxUmhOOHA2ZUZFcTk2OGY3LUExMkxmREJDemN0cVF3alZjeExRNDJMb1ZqWGN3QlJOdHNpaHVacEVJX1ZiZzNPN2hjN3dNWmNuZDFCMTB2QkNsV3A2UlZ0enpVZDNfak1uNXJKSmdXLWxsUFV2WHZkWFBGd2FJOVkyM1dtc2Roc21YZ0NFSGdwbm9IQ0ZtOGhXM1I3bXhwVXZWMGdRM0dCRzROVl9PMUdJWDl1VERMWGRmRDNIYkRkSW9jdkl2Y1IyQQ?oc=5",
+    "resumo": "Resultado das eleições 2026 em Viçosa (MG): como foi a votação no 1º turno&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Viçosa",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Tocantins (MG): siga resultado da apuração do 2º turno para presidente na cidade - UOL Notícias",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMlh0TkM2aDFpS21abVM4WE9wSGxSTjNoLV9xUTl6b2Z5NG02M05aaUdCc2hEUWtySWNZZmMxOWpYZmZrWGNpX0lrZ0UxRmJMRDZMaWR1MF9KSlBTbVpPZ3BqMy1uZ2hQaGhkeU0wNEprMUNjWUhEZWJBLWRZeFBJZ3pZZk9NdXJ6WmZReG14S1RQUGR6VjdNN2RjbE9VNVE?oc=5",
+    "resumo": "Tocantins (MG): siga resultado da apuração do 2º turno para presidente na cidade&nbsp;&nbsp;UOL Notícias | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Tocantins",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Prefeitura de Leopoldina - MG divulga edital de processo seletivo para Médico ESF - PCI Concursos",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVzdyemNGbFN2M3U1Y2VEdlpGR0NMTHZsQkc1b0VHZXdqcnRjdG91Si1pektjZHljOTJLVVVlOFFFYjA0Nmo5WjhWb2kxMTFCUzdlRDBybzEzSjI5S3ZNVE0tZGlGZlRmOEg3YWJuNC0tbDlCcDBIVWZyXzhialFsLUlLM0NsLTNFRmxCRm8ycDJqazRPNXVjUmJKcjNLUUFhM3lBcVR6VXlTazNkTFM5MHdWcm9YNnhXUUZGZw?oc=5",
+    "resumo": "Prefeitura de Leopoldina - MG divulga edital de processo seletivo para Médico ESF&nbsp;&nbsp;PCI Concursos | Fonte original: Vagas",
     "fonte": "Vagas",
     "cidade": "Leopoldina",
     "categoria": "Vagas"
   },
   {
-    "titulo": "Mais de 500 oportunidades de emprego estão disponíveis no Vagou JF nesta sexta-feira, 28 - Prefeitura de Juiz de Fora (P",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9mRzNWN0Y2OFNRUl9FelVPSjlvOWlGYVdtSzBrU2dNVW5UMmJFMlVoaEJuY3BKd01sbldCaGRjS09TaDctWk9kendZV3VtS1NsT2lidW9RX0Jjd0ZwdmdYTDY2ejN4bFF6cFpZbFBqcXpMd2ZHeDFCcm5WRQ?oc=5",
-    "resumo": "Mais de 500 oportunidades de emprego estão disponíveis no Vagou JF nesta sexta-feira, 28&nbsp;&nbsp;Prefeitura de Juiz de Fora (PJF) | Fonte original: Vagas",
+    "titulo": "Em Muriaé, vaga de emprego em agência bancária de Muriaé - IF Sudeste MG",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTzV0VUttTEd6RE9DS0hTVlpidmRkTDNBVUp0TFhFUEtNc0FnWEd5YlpNSFpZcm5ST3A2d0VpdHFyLThVanV6eDBWYmtsbWlOV0ZYLVYzNE9CMlZ4R3JDdHpFU3k5VnkyR0IzRE1FWFFYSkVQOWV4YVhsZHV1QWo2RmtMNTJ6N0FMVjBkbUFvVHBKSGcxQ3EtMExEY1Q4UFpMWTlhTG1RaFA3MmZpMXdSYklGczNVRWZVemc?oc=5",
+    "resumo": "Vaga de emprego em agência bancária de Muriaé&nbsp;&nbsp;IF Sudeste MG | Fonte original: Vagas",
     "fonte": "Vagas",
-    "cidade": "Santos Dumont",
+    "cidade": "Muriaé",
     "categoria": "Vagas"
   },
   {
-    "titulo": "Eleições 2026: quem foi mais votado em Viçosa (MG) no 1º turno - O GLOBO",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTndVcS1oN2pZR2FKcGVkSm1LSUJKMzFVMFFSdGtnUVY0d1dheFd4TzlMd29INVhFNEpleWdQR0FPckZhZThiUkZIYXRmenI5VHc4WTZQOHRybzJ0dUR4TmxzYk9MWWJhbndrUDJrc3NRWmcxZDRhU1BLU3oxTmdlTFN4YXhXTXVVYjVuQldMRWkySTZ1ZWswV3lEdTdiVW1ERTBVWGhnVVZ6SzBLek1EUmJCVDJfZzREdjZqSnZfTVZDRUFLdWs0eElLTdIB2gFBVV95cUxNcDZQZlBNTlZjeU1OODRhdW1lMGgxalVOOGFWWUUzQ3JCdzh1SHBfQm1sdl93Y2FVWmdzazUxbUVWVnpKTU1yRVpfVVI5RFk3bXRVcjB5WkttalJOVjkzdF9NLThCLUdZUGI4RGJrbGh5UlMtZTA0aVpfN3RCT0xfLUlqcmNxc3FCNDZ4b2RtQmFZOU43VzFmcXNpTlpBVDgwQmZTUGlFckNGZHFjY3lkVmFfREVkRU5zUFN2UkZMSkREdGxNOVpPNHlSRG90dzJFVjZyY1daaU1jUQ?oc=5",
-    "resumo": "Eleições 2026: quem foi mais votado em Viçosa (MG) no 1º turno&nbsp;&nbsp;O GLOBO | Fonte original: Zona da Mata",
+    "titulo": "Além Paraíba: professor de além paraíba reverte dispensa discriminatória depois de câncer - RCWTV",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ2xkMXNTekI3TFhaM3Z0NDdiaFM4QXdOWl90ZTNmWDNONElfTm5WM2hxSzVRcHIwa05rS3JsTXltSnVLUXdRbEhxeVptSUxQay00bGJGYmR6enVjTDNhWS1xU2pVUHB5WG5OS2szV2p4dkRRUUx5RW9yTGgzSUkwRnR6ODMtOUYxRjNCN1R3Mm5USVJMRHNITzJEaXJZMVp3M0ZhdXZ3?oc=5",
+    "resumo": "Professor de além paraíba reverte dispensa discriminatória após câncer&nbsp;&nbsp;RCWTV | Fonte original: Vagas",
+    "fonte": "Vagas",
+    "cidade": "Além Paraíba",
+    "categoria": "Vagas"
+  },
+  {
+    "titulo": "Além Paraíba: a Prefeitura de Além Paraíba informa que o pagamento dos servidores ativos será... - Prefeitura Municipal ",
+    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNajhTb3NuaGduUEkwQ2lqT3hqN0tOYkZreXhvMWJ2TV9UdXp0WWlCVV9mc014a0JzMFJ1S3B1ekg4WS1BMFNTQlZPZWdMMmZydWhReDF5VVR1ZTZfUzRTenNFcUotcEdock9tUEpsWFVyOFZjZnowam5vOF9TN21SaTB6UURoQzNObkQwcXpoZjM0T09xZ0VCYThGUlRDXzgyem5RQm10TkZWcXl1a01ma05sZ21oaFZ2WVVtV1hGa3NfVG9kNWxSMFVZNzkxSk5IVTE1VkZqYnBqX3p4YXdFSW4xN2VURVhnVnBQcEZ1emt2RG1uSFV1Yg?oc=5",
+    "resumo": "A Prefeitura de Além Paraíba informa que o pagamento dos servidores ativos será...&nbsp;&nbsp;Prefeitura Municipal de Além Paraíba, MG | Fonte original: Zona da Mata",
     "fonte": "Zona da Mata",
-    "cidade": "Viçosa",
+    "cidade": "Além Paraíba",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Tocantins: resultado das eleições 2026 em Tocantins (MG): como foi a votação no 1º turno -",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQ1lNR240NkREaG82cndaMHR0X1NsX0JtQ0FkZDl4VC1aQzZPNnFZeGdoV2tGZ05SbzJkRFpFeDYyQzg5RzJVMEZHY0FqWlN4RzBDQjZSM19YcDFrY1FsaFhKTHdIOTZDc1pwWEp5a3hTVklVQ3ZucXJsN3RBbG0zaS15NndsMi05a1JHcV96ekFoUlJnX24tZzJjdE9DR0hJRTF4QVo5X1ljTUoxN2Y1MkhfV2ZZM3MycHFMb2ZnRXU3eFg0WEI4X1MwZHpmWHZCeUhUX1BZVDhhT3VCanFFaUJZZ2HSAfMBQVVfeXFMT2dDbnl2aFA3WmpfblJkUGFSR2U1Q1lPWVY5LWJmVGJYRUlUbC1KR1h4MGRGQmlXVFFfOGpENFVndHUwZ0lMZVRMakdRbzFZLTNnbmtDNTdJdHprSTAzSG9raGdUMm41N1FsSk13VEp2azhjSXBrSVVmOWlzWXZIZVRiNkxlT1k4VHZETlU0bWFZX25kVGRCZXdCOXZzdGt6ZDNJVF9sdDZnZ1VwcTZnc0JmdUlKYUUxanhwQllLcTFTaTB0endiRXNTbXY3b1kxSmtKLVRlNVdidVZOZFFnai15SGZnbHRfcS1sMDJMREUtU1h3?oc=5",
+    "resumo": "Resultado das eleições 2026 em Tocantins (MG): como foi a votação no 1º turno&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Tocantins",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Laranjal: prefeitura Laranjal MG: seletivo aberto para dentista - Monster Concursos",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOei02RDNqNWZnMmJrejlsVG9wdF9VZnBmQTBoelpCbUNvd0F3cGFhR0gxT2lUcEdxU1NDaGpJNFV2eTRRRzRQX25jRHVtMlZ1ck9xREdhUmZoRWpnQ0M5YnN4SXJTd3lqOGNkZ2MtaGVETXc3bGVyT0k0amFTUVNFUl9iaUdfZUU?oc=5",
+    "resumo": "Prefeitura Laranjal MG: seletivo aberto para dentista&nbsp;&nbsp;Monster Concursos | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Laranjal",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Ponte Nova promove 1ª edição da corrida e caminhada \"Corra por Elas\" - Portal TJMG",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPX3NDdUxXSzdSdGNzTGltd2dUTG9pSUZHNlBCdGk1ZWFtMGJfSnZ3SVppQnZsdXBLZnI2Y1lidHhBSS1rSDN6NzVFTWpsZTRVUVFsdHRzMXdKYmd2dG1kY3l2LURZUGFyVnYydEk5YnROd09HYmFZSHhPeEdxa1BfVG94WTFLUUE0SmFfMzAtR0w2eTJRa0FHMFFFWVBUREhzY1prME9NNm5QWUJXOUhIZjkyaHA5QnY3X0JTQmhKYldRdXBOMkdaRjJVeVpYS000RjhqSl9GWEF0YkFnV1poRzc5NXY?oc=5",
+    "resumo": "Ponte Nova promove 1ª edição da corrida e caminhada \"Corra por Elas\"&nbsp;&nbsp;Portal TJMG | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Ponte Nova",
     "categoria": "Zona da Mata"
   }
 ]
