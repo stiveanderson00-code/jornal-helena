@@ -1,434 +1,34 @@
 [
   {
-    "titulo": "Atualização em Visconde do Rio Branco: governo de Minas abre leilão para venda de gleba em Visconde do Rio Branco - Agên",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVUlkUFIwN3RtR0dpTFZiMnNkalBiVmp0dU5OSGRNNnV0eUdTMmo2dWN1QlVORDJMbHRwQm4wV2M5WU9uNnNFal84TS02MTlIYzRXUHRPb2NUeXlkdkEyMlpldDZGNUU4UDNCdXdTM3g5dE5jeVhwNFVBSHFldlpLbENBck9hVTRSbWtYcVZkMVlTV2Z1MFhucmpiUlE4MDdJa1JHeTBOa1BUNjctaVpLNWNGT3I2b2hL?oc=5",
-    "resumo": "Governo de Minas abre leilão para venda de gleba em Visconde do Rio Branco&nbsp;&nbsp;Agência Minas | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Visconde do Rio Branco",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Previsão do tempo hoje para Ubá (MG): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nu",
-    "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQTWpoUnA2QWI2VUdFNnJjdkVBSHdZVzhick1ZaF91OFAwV0JPbV9IeHZVY09wQkJCU1Q5LTVzd0I1aDBvWlRsdG1neGJOUXA3YmZJYzBkTUxFRG5DVHdGYXJJbUJmQ0ttUTVOZjZIb1FHWkp6UWlBRWZtUFFESlZIWjNHRDZrMUhtTGM0cnh2Z2VNejBSanA2emlUYURxUXp3SUJodUQzQTFwemRNSzZBa3pCbjBkeWlwQnpIdEU0blk3MHZyV08xMS1qeDlQWEJEZ2RWckNXdGtyTFJ2TWFyeWh0b2RuSDFhYUh6M180SGtOLXBxOElMWjFIeE83dE1iYW5iSXdXSU0zM3dIN0Z6S3cySHRQLTFfLUpzc0tLb1oxXzTSAbICQVVfeXFMT3VwMW45NEo4N05TNUo2WWx4alIyb1lRRG9Sb2hTd2IzTVd6d2pVM3VYcTZpdkFkQXpQUjBhMjNzMlNJZ3F2blE0ZGpCd2hFS1ZhY1VQdU5YRzdKS1dLbFhQd1o5bjduZlQ4Z2lvM2l3ZWRqa3Z2bEozRHk3UmlrLUJrbmJkeDRXTGlYMWxKY21welRWb1RvWDNVTG1uNDFTZjl3ZmFoeExHRUFWdVJWSlJJcXJmNUM5YXRfaU4yV3k5YXp2aXF1SVVhOVhUcjJTYXBoVk01SzJwREhzWlVaZ08tZ2VHa1BDRmdtNTR6eUVBeUx1WXhvNV8zMkRnS0VzZ0ZBeTZDZElrQmpfS29EZ1VVR0hVNnl1U1RmcVdFRGgzaGtaYzB2RjdtWGtMVzZ4Ujd3?oc=5",
-    "resumo": "Previsão do tempo hoje para Ubá (MG): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Ubá",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Previsão do tempo hoje para Muriaé (MG): Sol, com chuva de manhã e diminuição de nuvens à tarde; noite com muita nebulos",
-    "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPMXVfRlBDa2dnVVBVMmlmS212QUtYMUFFbmRUWjBOWmxKekdZRjZNMmtzUExWTEZpdUxYMmVycDVyQUZTVG12WFJacFEwaTNWczBETTZHeHVNczhHd0Z0aUlOd0hxczJodEtvNmQ1ejFEZkJDdGloSWlObGJYOG5CeGF1QUdwM28wOFF5NjFfekNIei1GaFZqRndJaXhlaHBLdXZOQ3FlSjFhOHMxV204eWtZeUE2dEFjVmJ0NFYyYzdyT0pXSWZ4UFAtc3JwejBsWENZRFpnMzc5eXJBRC11Ym85ME1VNUVXS2t6Z3drbFdPNEMxU094c2lVWlRwQlN5b1BpQ1UwS0hYcDdHOWZrU1c1U3hxTGVrSE9odXhId2tQZGZ1NlJJ0gG2AkFVX3lxTFBRMWtVRUF0eVhwV1ZhUkMtZVJ0c3BISzdBM1RlcGlyOWJCMlVZMkhGX3VLOHVCdkVsX2FSbFlXd3ZjWW5GcGJNenFEaGRLNUtrRURaakhNbXJJSGNwM0QyYkRycDVwSWt1TFBWSXdFNVQ4MzhGT3hxdzNncnV6QnJweE9NTEJQVkJremNxbFR3SVpkV19Sdkd3U05GaEJvbm9rVktvRlg4ZTFFc2FCWTJzM2RMemZRWEVlSDcxRUgtS1Q2cVV2b3h1QTUzLUJUZnB5SGt3T25xcG45SUd3VkpKN2hzRkU3RGFhRHNFOFFkODYyTFRGWTRCRXVqdkhWR3EyY2NHUWdNdHYzZGZ1WUxfQjF3aHVuNTY2N1FkVVJKREt6SWJBbWZpMENLb2x3RUtQSllWMlE?oc=5",
-    "resumo": "Previsão do tempo hoje para Muriaé (MG): Sol, com chuva de manhã e diminuição de nuvens à tarde; noite com muita nebulosidade&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Muriaé",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "‘Trilhas de Futuro’ tem mais de 5 mil vagas para cursos gratuitos em Juiz de Fora e região; veja agora -",
-    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNQnpLMzVqWmdwRGJWTzhhemQ0V2EyNVVrRkNwSGc2Nk1UaTd3ajE0U2taMkxJaEQ3cjE1RXpZOXAxMFdCUVB6czFkRVFDRG93Yy1hYTdSRzBIWGRBWFFlc2gyamRaSmREbGpGX3hTa200N3N6R3ZIdTR3X1NqZlpZMFl6dk50R1lMRUNITlFjUHZlcFVPcmlla1VyY0xKVjZWVHRQUW1EaVpaVWx0cjBweDdaVTlrRy03RWVwUmY5Rlp0alIzQTNSanU0TDdYMUtfbXZkcWhLY0lDTUliQ0hWb1VCMjF1YjJJTWllZHNsNNIB_gFBVV95cUxOQnFvdmRMbzl6WWxqSm1JNk5MNWd2TUNCbk9tcjBYNTlkSE1GeVB3anR3Y2ZtUVZrdzV4bEFyTG45RHlhMmhQZjJpYUpDT1ZoVGV1NlIyX1oybzF6enFpRmlKY183a2daSGJ4cHJjb1JkanNhbWJ1YzUyTVJwb21hNkV6NXRDNWpWRnIwWFNfOUg3M0FJR2J0QWFsc2NybFFuaWxlV3VheXpuS0tNQXA4R216VVNGMTN3SXppUlBoNE5Hd0ducjE5VHZ3N05HYko2V1BsckRXNnF0b1pIM3N0VmF1QTk2enJDNXB3bGxOTUJ4anh4Z2VKX2pPektQUQ?oc=5",
-    "resumo": "‘Trilhas de Futuro’ tem mais de 5 mil vagas para cursos gratuitos em Juiz de Fora e região; confira&nbsp;&nbsp;G1 | Fonte original: Vagas",
-    "fonte": "Vagas",
-    "cidade": "São João Nepomuceno",
-    "categoria": "Vagas"
-  },
-  {
-    "titulo": "IF Sudeste MG publica novas vagas em edital de cursos técnicos a distância - IF Sudeste MG",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRkFVQzhYdm5NNmZPNXF0eU1VRVUzV0g0NGlJZFc4R1RVTzhIWmhGTXFPQ01MT2ctYjJ4QzdFS3I5TjJ5VnFWMlc2YXpsMUdZZ09sYlJHWURncFowNDJaLVVNVU51b1N6UDFGUW1uaVoxX0pEcEUxeGo1SnlOWXVPTmUzM1hLajFfY2lqbVZKX0NLNDhITlFmaEMycXFreXp1VjFTYlluSk9INFRSbUZxSmdCZVViTVNEblY3QXVHRjdqSGt1U2loOWln?oc=5",
-    "resumo": "IF Sudeste MG publica novas vagas em edital de cursos técnicos a distância&nbsp;&nbsp;IF Sudeste MG | Fonte original: Vagas",
-    "fonte": "Vagas",
-    "cidade": "Ubá",
-    "categoria": "Vagas"
-  },
-  {
-    "titulo": "Previsão do tempo hoje para Itamarati de Minas (MG): Sol com muitas nuvens; pancadas de chuva à tarde e à noite -",
-    "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNVDljVkdfZXc1WnZIQW9icmlrSFgwNjJ2dVZXdGdUY05oWTM3LXVaX2RqMzlQNU0ya2lubWVrRi1zYmFaYklOSVd5U2hNTGdIN081T21TU3p1dzVtN1hpZE1EYi1yaVIxNzYyQlNfd1MyRy1VRGpIZ2NBU2FYWXlmMXJxSWRjbXV6andsUlI2STVjRWQ4c1oyMTVXcFIzVnNqM1NuQXlXazA5eERpb1ZES0VCRlRvZGpjYldfM0p2cDVuRTBvR25SOEZnTWowX193QTdTZUlBZnNmSm9hMzY2ajdkcEhzZkdJdVR6TVBhOHZ0MlpQZG90Tnd6cWZXUkZsMVhBbGVidWhYZGZ2U0JvYThNaEVjd9IBpAJBVV95cUxOWkNqQk55SThVMnFwQmR3a09EY2R0TG84c19fYUVrcEFCYU85WTliMzQxVVNIamJKUWR5TU9TbjZWckpTVHpWMl9DRktUVF9FanA2RGw4LTBKUFBpOHRlMnBBVlMzUjc0VTZXalFTdXBndDRVY1dnNjNCOFFyRFhkYzEwakV6blA0XzdxR21QcXl3NEM1STlHaHFIQ3gyWlM2X1dUWllNZHpMbXdKWmxULW5IbWxVQnFXSjByZUpGUEI5MGRYSFFGWGhxWkNtM2xaaVh5ZVlHazFNcjRqSG9zSmdta2dJaElXcFJlcXNjMmZiU3JRM0ZJa0JoV2VpalJhOW9OSkhBTkhYaXVQSFpOU2ljWDlMSTdDdU9LTWN5QjA2UmFv?oc=5",
-    "resumo": "Previsão do tempo hoje para Itamarati de Minas (MG): Sol com muitas nuvens; pancadas de chuva à tarde e à noite&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Itamarati de Minas",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Em São João Nepomuceno, lula ganha em São João Nepomuceno (MG); confira como a cidade votou - Congresso em Foco",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaTRtQjJQSWJJWmRYdFFBbWNXUGF0TUQ3Y3F6N1VMRFlOVUdOaWpEdGZ1UG5uYm9mNWxRRV9wQUh2bTBzcGZ1d25BMUpGSDY3SnYyVWdyNVR1bmVoQmNucWtvVnFNN3hQbWhfWjdYWFJQRXN1ZWtBQzRoVExaMk13N0xyM2hCR0JLRk9UZXBBeC1FZEp2NWdQMFNjdXNBdHB6cVQ3VmZFWThMdkJvLWhfYg?oc=5",
-    "resumo": "Lula ganha em São João Nepomuceno (MG); veja como a cidade votou&nbsp;&nbsp;Congresso em Foco | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "São João Nepomuceno",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Zona da Mata - Carangola: consórcio Intermunicipal Multifinalitário CIS-VERDE abre concurso para assistente administrati",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPODJBcjREUTFtaFdidER2aTZ3N0lPaFdnemFpa3o0a0ZtMEhYMkpzRUJpNVdwUWQ4bTBVenJlM2treE5pOXhUcHQ2TFFEUkhSV2xIT3QxMjRfaXVtbXdSTmxLUmJPVkRRUUZkQ2xiR1VqcDZPUl91RlYxS0V5eEJjLWtsTVhJc1p2cC1nbi1WSC1UUUUyRjVtVWFSWUVoU3hhLTRaVEZwWTVfLWcwdzZNamJHaHVWRDZEYlZOX0RnTU5PRHNodHc?oc=5",
-    "resumo": "Consórcio Intermunicipal Multifinalitário CIS-VERDE abre concurso para assistente administrativo&nbsp;&nbsp;Qconcursos Folha Dirigida | Fonte original: Vagas",
-    "fonte": "Vagas",
-    "cidade": "Carangola",
-    "categoria": "Vagas"
-  },
-  {
-    "titulo": "Zona da Mata - Leopoldina: prefeitura de Leopoldina-MG lança dois editais em novo processo seletivo - Ache Concursos",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOV3hwYUxidTVNYW5sbXFzRmZFUC1RYl90T1o5QUVZQUF5NG5WU0FaREs4dEJnMXNpcHU0V3ZHV2tPOTJUTFZqWHZ0ZEhiZ0w4VFlZVXhGWjB6ZEVTTGF1cHVpUDVRM1JXQmZxUDRLYmx6bkl1VVBaWjBjdnlyVnllaE81TU5ZZkJJRmRaN3JPMWUyOEhKRGtEcl96dkNrOU8tVXAzaEtTTkFZMnYz?oc=5",
-    "resumo": "Prefeitura de Leopoldina-MG lança dois editais em novo processo seletivo&nbsp;&nbsp;Ache Concursos | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Leopoldina",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Em Recreio, previsão do tempo hoje para Recreio (MG): Sol com muitas nuvens durante o dia e períodos de céu nublado; noi",
-    "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQSDhYQW5sX0FqNTNiZnh1WnZTNDlSQXBpVnFkcjRrS0NGTGZPMmtuekc0WEtlb0NxenY5UHhyUS1zclE0R3N3THI1ckNmTi0ycTM1WVJSSG5VNUxSanBGdU9JenE2cVBqOW5EVE5XMkN0ODg3dVEzVlJvbGpYNUg1ZHpyT2wzMVk0bWFzU1pSWUFhZE5sNHMzTFJCRXNiMXRRYzdyc0pqRHVqcndrdE9yZkFQTDRTTmdEY1lrZm5LQURUNEc1c2hRMXRzZ2Z3TnFXWS1USXREQkVJd2p4azdFMWRlSDRaeGJCWHo1MFMtVXRxUE1KeG9TUGJ1ZlJzNHdHRHUyM0QySUtEUGdQTWkwUXMzLU9MSW9PZzRLcHFBRUNnYXfSAbICQVVfeXFMTm4yemZ2VFNBWG00UjkwTFZVOXVGY20tTGNMWTZJOC04VmRWa0J3OHZSNTFMM0NZUjdIblJYRzBsZUFkaW8yeFltSHBaVmpub3Y5cXkxdmxLSkhBMGZIbHB6Nng2cVZ2bm5KdTVFcjNtQjFaT0ZWdnI0VVh2bTNEQ0w4T1JvRWV0WVRWQWNKaDNrUVNCQjFKQW4xMk1mR0hOMmFDR3NjQ25lSU54R3puZGU0b19NaW5UM1hINjNBQ3lNSHpId19tUHdweDRBc3BlQlNISU9EYU50Z1gxcXdmbEU3UU85RV9oMEhNTnNEd0U1U1NadTZ0MWU3ekIxZ0hvbnc0Mmp4b2FmLWVZTmlkRkRLQWRLa0U2VG9leEc4ZXBiaG1qRmg3WFJYNTZNZm40a09n?oc=5",
-    "resumo": "Previsão do tempo hoje para Recreio (MG): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Recreio",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Atualização em Palma: em Várzea da Palma (MG), Lula vence com 50,67% dos votos válidos - Congresso em Foco",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbXRHZGpWbnJwei1LU1dZY1NVMDdZOThxTDJ5Q0ZWVkxibzdsWkxrTDRkSEFyWVpKc1lTY040eXBBb2M3LUZEU1ZuWkx6dHZOODk0M19mVDIwUktqNjBXRVhlUFB5dE4xMFhHQ21OR2N1SU5YVUJTLTFZZ3JsRTJteXZQUkVfOGtwc2k1aDF2QjFmQm1Sb2RqZkk2cVcyaHdNVWdlTnIzVTB0Y1U?oc=5",
-    "resumo": "Em Várzea da Palma (MG), Lula vence com 50,67% dos votos válidos&nbsp;&nbsp;Congresso em Foco | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Palma",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Em Muriaé, processo seletivo Muriaé MG: inscrições abertas - Monster Concursos",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbXh3R3JCNzZGTVJ5RkM3VVcxS0U1d3hnYXlCRmJnY09LNEVWTGpUX0ExS3J0WVlvdm5Jd1hKTlpFMGNTS3R4QTJPLTdoeTVYLXVreDUySloxX2FGaEZ4UDBNT3N1enNRU2lZVmQzZThtZ3YybzVTTTdZNzRWMFkzRG5YZDVGZXBRaGtKV0VPcW8?oc=5",
-    "resumo": "Processo seletivo Muriaé MG: inscrições abertas&nbsp;&nbsp;Monster Concursos | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Muriaé",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Zona da Mata - Astolfo Dutra: processo seletivo Prefeitura de Astolfo Dutra MG tem 1 vaga para técnico em enfermagem - Q",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSUpjZVp0YmFPZ2tsdlR1a3JKdUdrVm95aE9OUEYxb1dRLXMtQ1JtUXFaLWV1eTkxQlNqMzc1Z0p1SVdfWDJvdXNITnpEcHdXdHRGbWpqQXBwOFEyaTAzc2FGT1R5NnpWbjJKakxWYTV3QjRpVlYyZ3lsVFV3VF8zRFZTYUducDI3WTNmck5aWVZVXzBDTDUtQnNRelBwWWdfWWVqa2ZVaUQ2VVo3cVg4TTFfalNlaXVK?oc=5",
-    "resumo": "Processo seletivo Prefeitura de Astolfo Dutra MG tem 1 vaga para técnico em enfermagem&nbsp;&nbsp;Qconcursos Folha Dirigida | Fonte original: Vagas",
-    "fonte": "Vagas",
-    "cidade": "Astolfo Dutra",
-    "categoria": "Vagas"
-  },
-  {
-    "titulo": "Atualização em Visconde do Rio Branco: visconde do Rio Branco se destaca na geração de empregos com 1.000 novas vagas -",
-    "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQbmhfdFZIZllLU3JBM2Y1SG1GSS1hWTQ3MGpCUDRvLThad1pQa1p1Xzc2cFROd2ZBaUJqeWZuekoxWElkM0FEWTUtdU1Ba3pDNHlHckhWVk10aWVNSHNJN1I2eVpzME9fUkpodEFlZFNiQlQ5eHR0UnhSMzNtN1RwUU5nUW85NE5PV1g4bUhYaElmd0p3MW1TLUFLOFh0S0VJdlZRWU9QaG5QSlViY0tNT05lNnBnQjRqOXItUjR1OENhN0lfTUV4X0toVjlBQWo2dXd3T0dOQ3ZzSV9GQnBuTjkwb29JLTN3c2V6alI2cURzNXFjTWp1VHBpYmtWSW1SZGJyUXVsX0RBbHdlZ3kxTzNJVFRfNTBlTVpyT1RaRjhOS2o00gGzAkFVX3lxTE1XWGp6X2MxeU5jaldtbG1yTGIwZnFUQWxla0tiR0NBb3M4YjlCYkwxS1JEc29rOWtyelU3YU15TzlWTlBOWXo1aTNMbXItaTBxaWhRdEhibjFmSkVuMVE4dHdxOXlNY1FMRVJ2aVZXSU9HdkFOaTduYm9TSWVoSVNxQ2FDOG85VHJmb2g3WEEyd0ZkMk5GaXJWem9sYzdXclhOWTBlZ1hRbjJCYy1VWFBCLTh5VGc4VEZPNHcwdWpzd2Q4Z2lGamRXemtyMW9fQVV2M2QxMWtRdE9qaXJoend3WjB1OUpmRTVCSGZZcGFQRU5YTkVJVzdVNWE3XzZFdTR2X3RMUTBySFJpWjZXV1VPQjN6bFNucUtPNVJ4MTUzcEhXVWppTGRPVFl6NTdRQWtUcXM?oc=5",
-    "resumo": "Visconde do Rio Branco se destaca na geração de empregos com 1.000 novas vagas&nbsp;&nbsp;G1 | Fonte original: Vagas",
-    "fonte": "Vagas",
-    "cidade": "Visconde do Rio Branco",
-    "categoria": "Vagas"
-  },
-  {
-    "titulo": "Zona da Mata - Ponte Nova: “Minas Unida Contra O Aedes” Movimenta Municípios Da Regional De Ponte Nova - Secretaria de E",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOU0kxTWhkbG1ZcnAxdk95MGtuclBXR2toUmxPVUs3THQwalpWaGNzRjZXQXo0NlpkSWNzV3NZOUlaOGR4aDcwM1VuQ01XT2lWUEhiV1cyam1OQi1obzlMbzR3S005QmljN1BHQ09yOXhUMklCMTJzV0NTdXRBODgxZENUTk1LajZxSzFKX0txU0JiYU9NeEtZdnhOSlp4T281d05XQ1M5aW9OcUVkSGh0aQ?oc=5",
-    "resumo": "“Minas Unida Contra O Aedes” Movimenta Municípios Da Regional De Ponte Nova&nbsp;&nbsp;Secretaria de Estado de Saúde de Minas Gerais | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Ponte Nova",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Previsão do tempo hoje para Visconde do Rio Branco (MG): Sol com muitas nuvens e períodos de céu nublado; noite com panc",
-    "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNWHo2U0ZBYTZsUjZRRGt2N2ZZZG5xX1pYYkduWVBhSTNPSXZ2Z0x5WWFOSDF6UmUteExXVFdhS1EwOVg5NWFZS3dqYTJDTVVNWkxHM0V1YzB1SVVBX1VjalpOTFlCanJiM19KaVFLanJrSjBTN2xncjdJaWtzemlBNDBZU3ZrZUtIb1lJV1lNWkxYU0NrVXVGWV9FMXI4NlhPZDVYcGVtdDFlVDBLVXM2S3hBcDNySDdOa1VzV0FmWDhyaks2T0Q0ZzNub2tqWlgzMWNkLWJocXRqa0lzRXFYTFJRT2ZlNmJIOEd6TUlsc1NLLWxvajdVY295a2RkeU1POGZ1Y3RYWkRSMUlsazhtNHFVa2ZNUUVYOTlRZDJsNExoZXEySU12WUZNWDRac29aRUVv0gHCAkFVX3lxTE85R1BXaUtmaUxKXzBPcXl2amtKa0ktbVFQcUM2UHBWRFhQZ0N4cGM0Wko5U01TTmhiVG4wVFBic201Q2FnRG1xOEIwRDRXRzlVU05qZmVvODRTbjBfU1pzUzdyLVNvSVZobUZYZWd3UDVqWVFnT2VuV0dyQ0FsekdKSV9RMW1Od2Z3TXpHb3hacThXMzROOWd5QjNHaVd3czNnNXdHYjRWbHIwUmw5MV9oMnNKV0ZyVEJYeDFVWVAzZEhKZmlFeEdGejJRNWVDeENIcElhZFAwUXN5akg2cnN3aWVJU01uRTZjYkVBdFBjWEhWSW5wX1k1Z0NVV1E1ZEZUdG1qWkdQanAwUzlJaFpYZ3B6NE1PdGEtTWgycjBMMjlEOXJnVkNJV2F2bGdOYmVZZUhfNjU1VzE2OG9UZjlMQXc?oc=5",
-    "resumo": "Previsão do tempo hoje para Visconde do Rio Branco (MG): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Visconde do Rio Branco",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Previsão do tempo hoje para Argirita (MG): Céu nublado com possibilidade de garoa de manhã; à tarde o sol aparece, panca",
-    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQb0paM3lDRDRRc3NsRkxfcjJNUDd2dC1YMWthekxtU3ktOXp3NVZwZEl3MmQ3N0tXTTFySnRXWm8tZVlLc0x3N3M0Y2cyZWlFdmVXZHNFM1R3R3NYZ3g5ZzVWdVQtMXdCdUkta1dMbkR4Q3JDQVRSWmI4WnRBME0yLWJZQnJYcW80WVFBSjZpdVdmc05NOUI2V1g4QWdxMkZtWURUUS1CUFptUGhHMEFPNXFqdnpfbFlJZmtJSFQwMjg2YVJQRlVuTWdlVEMwYWtsVFl0SmtlOWRraTZaai1JTk5ORWdDS0tWcndaQm9Uc09WMi1OVENBb2pJWmtOVzg5TUVxUDhKbEFNRWfSAZoCQVVfeXFMUEdnNDlaekhIUUoxLWRUeV85VlFQcmpjUGRlNGZlU29IQ0FIX1REX05tSnJERDNPOGV3X2trVzVHd3RTOW8ydkdGSWFLSGFIX05yZzltTVI5SXIwSi1EY2txN29PNV9VYzNDWUhwemxjakxDRV9xc21fbXRqazh3SlMwcXBVU3k1VzhUbUM2cll4Nzk0ODRSckdwTWw4d0xGakp2LVpRdm04VFN2LUtJR3dWNklIZjVQVGZweUFmVWpZQVdRdnBLWlcxNlVuY21Ham5DZnVEd3ZBanVQOGZhUHBHc3ZQTUlndG9jTGx6aTAxVG5VbjVjU2M2R0E5NHpobS10dGxwRERwVWRpMlRSSjBxeWE0cW41d2Vn?oc=5",
-    "resumo": "Previsão do tempo hoje para Argirita (MG): Céu nublado com possibilidade de garoa de manhã; à tarde o sol aparece, pancadas de chuva à tarde e à noite&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Argirita",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Previsão do tempo hoje para Astolfo Dutra (MG): Sol, com chuva de manhã e diminuição de nuvens à tarde; noite com muita ",
-    "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNVmVhWW1jY05VQ2V2RzRaZGo4VmNETTFDYllzdTRMWVBFcExMbkQyeWUxWVk1d3BsLXJUV2NGdlZVdVZSUlRxTjdVODVkazV5QTJHUDdUNUpLWEc2YWJrRkxmbUtkZUM1SGZhWkhaSzRYSVV5N1lGcl80b2wwcVRyVTdUNWQxVzFkWFU1T1gyeFpLWTdqcWNqanppaXVDMzJPRXFUSVN4ZFhOTThPVlkyMVFSN0pkWUd5NmVGbnFycUMwVVZ6Wkc0X2pBVms4bG5fd0VrSlJhU2ZCU1BZcjBEVm5wX3lGakhHNXIwTjFOaTN0SGl2c1BULUxPMjZRNEhnZ3Q0RTR0czVYQnNMWi1TN0ozdTRwcWhkZHJpUGU1LWY4ZjZZLVB1ZUZlTDlVRXl20gG_AkFVX3lxTFBJYXIzNXBXblhLSjdDZV9ON1F3eFZqU215cEpWaUlOT3FoVEx5RG8xWWF6cVA4UjQxN19BWjNEeWFGeWdpTzhmTzFXMXZTbUdOVzJ0OVZNRjFYUFp5RWFkSG5zSWdaWFkxOHRRVnNPZWVyM3hSY2I2a0plNWFINjVIVFZGWGR3SG1FVzVIZ1VWZlNQamRmdUFLVzgzTUEwdGp6TnR1N0t6aHlELVR5R3FnMk54VGN0RExEOEdEbHpfdDB5cTNHaWJfRW5DZ1hGWWdkREF1azZJNXVyWVU2TVU4NmhtbnVCT2dGc25uZUJCbG0wV05XSkxxcUFWN3cyZmpTeFZjcFM0MlVkaDl3RkxpbjRoWGxFTlBCRV9yNTN2OWF3S1NSOGxXTGdYY1JuT1dRTXZMQ25paDFiQk5udVE?oc=5",
-    "resumo": "Previsão do tempo hoje para Astolfo Dutra (MG): Sol, com chuva de manhã e diminuição de nuvens à tarde; noite com muita nebulosidade&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Astolfo Dutra",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Atualização em Itamarati de Minas: comitê realiza fiscalização na barragem de Itamarati de Minas - Agência Minas",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSDVrRndkX0pyU2Izek92XzJsLXJxRmNZWDFIY0hBeDZ6WGhkMUZ2NU9OTmIwM0xuUkVuMmxoRUs1T1JzWWlkRXNfemdKbXlLdmxuV3Y2amJtemxZSVlLN0NJTzNzQVFQaW1POWxtYkYwby1rTjgzNkFCMHRTUGczSF90bGlrQ0l0a1c3ei1yVlRBbU5IVjRSMW43U1VqYWhCOEI2RVg0Y2pDcVdqUWNITnAwWkVOX1Bud1Aw?oc=5",
-    "resumo": "Comitê realiza fiscalização na barragem de Itamarati de Minas&nbsp;&nbsp;Agência Minas | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Itamarati de Minas",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Zona da Mata - Brasília: áudio: Senado Cultural alcança quase 1,5 mil visitantes em 10 dias de inauguração",
-    "link": "https://www12.senado.leg.br/noticias/audios/2026/12/senado-cultural-alcanca-quase-1-5-mil-visitantes-em-10-dias-de-inauguracao",
-    "resumo": "Desde a inauguração, em 9 de dezembro, o Senado Cultural - Senador Eunício Oliveira recebeu 1.473 visitantes. O espaço oferece a exposição Senado em Movimento: 200 Anos de História | Fonte original: Senado Federal",
-    "fonte": "Senado Federal",
-    "cidade": "Brasília",
-    "categoria": "Brasil"
-  },
-  {
-    "titulo": "Carangola: lula ganha em Carangola (MG); confira como a cidade votou - Congresso em Foco",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPalphTDZOQl9faXBzMFdKMms1TF9OMlE1REFFT0V2R0xyNHBpTkdrLWx0MHF6T0dHVVhQZ0piX1B0WXhMSHNHa09WRVBVT3RBSjkxUWZvX3IzOC0zdno2dXg4TFNqamhEZ0dXRWhWWGRrRmp2NmRNQTBHODJVWU5xUkZoSGJEYVRCSXRlVmpKMFk4MUFVNy13Y21wemlES0U?oc=5",
-    "resumo": "Lula ganha em Carangola (MG); veja como a cidade votou&nbsp;&nbsp;Congresso em Foco | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Carangola",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Zona da Mata - Rodeiro: rodeiro (MG) escolhe Flávio Bolsonaro para presidente no segundo turno - Congresso em Foco",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUm1SWGdQc0J3Wms3bnRiZlN2MUR2Y0k4bEVNbEVEX2RaR1BnTlRDWjkwdVdCNmNfR1oyNmRJaHBDSVhhVjNtSWdVU2pNaklnQzRhZ0pjZHdCaHFTYWM0TUI1cFJ4Y1lncFhOblpsY3gzMXZVV2cwXzlaUzIybnlSb3hBWmppWFctUE96NVNHbV9QQVg1YmR5T3MyT0laSVk4QWp6TmdlQzRtMG9vMWNlMFRmNXZVdw?oc=5",
-    "resumo": "Rodeiro (MG) escolhe Flávio Bolsonaro para presidente no segundo turno&nbsp;&nbsp;Congresso em Foco | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Rodeiro",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Previsão do tempo hoje para Rio Pomba (MG): Sol e muitas nuvens de manhã, com chuva; à tarde, céu nublado com possibilid",
-    "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxOVUR2TWFBYVAwTDdMd2xjY2R0N0t0WDZIX3hYcFNLanJyQ2RoQUpSbUtrc2VjV19aTVRvMG1GUl9YTjlIbE1TNHpOWDl6ZXd1ZDlGNmhIRjZnTTlSeXhjeXJuVExSVnluOEg4eHlMeXRfZHRVdVZ2Y0loZllJT3lDcTVKeWRjV1k2QTRHYlcwTXBVR3ZQRTZEaGlnb0ZVQll4QnY1S3pyZVRmXzRFd193U3ZsaDNKaC1ibWtGMGhIQkF4R2tKVUdBbHRsX3RNQnV1WDUwVmpuWWI1X1Z6RndQOExKaUFhNGViM3VCdGhzd0x5enlERExKdjF1SVRCanFTRnBhQU42c3NmSW9UdUNXZHpKV3VtVnZ6azI5Tjh0RVA5VHJsSktWNlpWZ2NPT1ZDdTR0b1NGcmM1T08tYzFiX0FxNVUxd0ZvRk1DeU1n0gHcAkFVX3lxTE9YazlXamxhMkNiY2ZqUHM1cHJXMWc5NUhuSjRXYjVGaU1vYkFCMFBSamxjRkhDaFRWa2xuXzZoVjRGekQ1dlZJS2IxNlFOeTR5TXFsMXJCMHNXbmo0VEdYUFFtNmVwN0RnNkFCUmVWX3FCekRYXzFyeDJqeDRWWl9wUTh4Q2dzT3drbFlEMU45cURPLVpnei1jNTFCQW1jQTJiMXlwUlg0TzI4VmNmR1FkRXlrYjFuS0JtNVhXVHE5czRPQnhDd3JJMnY0WkRldXJDODZrX2V5SWlDMFI3TG1LbDFsSWVZSnRaYnVoaVlISkJKc2FfVlY4T2JCYmVzejdRQnNQQjhFQ2RHQlB5YVN4VG40dWJrd0h4WENfeGlCMTZjd3BKN0hWVlhLbHBVZ2MxUGNzYXJaZkRHOWFSUnRlM1JpMmFnZzFnM2N4Ql95bE5Kb0hNQTVIMzR2Ug?oc=5",
-    "resumo": "Previsão do tempo hoje para Rio Pomba (MG): Sol e muitas nuvens de manhã, com chuva; à tarde, céu nublado com possibilidade de garoa, à noite volta a chover&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
+    "titulo": "Rio Pomba (MG) escolhe Lula para presidente no segundo turno - Congresso em Foco",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeFpiQnZRQy1jdHc1b3dycEtNV2JPOEJPWVpEeUZYVTlwQndvdXVUUU81Nm56NjNVZFVTX0tlbFlCM1ZHSEhfaE5adVhhZTYzeFp1MnVpTUVacHR2N0s4RERWMTdQc19STURsMWJHa0xyazVLLThYS1FpWFJuSnh5bUlRRmFJdUdzbkJIY193ejFFUzVIa1hiMWNRMDBjVTRoc1o4UHNyMUo?oc=5",
+    "resumo": "Rio Pomba (MG) escolhe Lula para presidente no segundo turno&nbsp;&nbsp;Congresso em Foco | Fonte original: Zona da Mata",
     "fonte": "Zona da Mata",
     "cidade": "Rio Pomba",
     "categoria": "Zona da Mata"
   },
   {
-    "titulo": "Vacinação contra a Covid-19 para idosos retorna ao Serviço de Atenção à Saúde do Idoso a partir desta quarta-feira, 23 -",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9pdTZZTTc3NmFrX0lfU0FBeXc5ODdoMy15QzNWTWFWcWVXQzQxMWxqRU5oVzVCdkh5ZmNTejR5QnB4ZFRmbEtDaEk5bXdnT3JGNldiSzNRWGhybURLa3ZKd1ctOS1zUVBKem9kc2NFdmhhbGtfUkpubnoxMA?oc=5",
-    "resumo": "Vacinação contra a Covid-19 para idosos retorna ao Serviço de Atenção à Saúde do Idoso a partir desta quarta-feira, 23&nbsp;&nbsp;Prefeitura de Juiz de Fora (PJF) | Fonte original: Zona da Mata",
+    "titulo": "Em Rio Pomba, previsão do tempo hoje para Rio Pomba (MG): Sol com muitas nuvens; pancadas de chuva à tarde e à noite -",
+    "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxOVUR2TWFBYVAwTDdMd2xjY2R0N0t0WDZIX3hYcFNLanJyQ2RoQUpSbUtrc2VjV19aTVRvMG1GUl9YTjlIbE1TNHpOWDl6ZXd1ZDlGNmhIRjZnTTlSeXhjeXJuVExSVnluOEg4eHlMeXRfZHRVdVZ2Y0loZllJT3lDcTVKeWRjV1k2QTRHYlcwTXBVR3ZQRTZEaGlnb0ZVQll4QnY1S3pyZVRmXzRFd193U3ZsaDNKaC1ibWtGMGhIQkF4R2tKVUdBbHRsX3RNQnV1WDUwVmpuWWI1X1Z6RndQOExKaUFhNGViM3VCdGhzd0x5enlERExKdjF1SVRCanFTRnBhQU42c3NmSW9UdUNXZHpKV3VtVnZ6azI5Tjh0RVA5VHJsSktWNlpWZ2NPT1ZDdTR0b1NGcmM1T08tYzFiX0FxNVUxd0ZvRk1DeU1n0gHcAkFVX3lxTE9YazlXamxhMkNiY2ZqUHM1cHJXMWc5NUhuSjRXYjVGaU1vYkFCMFBSamxjRkhDaFRWa2xuXzZoVjRGekQ1dlZJS2IxNlFOeTR5TXFsMXJCMHNXbmo0VEdYUFFtNmVwN0RnNkFCUmVWX3FCekRYXzFyeDJqeDRWWl9wUTh4Q2dzT3drbFlEMU45cURPLVpnei1jNTFCQW1jQTJiMXlwUlg0TzI4VmNmR1FkRXlrYjFuS0JtNVhXVHE5czRPQnhDd3JJMnY0WkRldXJDODZrX2V5SWlDMFI3TG1LbDFsSWVZSnRaYnVoaVlISkJKc2FfVlY4T2JCYmVzejdRQnNQQjhFQ2RHQlB5YVN4VG40dWJrd0h4WENfeGlCMTZjd3BKN0hWVlhLbHBVZ2MxUGNzYXJaZkRHOWFSUnRlM1JpMmFnZzFnM2N4Ql95bE5Kb0hNQTVIMzR2Ug?oc=5",
+    "resumo": "Previsão do tempo hoje para Rio Pomba (MG): Sol com muitas nuvens; pancadas de chuva à tarde e à noite&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
     "fonte": "Zona da Mata",
-    "cidade": "Juiz de Fora",
+    "cidade": "Rio Pomba",
     "categoria": "Zona da Mata"
   },
   {
-    "titulo": "Muriaé: coca-Cola abre vagas de emprego em três cidades da Zona da Mata; saiba como participar do processo seletivo -",
-    "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQeUEzeURiTWRFUlFVeUpuQ2lJcEFZejc0QVRPbVVQVkwwU2xOTXhLSTM5Q1ltNzJvYm5VVGRVTV9lVUlvZTNCMkpMT2g4MXhmTDVOdDMyOHJtWHpQRVNkMVVma2hPeGotNkVJWE1WeU9PeExma1B6bXBMMS1DZ3p4SjZEcjNqczdsZWdaclNVZ1Y0S2c2VTJNRjMtZUI5bDk0ZThaR2hpV0FBSGxKUE5IS2pGY2E5RmNubktjUUVXZXR4c0hfNTI0dGVpMGI2WHBnZGtEaUwxWFc3SG9GUlBucEpnSHFacDRTLWNLbXhINHdPZjNNbWNwc2JYQ2TSAYsCQVVfeXFMUGU0YVNWSTI2YllMT2p0eFpkNV9Td2dpQkZqMnRKYkstS2pzM3RDZS14T2JNWTZLTEtvVVFIUXVrZlNVc2dJZTNpTG9JYVRITmxzZmxZQXAtUG93LTlKN1hiQm5XWjBRU0hUaEZpMFdDSXdrbTdJcXJLbEJaMk5QTW5hc3gxZzdTYmhVWkp4MEwtTktnMjlnTDJoRzZjcTBpUnFjYU1HWl85QXItZ1c0V2xwWGVMNWRBSHppZEY3NktrUTZ1QTRtdGpMdkx5bGpSeUFnbmdKZXhpTmVrczh4SGpFUHh3S0NreXlXbFRCeXI4WUVIV25oalo2eTVoWlpPQXh3ZURlQjU0dGtv?oc=5",
-    "resumo": "Coca-Cola abre vagas de emprego em três cidades da Zona da Mata; saiba como participar do processo seletivo&nbsp;&nbsp;G1 | Fonte original: Vagas",
-    "fonte": "Vagas",
-    "cidade": "Muriaé",
-    "categoria": "Vagas"
-  },
-  {
-    "titulo": "Previsão do tempo hoje para Leopoldina (MG): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo",
-    "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPXzh3SEFNSEtoTFJXOXM3cUxFSmo2a3BTU0hxbXhNcXRvbGtXR1MwMnhoU21RS3ZjaHViVGJPZG5qYXdKclNBV0tvSHdCZzFXdHJZT255UGlfVVhnalNvWWpyVFhxOW9XWlMtYjVLeFNnd3UxcVBzRjRFcUVvcWxoRHhEZTA4c05fNFVVY3d6b0ZqejgwS3VfOXlXQUdwRlc2a1pMTGtaZ0JuaUpxNVFVZS0yWmNRaG45VnA0aVFReHBBS09CaVZ6N1VBeERpVjYzN09zUXdNdjMxYlVySno2OGpXSDRMM3pHLVhGeTh0VHlwang5c2NsMXczejNPc210RkZocVllZjh3WlJ5eDZNZWROOVN3V1d0Q293cGF0U1lfUnN4RjhR0gG2AkFVX3lxTE14bEdTTzM1UG1XZmY1UERTRHF0RkRVRW5kSlc0X0lPQWI2NGtFMmJYVnM4ZkhQcjFyVlFQVkllUHNlRkh5Z2FVd3F1R2Zvdm5QM0pod1k5OE5KZGVtSzFUaHN6bk00Y1VjREU3S0s0Z2FNbHM3UDRNN3dvUmFQSF8zR1l1NzhpQkt4Y3FxQmszd1l5V29YNEd3NHdtdlNPUHFJTUxqTUNXOXExSWtDd1g5SVpkN00wZVNIV3o5a0U0Mm13SVJucF9lN01CV3ZDQmlRWlBJQmRhYUNTRGhISHRpZ3ZpNWlCYnhoV1V4MVo2M3Jhb1BHNXhRNVFpLW9YcjBWaWVDNlBYMTBGd1ltandCOE1OVmdoZGpvRm1fTzg1ZjN5bGFhQlBOcmY5TzJXNmE2ejdha0E?oc=5",
-    "resumo": "Previsão do tempo hoje para Leopoldina (MG): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Leopoldina",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Previsão do tempo hoje para Patrocínio do Muriaé (MG): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à no",
-    "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPY2tHVXB2WWNNNWtKZDZxZjZtNTlkWnpuYUlpWHFTbHh1NFNxWHNLQTRiYk15dThWeWJWX1dKZHRER0lyOXlEX0haVWlGb0c2MlRQbU01Q250ZmxMeUQ2Mk81b2VZbDdWQ0hsck0xbGFOY1g4d3hUeFZsYnlKWnhNMzJqZUJjLWpWWjMtTWdCcDc5b3VMUFdFTm5ZemtMZjAyZWh5T3c2QTQ3cnB2a2ZXYnlwMlBtUGZKQmdqdGRPa1I4RzBXWEhpeDVRbFB1RGVreGZfenV5djFMNEEtSnJiSE5CdnNndmpPZFRrSERieVlGRk82WTlZTE1sWXdRV1JfNVVUc2RLXzYwSlMtbm1KNFc3Mk9TRmxxaHVfcnB3cDdrTjVfZExhNWpIaEtvdU92MzFjZNIBwwJBVV95cUxOUmxhMGNCNTdUTXNISFc4aXdObExjUmlBTkN5RDFrc2pTcVY0NE9udHk3RmtEQTlKRVUzQ1hnQTlvcy01eEFjcmRNbk9RemE5VFZiR0IwWnFkdzk3Z3MyOVE5Q2RfemZJSUZvOVg3NkF3eDF0cnZZSTVEUWVJRlZZcTRFT2JvSVNsNWE5UXdiay1RVDY0RkJCaTVjb0M4ZTE4cWtpUFNxTnp2X05xM3VUbjlYZWVYN0gxVWV0eW4weWdsaEpjY2RhTzhaU0VJblhEQnVUeFdRb3pNUFoyalpQZlM0eEo0clR1a1hnSFZjZzR6QjZha1JiWm1pLTdRRFJwQVd5SkgtVnYta3VYb0dnb1JIOUpCaW9FM2JLT2hCbXNWSjNQSzJ0QjlodlhpYnJ2cVVsR19jUWNFYnJQRl9SaVg2WQ?oc=5",
-    "resumo": "Previsão do tempo hoje para Patrocínio do Muriaé (MG): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Muriaé",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Manhuaçu: vagou JF tem vaga para pintor de acabamento e outras oportunidades de emprego - Prefeitura de Juiz de Fora (PJ",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5QZEdhVVBnRUtEN2VkSmRoYjBGNmw0NU5qSGVyektOUUhyRWZnVVBDNWxkajlKa0ZxVUZTQ1J2cnBNYUw4bkZLc2MzVUZKYl9ia3JxX0xreUJncmJybTNjczJTbTQyTjF5ODItcHI3S3dWbGRWSWZFMHNxZw?oc=5",
-    "resumo": "Vagou JF tem vaga para pintor de acabamento e outras oportunidades de emprego&nbsp;&nbsp;Prefeitura de Juiz de Fora (PJF) | Fonte original: Vagas",
-    "fonte": "Vagas",
-    "cidade": "Manhuaçu",
-    "categoria": "Vagas"
-  },
-  {
-    "titulo": "Previsão do tempo hoje para Piedade de Ponte Nova (MG): Sol com muitas nuvens durante o dia e períodos de céu nublado; n",
-    "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxObzBwR29XVnlQYlZlbXc1N3RHS002VHdRSmpsMWEwRjc2ckNlYTgzSWhLVFI2STI5RWFnUEx6bXowUTcwMDg5QU1teHZvSEJ4Tk5LUmtzYjMxWklNeTIwZEMzQWo3VDc2Q2g3Q0l2Nk5wWXFsbk85T2xSOEtjeFhzdW5XN19sZDVITnVDZmVmTHNORFVQSWxicXhBZ2QzblZCdGIxSDVFZVlxdkRkem1iMmdOX0ZQZTJYQWJTb0FlTUZWUmd1dWs3bjVLQUVobGZUNV9SeG5aOEVqU1dCS0JYQjNqa1ZzMTVqajNGLVJLLWRLRUx2MWQyRWtwSXVQY192YVpOT0NDLV82ajVxRFQ3dkdBNHRPWENNbUFCbkstempDdU5uUWxpMDVFTUNveTRCMlBmSTNraDBkbXR3SFdN0gHOAkFVX3lxTE5WR0NYaEUwMU5LYzJhX2xHdzNBOWpiU2c2X0dSMjQwU0JuaE0zUVdZYVBHNUNrcUZZNWRYay1ER01BWnRoT1lQZEJzQlJjNi15TS1KTUhmUHpzYmZ2TVVOVTRRdzJSM2RNMndwZ2Z3dkxsWDh0U0RNWEZrUVE3dmw5OTFfUFRacnh1eThFQkgzVEYwWXo5UWFiYlM1a3VuS2pUMVE0RmRJWnp1dHJ3bmtvUDBPeHJfc2NjSXc5OWlnSDdidW85QkF4Uko0Y1VKTWFZdGgzU18zc3dEdEgxWElTU3g0UWZ4emR3ZW5vcXF5Zm9fTldnaThadVRQaTdOelljT2t4MmNrem14VnpDQzdTZzU2WUdJNzIyajRzTkEybk5vNmZGOWllanY1Z1g1R2NZRjFBUzFTLXFUbnJzVF9fNGZQYWJ6MDFRSVIyWUE?oc=5",
-    "resumo": "Previsão do tempo hoje para Piedade de Ponte Nova (MG): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com poucas nuvens&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Ponte Nova",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Zona da Mata - Palma: previsão do tempo hoje para Várzea da Palma (MG): Dia de sol com algumas nuvens e névoa ao amanhec",
-    "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPVkdBSlEybVJENGYtaURuM3ZrOWJDOU5YcnV1SG5YUklUOS1qZ2NneDJsTEd2a3RJbklWYjJZNXltT1BXN0NkSkY0Y2xiZlc1R2UtN0E2WUExUlNmX3d1N0VZU3U2VnNXWS1yNDh3Qy1lNTRQcUdsZ2JPUFRsdWR2NUN6Z1RibnVUWFRyM1BvZTNIclBoOGpqWFBfbGcyR19YWVQ0Y2ppWmdTRDRkNm82dzVIekdXZ3R6ZUJ2SHN5WHpIdG1WUGtMR19LNWptVEVnbEtmQUNkRGhSWngzWTAyT0ktdURtQVVfZ2lvSGtzRXJwMHh3a3V5WXFuamplZGEyY0ltYkpvRUtMYkFhRk1RSFF1RGNkbV9nZW84Q1FkaUk1UlRLSDhrUdIBtwJBVV95cUxPWm1mYmNIMm51MkpYZUMwVnRmMDRiZGhucHJVdkNfMHBqWjhCUWM5ZFdaNXNGYmc1dmxlWDVWcmFPSXpkMldNWXFaSFdwSXRvd2tCVDA3S284UVFBdE9TUktuVkpVT1E5SGVzdjFOUGFuR2dXenlPd2VPS19GUnZieVRNSXotRXRqcFJnaTJVTGU3MjRDeGNlWTQyNmtoa01uamc4XzVNeEdyN1htOHZYdm92RHBrc2FodXRoT09kb081ZlNYblBqZHpkZUFmTzdOY09SVmVjRXM0ak11OEpiXzJhZXdjc3I2Z3B1cy11Z0FYeEJ1aktnbklYbTBCTVF3OEhuRHQ4c215TUdxT28yZ0xJWkl5VmhmX1hLeUs3Y2xFdDBXNFZnUXh3eVBuMmNOSDFIWThTcw?oc=5",
-    "resumo": "Previsão do tempo hoje para Várzea da Palma (MG): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Palma",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Energisa está com 11 vagas de emprego em Cataguases, Ubá, Simonésia e Manhuaçu - Jornal Leopoldinense",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQ3R5Ri0xYXhnRUJpekNScVVKenlERWJFUGlqMlBIYWpHT3o2TDVhblNMbzNKckUzY2RzVWJnQVlFbkItYjZYSzNoMG1rWGQ4NjJGcU9temVhcEhLR0hwS3BXaDk2LVlidG1DbS1qTDQ5YnphR0VlUEpIOFRFUnNIZmlNM082M3Jlbkwtd21seVdDckFET0JVUThvd2RPODBzT0IyeHdxYndISS1ONlRBZFNqelBQamhIUEdv?oc=5",
-    "resumo": "Energisa está com 11 vagas de emprego em Cataguases, Ubá, Simonésia e Manhuaçu&nbsp;&nbsp;Jornal Leopoldinense | Fonte original: Vagas",
-    "fonte": "Vagas",
-    "cidade": "Cataguases",
-    "categoria": "Vagas"
-  },
-  {
-    "titulo": "Atualização em Argirita: previsão do tempo hoje para Argirita (MG): Sol, com pancadas de chuva de manhã e muitas nuvens ",
-    "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQSzRnSmpKZlJhRThsXzdIOXJ1QnlpNWRuY1R1NUJac2tyejQzRWhsNlFzVzFUbGEwREJHbzBxRVJIVTZzbW9WUUVXc0FjalR4LUxFS19nY2ZHQWhhSnYtdm9TVHltN25jd3paVG45UWp6M0h1X2xXR0tlOEloU0hvYXBfd1E1Z3BCbmY0MFIxQ2VidGRvVExlbVp3YTVJWWFzemNTOHBQaDB0cXFOajhNRHIweDNoNzNKRG9rVm5uR0tWWEVjMGdXM05Xb0ZYSVpLN1N1RnhrU3IxRzVpNFh5TXJPRjRlTGJuNXBNNm5nb08ydVBnM25KalpWZzE1dmYtZERJNF9XZjh0SWI2STFfR0hFNWJOUzNWeURDVlNCTkZ6WFZ50gGzAkFVX3lxTE10aTIzamphZ1V4SURSWDd6WnU3ekFsSXc5RDZHdmtNOTUtTl9wb19wUGhaOTlYOGg5UlBIcThqZnFvUGFSa1N2aW03eko0U2pQTlNoQU5jRThGa2VUbTBGY05mdW9FZV9uQ1hnMXB6a0Q3RlJpc2l2Y0trQmdVTTdBQ2tsU1MzamtrYmgxWFd6MmE3WGN0U3lGbzFwbW9NTGVlRFRWQ0cwYzYzVXZPamkwMzRYNnNCRjM0dFZpNnhIdWRqcUlwUFNfWDBYSy1HWkJmOVRpZGJsRWxIVElGTmR0SlBxNktJWEhnOHdpTHhJSkp6T2hZTUhFUzNNYklDOVg2dVRvUGhtUjMwNUoxTTgzUUxTZjFmeUQ1SXVZRkVqSTR0amFyRHBPLU81OUl3ZFI3UVU?oc=5",
-    "resumo": "Previsão do tempo hoje para Argirita (MG): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Argirita",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Zona da Mata - Santos Dumont: concurso Santos Dumont MG: último edital em 2026 - Estratégia Concursos",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Ed1VCNVBKRWx1QV9xeERtby1kUlBzSXlrckUtUnRPWWpaN2xYUUtJVTRLd1o3N3JaQVdNTkVUTDU0cnp3ZTZqTGZLak5xVHJTbnhVS1lIN2EtSWhManBqZUVuQW5aWnJENTVNZzdITjhCV3QwcGp2ZXJFdHB0WlHSAYQBQVVfeXFMTU40aGFPTTZFX3ZvVEgxelJoU3Z0aFp3ZFFpbzVodkJiem5zLW8tdlhCcjc1QVAyc3l5MnY3bUx6V3RjcG5wR3NqTExJTnRQVk1TOG5rTUlfYUdwS1RJSUI0UEY0eG13UUVrVzNHaTNhckdjbjgwY1BRLWFyN1RwUl9RdGhx?oc=5",
-    "resumo": "Concurso Santos Dumont MG: último edital em 2026&nbsp;&nbsp;Estratégia Concursos | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Santos Dumont",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Campus Santos Dumont recebe representantes de concessionárias e da ANTT para debater projetos ferroviários - IF Sudeste ",
-    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQZk5sTHdCY3B1RXFJOENiTDE2dENYbnlkWXc4MHJ1NHBHX0lmMHF2SWt2bDByZ2I0eG5Pc3Zia1JmWnJBT0dCMW9mVDdEblZhXzVGdUhIdEIyNDFYZzhzY1NaaVNBQlhpVGRNdFpURkdKOUQ0VjZGaGwzYUNReDRQYnU2b1pxbzM3Z3VlZ1dyRkpHSGRkQzVSZDJjdzVyUzRqa2pjTEw3Vm1yc183VDI4YVN3Q2FYUWliVlVMRkJyV2RyUEJVclp5aEdPdWJ4bEgyRXlVc1FIcVZnNmM2bG0xSEZOZXU1ZHRvMW5nRHFlYS0?oc=5",
-    "resumo": "Campus Santos Dumont recebe representantes de concessionárias e da ANTT para debater projetos ferroviários&nbsp;&nbsp;IF Sudeste MG | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Santos Dumont",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Prefeitura de Santos Dumont - MG abre seleção para educação e diversas áreas - PCI Concursos",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZUZDY2RQVi1YNWxmcnhzaTBaR0pFdWg4STZkcUs5TVBUX1BTb2dENE9yR25VUE9lUWhuMl9uTVVicWNGYnk0TXZxQjVuaUpBaEh0X21WRUk0eTdYSVdQZm5acXcwMlBDY2h0VkllNktEZ1d6RnpUdF9Qc29pdlR3TVhFWW5aRXFMdHdrSUhNT3BQcWlUNF9PbmhjNmhZckpBM2Jyc0R1Y0Z5akZKT2p5S3dGcld4Zw?oc=5",
-    "resumo": "Prefeitura de Santos Dumont - MG abre seleção para educação e diversas áreas&nbsp;&nbsp;PCI Concursos | Fonte original: Vagas",
-    "fonte": "Vagas",
-    "cidade": "Santos Dumont",
-    "categoria": "Vagas"
-  },
-  {
-    "titulo": "Zona da Mata - Além Paraíba: cMDCA de Além Paraíba empossa novos conselheiros e elege diretoria para o biênio 2026/2028 ",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMUdsMzNQYVVxVnZ2NWI5Ukt4S0duNjNYN3BVaFpScmtrVFlHV1Q3Y3NMa3pjQlZja3Joai14RWVBV0RfOWlEVHRQMnlMQV9pekJseXNzdkpTTU9ReXp0RkowR1ByU1U5N0tkekhLdlhzcVZwampScm9JZmQ0amljcUlZS3ZGWnhqWW1uTHY4TWVjUUs3angzLWNoQ1F0S2dyY0tpUU1IamFnRmh3S19FMTE1YjlXNW9fdU5NU3RFS3M?oc=5",
-    "resumo": "CMDCA de Além Paraíba empossa novos conselheiros e elege diretoria para o biênio 2026/2028&nbsp;&nbsp;Prefeitura Municipal de Além Paraíba, MG | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Além Paraíba",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Atualização em Rodeiro: previsão do tempo hoje para Rodeiro (MG): Sol, com pancadas de chuva de manhã e muitas nuvens à ",
-    "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPNUtPblhNV0ZJWElqcEJNdGFkSThkclN2R3MtTElZRm5uaW1XTldNREFHZjlfSF9MTmMwcWlpY0o0SUZDd1VNWGVIbmMxamxEcFh3aERfUGNHa3ZpeUJJWTZScDRoaWpBb3YyVjZHRHBFNV95WTV5akNBdDQwVzJQX0lzWmU0cDFDYkQ1eTVDTkFSYUFZZGhCRmc4dTZBSXFtb1FuSWtlcjdIaVBKekFnaGVUQ21feWJ3aGo4RFFBLVZBRW1SYVBPaE1fcjMwVHVMRFJuV045RVZNZFozUnBSVEtwOUNtMEpCcEpJbU5rbG1acDBqbGN3LXF0dU9BQnJKenAwbEdmd3htWkExMjVrcnlrNko0Q0ZZRHdrV1Z1VjAyakFFN3o3NtIBtwJBVV95cUxOdVk5UTJHUVB0SzZ2TDRNSHBhM3lreDI5YWtvMzhCanJIUkZ5dDI2VE55Z1BtQlFqb1E5NGcxYldjMjdpZFlaYXN4Qm1NbEpfUC1nVWkwdkRPaHhvcWlGcUVzYzRlSGo1Rkc0TGt6SS01MHFTQnkxcXRfbi01WDlKbTFaYV85VmdKZGVxdmpodGU2V2VWZ0otM2lVa0s1Mk9UY3dsOHljY1ZPLU50Z3ZPNkNSTG0zV2tHRWxYcnZZWGNsWjJWa2dCYkltYkpJcUN2M3BuWW5haGktYnRieUJKbE9fTVZpRldJaFdVUWJsTGU3NHhvSkY0YkJTdXRiRUlZYmVsT1FZTGdkU1Nhb3MwSy1uQjVMYkhFMlMxS1c0R1BkWllidFJCdHhSbkwwVkVPWDgtZXNhNA?oc=5",
-    "resumo": "Previsão do tempo hoje para Rodeiro (MG): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Rodeiro",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Carangola: cIS-VERDE Carangola abre seleção — 1 vaga para analista administrativo - Meu Preparatório",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNM2xadW5UdWR2UXhnQm52RzRCUThtSFRxZUZ4UmtOeXhRMFFUVF9kcFE0ZTRLYWZrb0h2Y0IxQm90eGQzN1JnOS1XLUdjOHFCNHNEeTVIUndDbjBYTVF4WWYyTmRlb1Vxa18taHViSGw1R2o3RGtaeGpKU3NUZzBjeUJUT3hOMWJnd1ZjbFpNVTR1Sjl2dEJRQWlVdnpSdndsZnVMRHdjMmNCZFJpcVJjNWd1eWRfOGxuNVE?oc=5",
-    "resumo": "CIS-VERDE Carangola abre seleção — 1 vaga para analista administrativo&nbsp;&nbsp;Meu Preparatório | Fonte original: Vagas",
-    "fonte": "Vagas",
-    "cidade": "Carangola",
-    "categoria": "Vagas"
-  },
-  {
-    "titulo": "Zona da Mata - Tocantins: concurso Tocantins MG: processo seletivo de 2026 - Estratégia Concursos",
-    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Id0xJc1hiOXg0MzdSb1FISG81UzFySlZyamdiX3FXSkZuQ1U4QV9nMzhqSFNOMTl0eHc5OUlwRFJfa25wTW5zWE9jM2RkYmJFZkpEbi04dFZKbXZ4Qm5zczRobFlFbUMzVm91Y1FpUmdqbkhDaU5FNEdkYmhYZ9IBgwFBVV95cUxQUVdzamROTFBjNlZ4cXpRdWI1bW85MFJpZ1lDQTMzMGJ5M281QVJ5cXVYS0VYQk9mRGZ6YWxldHpkZ21ZWnBTdjFIbUVLNGRSWDRYaGFyWnVweW9lZ1dLalZoRE1IR2xhakQ4TTJzMWZiOHdYWGpkaklrX3pJMWpDVkVfUQ?oc=5",
-    "resumo": "Concurso Tocantins MG: processo seletivo de 2026&nbsp;&nbsp;Estratégia Concursos | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Tocantins",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Atualização em Ponte Nova: prefeitura de Ponte Nova - MG abre processo seletivo para médicos - PCI Concursos",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLTZXOFhRZFpMVm1FTkEtYjg2MXk3bGYtd0lnSkFPanJTV0xfUFJfdDg1MGpnemtwUnd3R0xlem13Q3FNTUlwTGxXNUF0MmlhRGktS1NfczZZbk1KSFdlTUJIY0JYX0FfNXNLRjl1VHV3OVgwNmJGdWJIbW5MODFBV2JHVExyWVBQcWYyNmpJNnh6R1RkRlJzZHBNbzZXQWN2WlpDaVBiUQ?oc=5",
-    "resumo": "Prefeitura de Ponte Nova - MG abre processo seletivo para médicos&nbsp;&nbsp;PCI Concursos | Fonte original: Vagas",
-    "fonte": "Vagas",
-    "cidade": "Ponte Nova",
-    "categoria": "Vagas"
-  },
-  {
-    "titulo": "Em Viçosa, sine Viçosa oferece 160 vagas de emprego nesta segunda-feira - Folha da Mata",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQN2JlZ2tnSEluN2xlV2dWWXRYRml5ZHVtYlpUeGs5dEhtT0NaMTdzUzNvQWp6R2hpdEhKNmhWWHpDenN1ZndJTUQ5ajVWWnZNUEQwRmNpeENIRW0wT2ZNVWRBXzBVUGtpNmZUck9QVTZrVTlIOXNDUE1ob1Y3YjloMFo2MkFvVkNiSkUzNUtMSjhTNGN0NlE?oc=5",
-    "resumo": "Sine Viçosa oferece 160 vagas de emprego nesta segunda-feira&nbsp;&nbsp;Folha da Mata | Fonte original: Vagas",
-    "fonte": "Vagas",
-    "cidade": "Viçosa",
-    "categoria": "Vagas"
-  },
-  {
-    "titulo": "Atualização em Tocantins: previsão do tempo hoje para Tocantins (MG): Sol, com chuva de manhã e diminuição de nuvens à t",
-    "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQQm5IalVIM1ZGc0dRVDQ3c3J2Zi1XREMzVkpBNmhxc3U1Z09xNGpOb1hLZ2NNakY2U1RjckNPT0RSTHdITklZY1ZyczZocHBOTTNQZzI3VG5rOHVMbkZRbWt5U0hKZm5PYmFoUGpna0hxY3laTnZRS2VYNmhhTnVnSm1jLXZnbGxZZE9oRVAwMjdSMHFwMk0yNXZZdlVqeG5lZEl1eTFpaTVETjBuMFRFVk9GeEV5aEF6QUtnRHRRRnEtSzd5dkFzTmNaUkExb2FoTGwxVWc1VnZJQlBmNUVzVFhVdjFtNkZNRGVDRkhyb1VfSjgzc09OeVFZc2pCaEtPbFFPSmJjSHpQc2Y3Ui1ldmhHR3hUTWFwUDFna1JhenAzTHYzdDVZdFVOSdIBugJBVV95cUxNYnF6bWJUWFgxRnUxbGwzb1JaYXJJaTdkMkhOc0w2OEx1Slk3YlNlYzZkZVZxYTdFa2NvQjVaZmhtQ0dHeHlEajQ5VkpnTGdFNE53TFlmXzREdG1XX3BOVk00WjNOTWw4RUpFblM5VFZKVkdBb0NzdUtIOHFWZ2N4Zkc2ckxFam9UWHN6YXl2VlRCTFpxQy1ReDdNZV9qaDVyWjJSLUZ2b01RckdsdFgtV2JvX29KendnRXdFRWpaZ1VjR0FiNUR2Y2tkQkVBWWZodTdEWHFhTGdsYk5YNjljSkZNOWR2c283RHZfNHNjVkxWZnJ3dUNkTVVzZGsxSS1uYVhnWllmaG84ZVI0SFdjY3hjLUM5SHpEWDctblZ4V3JFQ0xfOV9xNzV4UGJGVHVLRkMybGpxX29BUQ?oc=5",
-    "resumo": "Previsão do tempo hoje para Tocantins (MG): Sol, com chuva de manhã e diminuição de nuvens à tarde; noite com muita nebulosidade&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Tocantins",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Previsão do tempo hoje para Juiz de Fora (MG): Sol com algumas nuvens; chove rápido durante o dia e à noite -",
-    "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNUEQ2MDVOekdnTDE2MU5zSXJjNzlVZEo1OElJYm5NYUVGS0hlak5lMExrd0ZMM2pSdTBFdFFyNGN0cTRoR1Fsam9OUl9jOHpyWm1UbVdLSHBCbFFJckl6MWF6b0llY1ZmVVhwTHNQS0RoU25kS2ZYSDFldldraEZvWFE3WmwwM3NtUzhZalhyUkt2NFpzX1haTHp0X0l5c2FrdU14dUdfd2J1UTJ1QjVIWFFuaDJ4Zm5QT3FhQWgxWUg2djdhVFh5R2NFZW9NU1NEYmRXRGQtclBHWVVxcnY4REFDNzlQcEU3bXhKQXJMSUR2YWR5OGFja2dVUTJxVkZIQnhUVHk4Zzl2R292LTlFQ9IBnwJBVV95cUxNRDdGcXZieXVFRjBxZFlaQUk4c1VzOGdDeWpFNkxGZzczVHE3bUJ2TXhBX1hYdzRxV2VSb082TE81eFRCNmdrT2wxd2xPTkJoN05JY2VnM3lhdXZoYzdHSUY1Yk9EZVFNLS1reGNId3JleFliUDJYNkNRMDRlczFBODRGV2JVSU5SaUtXZjB1eF81Wk9BN2dlb2J5dVZvenI2US1tcXNOTTh3d2JiTllxSVJUZkprWEdxc05NeUV2UDdtbEg1UXdwY1luUHFjYTl6MFIwcjBYZ1FlQW8tV3NxYWhfZ1Rrd3AwLURGN2FpdDZJblpoS2RYbkQ4UXEtT2NWOUhBLWcxUzdhV2ZmX1ZRUTNaYUkyLVdDOGxyZ2Fabw?oc=5",
-    "resumo": "Previsão do tempo hoje para Juiz de Fora (MG): Sol com algumas nuvens; chove rápido durante o dia e à noite&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Juiz de Fora",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Lula vence a eleição presidencial em Ubá (MG) - Congresso em Foco",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONE1LUm5zQTU5NWc4dVRKNlpMYWo5SXE5eFdmMno4NUZnU3FSMndIZXNHWkkxUWF3YnhUS2diYjl3NUd0b1pYSDNIcnNaQm5wakpMRU9YYzVMakttUnhIZ0cyQ0ZDZmZqOHlYelZmQXpkdlZWaE4xd2gwRzV5ZklCOG1fRXdmU05IR0l3NUVHelU0QzJO?oc=5",
-    "resumo": "Lula vence a eleição presidencial em Ubá (MG)&nbsp;&nbsp;Congresso em Foco | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Ubá",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Juiz de Fora: jF Empregos abre oportunidades com salários de até R$ 2.000 nesta semana - RCWTV",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWGhSQ0RPRjNERUZ0YXNveEVPRldxZk1vRkt5RHpKdFJObVREZ2l1OTMxeXdSMUhKVVJ0VjRvcnMxOFRILTZ3YS1UbFYxaUh4SmJVQktLNFlkT0FwcXIxZ1ZMRmRBOG9NejQ2akpqU0FjZ1NweVZBRE9KQVdZdUd3V1BHdmpfOXJPcGlCeUxxTjVsU0hPMDhGR0ZkM0treUpHWEo3YnNZbnRsUWNSMDV3?oc=5",
+    "titulo": "JF Empregos abre oportunidades com salários de até R$ 2.000 nesta semana - RCWTV",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYlZTdTNfcVFmWkc4UnlHR1hSeFJ5UHk5QXFZWkVzZnF5N0JrQ0lzSnFiWlVEZWdwWXRXeFVaWFpDQTZ3MVZqNFFBaHJOYThuS3RNZ3Z2QjZmc1BITmtPR09qTjFPY1c4VnAwdzBWQVhDUGpPeTRoeUpMVnByd3dfM0Z4aHdyWGRpVmZEUjJaYTluZWdEcjc0TEFtTGJaVFI5UTl0eG82NTI3Z1F1NnpJ?oc=5",
     "resumo": "JF Empregos abre oportunidades com salários de até R$ 2.000 nesta semana&nbsp;&nbsp;RCWTV | Fonte original: Vagas",
     "fonte": "Vagas",
     "cidade": "Juiz de Fora",
     "categoria": "Vagas"
   },
   {
-    "titulo": "Manhuaçu: previsão do tempo hoje para São João do Manhuaçu (MG): Sol com muitas nuvens durante o dia e períodos de céu n",
-    "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPaFZJNVY4TkZSei10azlMbzBkaHlJenZOOGRoTFVMQW9aUm15Q01jUUgxZkxuZUdFZXRsOW45NHpLQ0ZweDFUUkpIdHg0NUVIdjNPMmUzWkdET09qa1ZUNWZWbkhZZVR3VnY4M3dDWnRHZUFMZkx4NlFFTlFCTEswN1hMU0V3LWp6U1NNRjdBVzFFOFczQXVPUVlybUxSR0wyZ1hBWVNsSXduUVVJdGVPa3dKUUcwOWE4VFB4czliSmd3TWItSmVLaXg0SVJhM1ZPZkt0Nm5QaUtYRlMwX2pXZlBtMzNKY0RuazlZdXd0NXJKbVRyRUJDSVRsMXhLVkJyLU5qZzRTX3hRYTRZUU9KeWVWZl8wUUJYSFI5UjY5TloxYUVqRm5ycFBjMFBXcFdZMkRGTTFJYVNKN21IdWfSAcwCQVVfeXFMTkUtMXJJZEtCdU8zN2x0SHhMZ1A2VG0xQW0zWXdEU1VRVks2a011VjREOHNEQWZTTXdZcDMtdGtqYVVEZFk0X05rSHBhYjNoRkdGVXFpcF90OEpqS1BJTk5KUlhUN05URlFxcUJNVGhvb2QyOEtKSlA3ckFTM0pLcEZVUU5aY19MM0xRN1R3QzJpNnhBRGVjOGF3RlNjVnlOaHotSV9ZbW1GY0Q5NW93STVRWlJUbDlhbjVFRTFrOUlYNUhvZmhMWnFrTUJPMDBCbUxpdnhxM05WdmM3SjJhMS1qVzRvdm5xZGV0cmFYT3dlWGxzY0paNmhxRmg5UWxjR3VaVkU3UjhCNHQ2MmhuNkZtRTBDS1ZnUDJia0UtMTRqalNuU0M3d0duTkQ5QXNGcDZKbG9uQ2hYYkd1WHFZN2lEVldreW5xSy1tWWw?oc=5",
-    "resumo": "Previsão do tempo hoje para São João do Manhuaçu (MG): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com poucas nuvens&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Manhuaçu",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "PF combate crimes de abuso sexual infantojuvenil em Viçosa/MG — Polícia Federal - Governo Federal",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOLU56elJUdFJobjNWc0xBTEI1NDhxd29fUDVsVTlnVzBuNDh6aVBDRE1HUUZPZWxEM0hYZnJ0UWpFQ0JycXl3cnp1azJvU0poTHNhVmhyQXRxQ3lhR05fVGZUbDVpNnl1Yl8xaDk0aV9KS2tFYlJuSzRNbTBuMzZtV0RkVmNkZVpyTHBEWG12OEp3M0dvZHpydDNibERZZ2VPRUFnUXVlQXE?oc=5",
-    "resumo": "PF combate crimes de abuso sexual infantojuvenil em Viçosa/MG — Polícia Federal&nbsp;&nbsp;Governo Federal | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Viçosa",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Resultado das eleições 2026 em Miraí (MG): como foi a votação no 1º turno -",
-    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNd0hWQ0t1LWJXaVlHTTJ6Y2dpVUMtUFFSRTlrWnRQdEVwTEZsM0dxSk5DWUNfQWN2N2hJMzVqckN4TUNBYXZJSjdPYXJPTVRyNDZCeFBoQW92Unk2QzFzOEF0MGFhLVItSjVVVWlaUnNMbU5RWmowXzlNSEdNTlJhMG5zN2g0UWk4RG0zanF4d3pvRnRmOGxCd0NYc25XZmo1YXRaR0FyWkFkazQ5a21DMlNocjJ6amhkT094Y2I5NFlZdXlvU1ZjTXZkVUczLWJvVk1yLVFkZlZhM01NMW1N0gHuAUFVX3lxTE9YeDVkY0o1aWxzLXN5T3BOQ3ZLUjJqeFZ1QTZLRDh0Z1VYNTdGSXRJVUhkMkh2Rzk3OUFDRm1Gb2hBS3B6WUkxLUhWYUR0Q3NURUg1Wkgyak9KaGFSM2RtcDZSNzVYazBEOTdkZkZGUEZWZHZGTWRmS05McmpWZW9mc3dZbzFsS2tVb2lpR3A5d0ZYWktsRUtFQmgxYUhVazJzdGpxSVNlS3hiTnprM0ZfM2FOR0lvTm5TTG1aLUo2UWY5UV93S2ppM0xtSlNHd0NCRXFtV0FiT1AxeHhZcTRxcTltdGJ6SlVCYTRFaEE?oc=5",
-    "resumo": "Resultado das eleições 2026 em Miraí (MG): como foi a votação no 1º turno&nbsp;&nbsp;G1 | Fonte original: Vagas",
+    "titulo": "Coca-Cola abre vagas de emprego em três cidades da Zona da Mata; saiba como participar do processo seletivo -",
+    "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQeUEzeURiTWRFUlFVeUpuQ2lJcEFZejc0QVRPbVVQVkwwU2xOTXhLSTM5Q1ltNzJvYm5VVGRVTV9lVUlvZTNCMkpMT2g4MXhmTDVOdDMyOHJtWHpQRVNkMVVma2hPeGotNkVJWE1WeU9PeExma1B6bXBMMS1DZ3p4SjZEcjNqczdsZWdaclNVZ1Y0S2c2VTJNRjMtZUI5bDk0ZThaR2hpV0FBSGxKUE5IS2pGY2E5RmNubktjUUVXZXR4c0hfNTI0dGVpMGI2WHBnZGtEaUwxWFc3SG9GUlBucEpnSHFacDRTLWNLbXhINHdPZjNNbWNwc2JYQ2TSAYsCQVVfeXFMUGU0YVNWSTI2YllMT2p0eFpkNV9Td2dpQkZqMnRKYkstS2pzM3RDZS14T2JNWTZLTEtvVVFIUXVrZlNVc2dJZTNpTG9JYVRITmxzZmxZQXAtUG93LTlKN1hiQm5XWjBRU0hUaEZpMFdDSXdrbTdJcXJLbEJaMk5QTW5hc3gxZzdTYmhVWkp4MEwtTktnMjlnTDJoRzZjcTBpUnFjYU1HWl85QXItZ1c0V2xwWGVMNWRBSHppZEY3NktrUTZ1QTRtdGpMdkx5bGpSeUFnbmdKZXhpTmVrczh4SGpFUHh3S0NreXlXbFRCeXI4WUVIV25oalo2eTVoWlpPQXh3ZURlQjU0dGtv?oc=5",
+    "resumo": "Coca-Cola abre vagas de emprego em três cidades da Zona da Mata; saiba como participar do processo seletivo&nbsp;&nbsp;G1 | Fonte original: Vagas",
     "fonte": "Vagas",
-    "cidade": "Miraí",
-    "categoria": "Vagas"
-  },
-  {
-    "titulo": "Concurso Santos Dumont MG: último edital em 2026 - Estratégia Concursos",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Ed1VCNVBKRWx1QV9xeERtby1kUlBzSXlrckUtUnRPWWpaN2xYUUtJVTRLd1o3N3JaQVdNTkVUTDU0cnp3ZTZqTGZLak5xVHJTbnhVS1lIN2EtSWhManBqZUVuQW5aWnJENTVNZzdITjhCV3QwcGp2ZXJFdHB0WlHSAYQBQVVfeXFMTU40aGFPTTZFX3ZvVEgxelJoU3Z0aFp3ZFFpbzVodkJiem5zLW8tdlhCcjc1QVAyc3l5MnY3bUx6V3RjcG5wR3NqTExJTnRQVk1TOG5rTUlfYUdwS1RJSUI0UEY0eG13UUVrVzNHaTNhckdjbjgwY1BRLWFyN1RwUl9RdGhx?oc=5",
-    "resumo": "Concurso Santos Dumont MG: último edital em 2026&nbsp;&nbsp;Estratégia Concursos | Fonte original: Vagas",
-    "fonte": "Vagas",
-    "cidade": "Santos Dumont",
-    "categoria": "Vagas"
-  },
-  {
-    "titulo": "Áudio: Davi encaminha ao Planalto ofício sobre veto europeu à carne brasileira",
-    "link": "https://www12.senado.leg.br/noticias/audios/2026/12/davi-encaminha-ao-planalto-oficio-sobre-veto-europeu-a-carne-brasileira",
-    "resumo": "O presidente Davi Alcolumbre informou em Plenário, na segunda-feira (21), que encaminhou à Casa Civil da Presidência da República um ofício da senadora Tereza Cristina (PP-MS). O d | Fonte original: Senado Federal",
-    "fonte": "Senado Federal",
-    "cidade": "Brasília",
-    "categoria": "Brasil"
-  },
-  {
-    "titulo": "Em Brasília, áudio: Congresso vai analisar autorização de empréstimo de R$ 3 bilhões ao BRB",
-    "link": "https://www12.senado.leg.br/noticias/audios/2026/12/congresso-vai-analisar-autorizacao-de-emprestimo-de-r-3-bilhoes-ao-brb",
-    "resumo": "A Presidência da República editou no sábado uma medida provisória — a  MP 1.408/2026 — que autoriza a Caixa Econômica Federal a emprestar R$ 3 bilhões ao Banco de Brasília (BRB). A | Fonte original: Senado Federal",
-    "fonte": "Senado Federal",
-    "cidade": "Brasília",
-    "categoria": "Brasil"
-  },
-  {
-    "titulo": "Previsão do tempo hoje para Santana de Cataguases (MG): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à n",
-    "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQdW1lSFJQaG5BdzI2ZWM2OHc2dVZEdGthNmhjWXhKSjJVMXdJYmMtVFBqQmdjRnljcXU3STdUUmdIUmtsbHFtVGJ3RTZFOExENUxsVUV2S3FxbFEwR0Q4TE9DWGNscHJjSTV3ODZJSVljSmdJNGVIMVRsYjBiV0doWWN6UGJicEo5T1pWZDUyMF9HSFpiUHpfYlZnNUVXbGw5RzYwZkNmNllMWlNCMjJYcGl5TGEtWGNWTUpqbElwNGFIVWtaSm8zdDZVcm4wMHVTWWlnX1Z5YXFxZXMySVVDREdsU0hSclBHdndzNGpPZlBmdGZyd2l4aE4wTE9rQ1V5YWxWY05mQmhEM3BfZV9CNXNPQzU4alM1T1h6Qm5OTjJGMXl1MG14aGxGdkNRbnN1MEZpczNR0gHEAkFVX3lxTE5WV1lwTDdKZVhXU3FrRWVnUzBnVnAwV0ttQWFvRFNyZG42alRaZ3BQTHo0X2xwMTNxZ3BBaGVLNXQ4aXgtVnA1bHp5NFM3M1doc01RaVhuTTFNcmZPcDZYT0JSaEZ4ME83bGlIcl9IeElOVXBxNHg0ekV1cUNZV3FXTFE1SzY2cl9qVHZJMmEwcjRadkpYX1J6bmdzRjYtTHQ5V1BtRWNZT0NteDh2dVZyNG5xcDhraWQ0VTlOMUlGbGc1Tnk1OHJ1RE4wUjdfRDdXNjRqT09uLXZqQ2MzZ2dJYlc5RTlrQ0F6MXU0N1FVR3d3SVgyWmtEMlo5RHNBcThqTTJIR0Z1Y2RtV0VhMmVqT1o3WmhVNGc5VGc1X3JxZGluZ1dUVUE1SkFPbUtJUGNxcjQ3bEN0VjJraHZEZ1NWakFVTQ?oc=5",
-    "resumo": "Previsão do tempo hoje para Santana de Cataguases (MG): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Cataguases",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Previsão do tempo hoje para Palma (MG): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firm",
-    "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNVWhvYXI3ajAtam1FZm1WYW5Pa1VEcEFON0ZBMHVfOXFpSGZJLXoyT3ZTWWhvR2x0bXhkREpHRmtCYWJHRUVoaVlfWF85MzNhQXExODluQV93cnotQUJYc0ZQbHZjaHF4cnRVZ3NIbVQ2TmZUY0JQWWVSdEJXRmx1dm5FRmJpMC1NUlVLa3NUbUN5STQ3QkU4OTA5cmM4SkxLU1p3MUttTnN4bGd0OXYyNDEyOGY2VFZSaUQ4TU53VnMtMlBGLVNMRmpIQTNNWnpRWVluaEh4bHF0OUtDLXREelh2bDJjS1g1M05sQVlsMmZYdW1YTm96N1F4eVd4SGl4cmxxbEVMbFdhVkpsUXJkcWNxdllTM25hRjZKT2NqdTfSAa8CQVVfeXFMT20yV0dkVUtIWGpXMkZkSTNlSF9YZUFFUGt5bURpYW9aNHRoTGdNdmNXYmh2R1RmNm5ZVHZXc1FueGgyVWJ4dTR6cmVwS3Y3MElNdmMyMlg0cVVOX1lVMUpuSTBCdHAzNTI5NDVxT1czd0ZSZmZ2dHh5TU1KSHNUYl9mNUI3ZGo2RHUyS2ZmUWJKRDViNjNaTTk3dEpIUjNWSnU4TURMaUtCMHRWemVSRUFYUFVvb1lNbExicjI1YUx6VTcxdzNxbUNta0JTVEg3YVVJNnZNNEJlX3pZV0dkTkVVcWFySFFGSVBuZlNmV1pFSE5OZk5xZE1qdFo5TGs2SUJQZHFoYXZMZ296TjBRcmZ5bEthcTRuQ3hPWDJmcm01RkJhVXhQWkFRcUk4cGJr?oc=5",
-    "resumo": "Previsão do tempo hoje para Palma (MG): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Palma",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Programa Mulheres Mil: IF Sudeste MG abre inscrições para cursos gratuitos em São João Nepomuceno - IF Sudeste MG",
-    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPY3VScnoyNkN3WXFDNFJZRlpGLVBkYW9pOURIMTFxYzlRUURyb3JYWm94WHEtRXRtaVJSbWRmNFMybF9QOFJIdFdhOVNwTS0yVjZtSnhnQnRINVBXTFR0QmtfT0pYSXE3Ni1qcXAtN0xvbmhEOUQ3VjFNWkdYV0d6c2g1SjNtZHZEc0hROVY4NzM2UnVLd1d4LWhvM2o0WWZBTFJ6aW1UZlo0bVBiSGhYWk53YTdLWHJoWFNFcEdSRVhZWDV2UHZsTktIX1JEcXpjbXBJdXN4SlZoOUFGUUpTblVCVUppZVU?oc=5",
-    "resumo": "Programa Mulheres Mil: IF Sudeste MG abre inscrições para cursos gratuitos em São João Nepomuceno&nbsp;&nbsp;IF Sudeste MG | Fonte original: Vagas",
-    "fonte": "Vagas",
-    "cidade": "São João Nepomuceno",
+    "cidade": "Muriaé",
     "categoria": "Vagas"
   },
   {
@@ -440,139 +40,27 @@
     "categoria": "Vagas"
   },
   {
-    "titulo": "Previsão do tempo hoje para São João Nepomuceno (MG): Sol com muitas nuvens durante o dia e períodos de céu nublado; noi",
-    "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPZ2drZkc1RmFFejZKWXo5b3BJZWNaSU8xajQyRExyX3FHY0RlX0Zkek9paFhyOEVNQzl2VDN4SmdwV2RaS3MtRWZTejJ4YWdRYVNRRE9ObGQ5ODhwYVpleU02SGlwUzdONXFMOWQzai1HdC1PMWVXZ2NLZUNwX0dqUzlaTmxtc0h5X0Rxcm05T1M2bVBqUlFpMzhfb1VaYzFsU3YzWGF5ZV9VV3o5ejBkWDhtdDRwX0x1TjE0RFBiWlI0NnY5OGNyM1ppVTBqQWlTeG42aDFqQUQ2YXVac1FydFh2R1VFWmNqelRTUGJoMVUzN1V4NDFuZXJXcy1vWktLQlJlQkg0Qm16WnJpSEUxUFI2ZGROcVR3czFrZjYtVWNYd3RILW90aXlkQXlWYzU3N1cwc2daZnZZSzFp0gHLAkFVX3lxTE9aR0hlWklyRFhWTEtWdVo0R1oxMDdNSlZkbWhZOFM0NldjYjc5cHdpeS1PT3BPVl9UQkx6V3JLSFJsTTZ5XzI1UFU2U2hRMllNVmEtMXNtR1FKWnFrZkpUcDZNazJwX0h4NE1xOUVqSTNuVHVHSjZQQWVVZjBTT2lDU1BwQW5UMlprclNyMGZUU1UteTlHNTlfbFRsbTZRSXBEYThYVUFYTzNSa0FRQ0NxN2p3aU9Ick85ZWxEWnZUeFVSbDA4dy02TmpFTk1DNDBRbTNadkJscXF2T3NodXVFbzJOcDczVmMycklKTXFLRWt5ejJfNXRYTEJQeVhlVXZMcGx3OUhMaVFOSm1IOVB2clpyQUo4cGhua1ZYa2pZSnllWG4yenpYMDlRQWhKUHNzeWFfTTNCaVlkaHYtaUdHSngtRDJHSUZtZE0?oc=5",
-    "resumo": "Previsão do tempo hoje para São João Nepomuceno (MG): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
+    "titulo": "Atualização em Argirita: previsão do tempo hoje para Argirita (MG): Céu nublado com possibilidade de garoa de manhã; à t",
+    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQb0paM3lDRDRRc3NsRkxfcjJNUDd2dC1YMWthekxtU3ktOXp3NVZwZEl3MmQ3N0tXTTFySnRXWm8tZVlLc0x3N3M0Y2cyZWlFdmVXZHNFM1R3R3NYZ3g5ZzVWdVQtMXdCdUkta1dMbkR4Q3JDQVRSWmI4WnRBME0yLWJZQnJYcW80WVFBSjZpdVdmc05NOUI2V1g4QWdxMkZtWURUUS1CUFptUGhHMEFPNXFqdnpfbFlJZmtJSFQwMjg2YVJQRlVuTWdlVEMwYWtsVFl0SmtlOWRraTZaai1JTk5ORWdDS0tWcndaQm9Uc09WMi1OVENBb2pJWmtOVzg5TUVxUDhKbEFNRWfSAZoCQVVfeXFMUEdnNDlaekhIUUoxLWRUeV85VlFQcmpjUGRlNGZlU29IQ0FIX1REX05tSnJERDNPOGV3X2trVzVHd3RTOW8ydkdGSWFLSGFIX05yZzltTVI5SXIwSi1EY2txN29PNV9VYzNDWUhwemxjakxDRV9xc21fbXRqazh3SlMwcXBVU3k1VzhUbUM2cll4Nzk0ODRSckdwTWw4d0xGakp2LVpRdm04VFN2LUtJR3dWNklIZjVQVGZweUFmVWpZQVdRdnBLWlcxNlVuY21Ham5DZnVEd3ZBanVQOGZhUHBHc3ZQTUlndG9jTGx6aTAxVG5VbjVjU2M2R0E5NHpobS10dGxwRERwVWRpMlRSSjBxeWE0cW41d2Vn?oc=5",
+    "resumo": "Previsão do tempo hoje para Argirita (MG): Céu nublado com possibilidade de garoa de manhã; à tarde o sol aparece, pancadas de chuva à tarde e à noite&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
     "fonte": "Zona da Mata",
-    "cidade": "São João Nepomuceno",
+    "cidade": "Argirita",
     "categoria": "Zona da Mata"
   },
   {
-    "titulo": "Tocantins: previsão do Tempo: Tocantins/MG tem terça com muitas nuvens e chuva isolada - Brasil 61",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeGs4bnAwQy1qN0VYYmo3LVgxanNNQUpFQ2ZfUlFsc0w3ekR2VDJyX2wwcjN5a0JsZWRoMUtwZjh5ZFJhRDk5OW4yUzNiS2dyS0hwZ3NuOS0yMDNjR1FVSVpYT0FNd3pyZlJGeE9aaWp1UUNZYjlWM2VFTDM4YTR6dGNuek0wTVM5Ry1uN0ZPd1ZLNTg1elMtVTVMSFBsd0JkWkc1UnFHZEVvdUpy0gGyAUFVX3lxTE8tRVUyYTdKQUx6Ym02OUFUSGhORUxmc05DVm1EQTdkdm9vSGY4ZUpDUk9qSE1XWXd2Q192M3QtOXN1S2hRZXFIR0RPMjlSTV9IYjB5enpwUGJ5T3F2cDE3OURUckVjZTNDTzlZWXlyRlVCQ0tDVUM4TmRxaEI0MHVlV0lSellDM1RHNk0tTG5jOUpENFU3ZEV5czEtWjhtY29lQ0VMQ05rWHRxdkJsZThQZVE?oc=5",
-    "resumo": "Previsão do Tempo: Tocantins/MG tem terça com muitas nuvens e chuva isolada&nbsp;&nbsp;Brasil 61 | Fonte original: Zona da Mata",
+    "titulo": "Governo de Minas abre leilão para venda de gleba em Visconde do Rio Branco - Agência Minas",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVUlkUFIwN3RtR0dpTFZiMnNkalBiVmp0dU5OSGRNNnV0eUdTMmo2dWN1QlVORDJMbHRwQm4wV2M5WU9uNnNFal84TS02MTlIYzRXUHRPb2NUeXlkdkEyMlpldDZGNUU4UDNCdXdTM3g5dE5jeVhwNFVBSHFldlpLbENBck9hVTRSbWtYcVZkMVlTV2Z1MFhucmpiUlE4MDdJa1JHeTBOa1BUNjctaVpLNWNGT3I2b2hL?oc=5",
+    "resumo": "Governo de Minas abre leilão para venda de gleba em Visconde do Rio Branco&nbsp;&nbsp;Agência Minas | Fonte original: Zona da Mata",
     "fonte": "Zona da Mata",
-    "cidade": "Tocantins",
+    "cidade": "Visconde do Rio Branco",
     "categoria": "Zona da Mata"
   },
   {
-    "titulo": "Atualização em Recreio: prefeitura de Recreio - MG abre processo seletivo com salários de até R$ 4.006,38 - PCI Concurso",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNFlVRWFPWmNSRXVpQ3pjWDhUY3JXb1QxeHR0alBkSFFVd2RWRmQ0X001LS1qbDNraUJWUmUyalljejFFVmF6NXlrdlJ5RmtISURlUk1ZREV1LUszQlNxNG9LU09udW00M3ZRQnF1THRQMm9uWDBOVDh2Q3JSM3V4YlVfb25PenFtRTJ1TWtsNUFVNE1CSEtUdGFxeUZRV0xpNGFDNEZuQ3pRbVFYZDZydk9HSQ?oc=5",
-    "resumo": "Prefeitura de Recreio - MG abre processo seletivo com salários de até R$ 4.006,38&nbsp;&nbsp;PCI Concursos | Fonte original: Zona da Mata",
+    "titulo": "Previsão do tempo hoje para Leopoldina (MG): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo",
+    "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPXzh3SEFNSEtoTFJXOXM3cUxFSmo2a3BTU0hxbXhNcXRvbGtXR1MwMnhoU21RS3ZjaHViVGJPZG5qYXdKclNBV0tvSHdCZzFXdHJZT255UGlfVVhnalNvWWpyVFhxOW9XWlMtYjVLeFNnd3UxcVBzRjRFcUVvcWxoRHhEZTA4c05fNFVVY3d6b0ZqejgwS3VfOXlXQUdwRlc2a1pMTGtaZ0JuaUpxNVFVZS0yWmNRaG45VnA0aVFReHBBS09CaVZ6N1VBeERpVjYzN09zUXdNdjMxYlVySno2OGpXSDRMM3pHLVhGeTh0VHlwang5c2NsMXczejNPc210RkZocVllZjh3WlJ5eDZNZWROOVN3V1d0Q293cGF0U1lfUnN4RjhR0gG2AkFVX3lxTE14bEdTTzM1UG1XZmY1UERTRHF0RkRVRW5kSlc0X0lPQWI2NGtFMmJYVnM4ZkhQcjFyVlFQVkllUHNlRkh5Z2FVd3F1R2Zvdm5QM0pod1k5OE5KZGVtSzFUaHN6bk00Y1VjREU3S0s0Z2FNbHM3UDRNN3dvUmFQSF8zR1l1NzhpQkt4Y3FxQmszd1l5V29YNEd3NHdtdlNPUHFJTUxqTUNXOXExSWtDd1g5SVpkN00wZVNIV3o5a0U0Mm13SVJucF9lN01CV3ZDQmlRWlBJQmRhYUNTRGhISHRpZ3ZpNWlCYnhoV1V4MVo2M3Jhb1BHNXhRNVFpLW9YcjBWaWVDNlBYMTBGd1ltandCOE1OVmdoZGpvRm1fTzg1ZjN5bGFhQlBOcmY5TzJXNmE2ejdha0E?oc=5",
+    "resumo": "Previsão do tempo hoje para Leopoldina (MG): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
     "fonte": "Zona da Mata",
-    "cidade": "Recreio",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Previsão do tempo hoje para Guidoval (MG): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo f",
-    "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOTEctZkRpSTZ6VW1yMU5sMDIxcjdtcE9EdDU0QVFtdm1ST3ozOVhRbDlwcHVEeWFKOUUyekFUT3FoSWdrOHY1WXctZmZCTVlHNXY0elhuMVBJVGhUaWR6V3dRU1pUOVFqamV1UkY0VGJWR3NwWFV5cURWU3JTRXpUWncxY25hZXBmY3hsbDdlb1A1Vk5hdzhxd0U3QkhVRzMzS0xLV3VZQWlOYkJ6bnZ6NmhnRm1QUjZFQXhhNm1wUHBqcFlkdjg4VE5ZSWZJWVZKZmxEY2k5OXNCRDF4QVBZczZ3SFdmeDhZTlgyLXFJRXlsYkpKVHdrTU9SVHNpWkU4ZG1ydU9RTzBZSUZjdFFmeUp6cjlrXzF6VmlKcVlmUHM2X29McXB0MF9R0gG4AkFVX3lxTE5wdHJJZHpmLWE1bkxocFZZaERTQm1TWnA1UjdNclBQSUVpeDNmM1ViOFJtclpPWng4dEJFblpRUTZYN1dhLVphRGhmaThOQVR1RlRMT1lodUJfX21DNzA1MnJwM0pSOGFmYUF4dm5lNndyblZGNE1paGNXZWFEbzZXVDJzQllqMDhTRUtuVndNYjVUMGcyQzRsbHotcEVwWDhxN3Q3UExsMUxrQ1E0clUxY0dVSHZya1hRUi0yUks5QXpueHVrWUo5NXhnMUI1LUJtaGRwVlJGY2ZvWXI5aWNtdEJSMFBoa2JfeE1FenJ6NEw5bmJ6R0l1cTdxSThfak10V3pGckphTlBoQjBZVFlWcVExd3dod1RIUDgteTlUZG1XcThTWFJPV3ktREdCOGJsRUd2OUIyVw?oc=5",
-    "resumo": "Previsão do tempo hoje para Guidoval (MG): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Guidoval",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Zona da Mata - São João Nepomuceno: emoção marca formatura simbólica dos cursos FIC do Programa Mulheres Mil do IF Sudes",
-    "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQOVc1TkM4VWY2MW1mRmt5RC1DWEVzbDFFNXJBWi1YdXNDMGpyM0R0VjJwaDVTZjUxRk95aWpnUVdZUDM1YWV1eUVyelBwYXp4V3J2cDdGYno2SGtCalAwSTNkcTV0eGI3WE9DcjRpdDc2eXZ2YzNiT2hWbERfcnNGZ2t0cmF6Qkx4RnZpRVNzVkZnbE1mWG12RWtKUGxaVkllN2Nxb3lmZ01uRmRJZmxhOFU3S2thaUZRN0hUS2QtSXVfRXBHZ0ZPVzYxZkY3R3RGcUgybl9oNV9iaXNCT3ZtVTBSd1Itbmp2RkVqREpWUDh0blJ0MkJTcGVIR1RPaDBsVFNiWE82cUQ4WHhXSTdnLWtwems5bU90WWpwUHh6c05lUTFRc25jaFdDUDMzRjNR?oc=5",
-    "resumo": "Emoção marca formatura simbólica dos cursos FIC do Programa Mulheres Mil do IF Sudeste MG – Campus São João Nepomuceno&nbsp;&nbsp;IF Sudeste MG | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "São João Nepomuceno",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Zona da Mata - Pirapetinga: previsão do tempo hoje para Pirapetinga (MG): Sol com muitas nuvens e períodos de céu nublad",
-    "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNbmo2LWhBYVZYV3h5NFNhME1XRXFiR0hHbkFxWklabzloV1JYS2ItVEkxOUFtcVlaQ1g0enZRRTdhYVBqY3NBZHZib3k1YnA2TG5KRmpRd1A5bFZVT3NyclUxQVpPdE1DTjk5R0NzZXo1eHJlR3hoWC1ZTlhKZm1ZdFo2SE5tZzFIMExjUWtEa3g3d2MzQzE3YXZ3ZV8wc3EwTEJuWGd0NXZBNC1XUVV3OU9DRG5YVGtPcjJmcVd0QU1ZNGVyaWppMko4eVpzNEptbl9yUEJnVm5PUk5Cb1VzV3lkMlRJNmNKcWZ1VDRaYVJ6TnFIS29EVmtHNDFDTHlkMENQeS1qQzBmd2hrRmtFZ2ludS1fWWI5X2fSAagCQVVfeXFMTVdlU0lEbXlNYnM2VTVWSVo5bVRtZHVLcHViMm0zc242XzNSaS01ZndRYkVNR1pCLW1CbmN2RmhyZEV0ZHdZNjhsbHlHbzFYTUxGdDZlS0FLUGhtRWlHWmJrdlFTSHJfUE9aYnBVVDlaRmg3RUwxR21GWFdCYWZJTlJBZnpHWjdEZTVvSzBNOGdKZmN0ZXpqRV9RMmZBMm8yWU5vVk5yUHdDNU9nU09sRnBibG5qbXBua255aFMzX3JpYjl6aVRXZk5rYmdkSmFGS3hkS25WRFRBbjl0d3dmb0p2SzN1TWNsM2lFSVBqQ0lxU2t2Smh5Q0R6Wi1xQ09Ccy1fd1c2LVBmZXFfcEV0YmVtNEREZmxJS1N2c2RLaU9RX2tKVG0td0I?oc=5",
-    "resumo": "Previsão do tempo hoje para Pirapetinga (MG): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Pirapetinga",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Atualização em Recreio: prefeitura de Recreio MG abre processo seletivo com 4 vagas - Qconcursos Folha Dirigida",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZ0tGQWRNbnZiZUVlZ1JRRnc5QTBuVjdOb0FCU3hlU2IwSXNkVW9sdmtGbVZhYnA3ZEFxT2FoMFJvUmJRQjhTLXlZTGFEOGU1Zk15R3VoNDdFU1ktOS0yZ1EweHdscm1YU3pWOW84dG9YaV84NzNRRzUta0R5QWRZMDJKQmRFbTIzUUc1cnF6alFUQ2pi?oc=5",
-    "resumo": "Prefeitura de Recreio MG abre processo seletivo com 4 vagas&nbsp;&nbsp;Qconcursos Folha Dirigida | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Recreio",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Mais FM 92.7 de Carangola (MG) tem novo licenciamento técnico - Tudo Rádio",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOEdFcWxoTHdTbUpmN1VTa1BKT1gtRnViYjBtZnRqSlFlMGd6RGhKUldkdDZsNEtTQjloWkZrZnpqMmtZWDFzNzh6REhkLWFvTnhqN2ZkYnFfN0RQU0dNcWc2VFBOcEg0Ml9XWmI1MXBoVE5DTkRpRWVDVW1kNGV6M1k5Y1NDS3h4S1BxMUQwQTd6RFh0Qkh5bXVB?oc=5",
-    "resumo": "Mais FM 92.7 de Carangola (MG) tem novo licenciamento técnico&nbsp;&nbsp;Tudo Rádio | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Carangola",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Em Ponte Nova, dM abre 20 vagas de emprego em oito cidades de Minas Gerais com escala 5×2 - Diário do Comércio",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFUmhkMlRvaDM5VjRBS3d2bUo4RFc4MHcxcUx6MUlxQVpfaWI0YzBNYzk0bWtTeUZMd3c3WFVkNWtYUk92Z29pYWlqN2JuTWhieW9nRTFTUWxmZTRmbExWekZJaWs4WWpPakpKUg?oc=5",
-    "resumo": "DM abre 20 vagas de emprego em oito cidades de Minas Gerais com escala 5×2&nbsp;&nbsp;Diário do Comércio | Fonte original: Vagas",
-    "fonte": "Vagas",
-    "cidade": "Ponte Nova",
-    "categoria": "Vagas"
-  },
-  {
-    "titulo": "Prefeitura Municipal de Viçosa MG abre processo seletivo com 108 vagas temporárias - Qconcursos Folha Dirigida",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaGZlV2llRElUc0JoNEFnZWNaM193TnBhaDlOa2lZUVZoZXFDTnVXazJBVXBUS0dlMEhiQjBqd3JWY3JTZnRwc0xwc0dvb0R6bE1MZ214Ul95YWhZank4djUxVEl2RzhFLXVZVTFFVjM1amFudHljb1c1Wjc5S3FaXzBBbHd0RW9Idk44d2ZzX0ZraWNaWDdpRzZiLUlIcDE3VmxxWlhFcHBnNTlhS1ZJQmlsTQ?oc=5",
-    "resumo": "Prefeitura Municipal de Viçosa MG abre processo seletivo com 108 vagas temporárias&nbsp;&nbsp;Qconcursos Folha Dirigida | Fonte original: Vagas",
-    "fonte": "Vagas",
-    "cidade": "Viçosa",
-    "categoria": "Vagas"
-  },
-  {
-    "titulo": "Previsão do tempo hoje para Além Paraíba (MG): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tem",
-    "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQSk5XZ3c2N0tucjFNVlVUa2hmb0tHUHFCMWJhdHFjQXZSbHp0OGttV0N2WU9zeTBXMlFoYWdwS0Q2R2pyUzgtcEpLSjhoa2VEZ294UWNfLVY0N1J3WXBTekZwSXF0X3NiQXFRbE9mb2ktU0k3NENGY3Z5UlNMekR1R3pubzh1ZkpnZ3NIV1pibFhqdTl6RFZNQU9FVjVRVERlODlkYl9ydFlFb3h3dHdQY2VBMXE4M3lhUEtxSGd0bk1GTnY1cWQ1YW1aVFAwc3owMWxhb0xZNURjZ09QeVdrd1pXdFAyQzNWc1ZiVTBCdVVkNC01Uy1oYWx0Y2RRTVhNcTlIU0xNU3JoRlZDbkV4Wi02M0tvbkFXdUhFY1g0aklvckQxWFVMVlhR0gG4AkFVX3lxTE1rM25jWTEzVHNpR09XdkFEZ01FUHU3eC1rWW9YRU5qR0M1SFprV0dXR190ZXljWEJ2NXROLUdhNFlzczB4WHJ3MHVHTVVOWS1DQU9zMFh5VHpiSVNqNnB3ME9fV3F0bHdTRVZidEVvdTVUbkd3X0NzWWQxOWdXUWhoZU9lZmZlQWxDMEZta2dsbUFoUXB0Y25taGZKVWxhVmFFeldueHVkaXhGcVllcndKYml3VFpGLW1CQnVYd3M4bVp0QzEtY3NSLXRTUm5kR0FGYTFaazhRS2h5RVV0dFlhOGtJQ3BMbDFXZXllcHlMLXNlaEdoZk5RVFpleE5nRVFfU2tMaG1KY2tuSURIVm9kcmQyU0Z4dHhLd2xnNGlhcFQza3oyV0k1X194SGtRc0phYkdtTUozSQ?oc=5",
-    "resumo": "Previsão do tempo hoje para Além Paraíba (MG): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Além Paraíba",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Grupo Energisa abre vagas de emprego em Cataguases, Ubá, Além Paraíba e Manhuaçu - Diário do Comércio",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBHX1hmOWllMERNdGFRcXhmWElDa29aMGlKeUdNOWJ2cEl6aFdiak9DNjR3eFhFQ2gtQlNvTmszNl9aXzdWVWI4TWZwb09RZkxVTUdQY2tDaGl4ejhVYnZnS284SEFfWllsQ014QTd0N3dYb21FNVFF?oc=5",
-    "resumo": "Grupo Energisa abre vagas de emprego em Cataguases, Ubá, Além Paraíba e Manhuaçu&nbsp;&nbsp;Diário do Comércio | Fonte original: Vagas",
-    "fonte": "Vagas",
-    "cidade": "Ubá",
-    "categoria": "Vagas"
-  },
-  {
-    "titulo": "Gasolina sobe em Viçosa (MG) nesta semana; confira preço do litro - UOL Economia",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdkRUU3dER0dDRDdMQUZNUjF2WE1EemFqWDZ6MDRRT1d0M1NUM1hFdHF3OG9tQ3RQRThKMUFzZ19JVzFpWGlIVlRhbG1iNkc3LUFweUgtZ05ZdUhlSVI2Q3BSUE1GYlNQbWU3dXhfZ0pnSy0xZ2YyRTVuU2Y5aVB6WFhkNHVrc1hiOThVWTdJcXFseE5MdEQyelFoVS1ZNjhKN0RtYjR2LTlYZXYtTUVKNFF5dWRTYVFfV0V3WA?oc=5",
-    "resumo": "Gasolina sobe em Viçosa (MG) nesta semana; veja preço do litro&nbsp;&nbsp;UOL Economia | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Viçosa",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Em Pirapetinga, pirapetinga (MG): Lula é o mais votado no segundo turno - Congresso em Foco",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSHY4RENVQVBiTHN2RmxINVJ2RGZQRVhIQ250aFMtTzN0eVRCb3lQRDNVeHM4b0M4UmJKSTRZY3ZhRk1NX3Bfc05HTk51WDR1aExheGJpTkdOYlNnTm40VGNBMkFFZWZOQ0N2dk01Qk1ZZkItbC1HQ1pxdTRQYTh3UjFHTnlxVHN6OHJzUUhCMnNIZGxDSlRjZ0JkWTQxQXpU?oc=5",
-    "resumo": "Pirapetinga (MG): Lula é o mais votado no segundo turno&nbsp;&nbsp;Congresso em Foco | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Pirapetinga",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "PRF reúne instituições em Manhuaçu (MG) para debater direitos humanos e segurança pública - Governo Federal",
-    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOT2VMZzV1NktQQ09WUUlYLXZMN2E3N2ZHYk0yR09qZkZ2ZDIyaGx6eEFqVWlaZEFkSGRtajJHSk9qaEpMcnFmcE9zclNTa2lWVE5SWlNGQWJxV0V0RXB2cmd1SndGV0dEd0ZYWEdfVTltak8tV1ZrUWFYUDNkcmZLcDVhTmVYNkl4VjVQWGJyNDZiQXZJUVRWVHFFWmNZbFFZWnFSVW1TZXRDZWpXSms0akx0SEk3blNneHd6UndSLVh3bWlIU201emtWejR0YnBrcHRqSUJqc3lLQndPZnNCZTBTNW93OG45Y2x5N0hzMXYtQllK?oc=5",
-    "resumo": "PRF reúne instituições em Manhuaçu (MG) para debater direitos humanos e segurança pública&nbsp;&nbsp;Governo Federal | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Manhuaçu",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Cataguases (MG): Lula é o mais votado no segundo turno - Congresso em Foco",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPc2c1UGdyZzBJVnVVMXl0Q2hmdE4ySDNZRncxMVJIdEVWZ1Nhbl96TmVvVmxiRWZUemlqaHo0U2dwelBsNU9aUTRvY05RZnQteVF3UHAzNGVqX3pwNFlmWHd2VjgtU0dKTTNyTldrQTJjUkowWUFEWDdDdjZBV09wLXpZTnlELWZiMXB1TkU2YXF3YVd0T19KbzJDVGJ5MVU?oc=5",
-    "resumo": "Cataguases (MG): Lula é o mais votado no segundo turno&nbsp;&nbsp;Congresso em Foco | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Cataguases",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Previsão do tempo hoje para Rio Pomba (MG): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com mui",
-    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNNVNOMXU1S05ORno0UXIwSWxPZHVoYmxiSW83dVV4VzFXU3VQdTFQc3lNcVVXTmhxYlZlSEVQUmhFX3Z0YlpaZzY1OS00c2RrQmFRMHdRdEFubEhSaGIzNFZxdklvZl9aOHZzOGI2Mlc3NUkyazd4SzVZVllJRzVfTUMyREZQc0ZKLWxNYW5wdUJPdVVGaXRhRXJJdjdvanRpN3otdTZQZ3pNOFhUTzNUYThFVERFNms1ZjU0OVdwT3JkOXJYbkF6UDVDTF9IY19xdi1wMGZ3QnhhX2d6M2s3MHlUaEIwWHIwbDYtbGpoUGVEU3BBTC1uUzh30gGIAkFVX3lxTE1DcnNPdlN5Vm03eU9JWnl6SWNZOW5uRWpUWjVKOU0tOFpHZGlDSmNkcFB2Y3pLR0xSenluWVFnMnNuaUJfOGNmck5rVkpXXzBwLW9wOGdITjBObmtqd19mYTFyUnZIcjVKbEZRYktUZ05KUlF6Znk4djRnVjF4QW1NUFlyX2Rid29XZk1ERVhQU2w0bFhEa0M0RFNrdDZaSzlScjJCb2s1Q205a2FpOHFiam81X0JNYW5wbUFDNmdpekludDlia0lFZjNPbXNWV19ncWM2MklKOWE1VUxNUjN3NWRkUWttZzZUTmJuaERyZWF3dXJTQTJpQVFXRXdyV2J1RkhadFhQUw?oc=5",
-    "resumo": "Previsão do tempo hoje para Rio Pomba (MG): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Rio Pomba",
+    "cidade": "Leopoldina",
     "categoria": "Zona da Mata"
   },
   {
@@ -584,31 +72,55 @@
     "categoria": "Vagas"
   },
   {
-    "titulo": "Previsão do tempo hoje para Guidoval (MG): Sol com muitas nuvens; pancadas de chuva à tarde e à noite -",
-    "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQOWg0ZElxU2c4Nlh0SHo4VHZZdGEtSEdQOWdZLXVueFNRUVN2T3NqV2VPbUZfRkJ6V0wxVlFxcXhLanlHZldNbXFvZ2FMU2xtRkZJM1Vib2NwWmpDRHh4UmdEM0VoVnAwb1V2MjhZNWlsU3d3SEZlYXhabVNCS0ZxT3dOLXc1cTcyMEdqckFBUjFUVldtNXpsekQ2N3ZUcmthcGFEcVB1OVlCdmlvcW9CWEVybGc1SzQxQlo2WENSekhoVm55dUlOdTBPU3dhRFczU08zV2tsN1paOTAxRUUyVk1PdmhkeEJuNGMwdllDcXRSR2REd0hVX1lQd0JvbkhtdHBUZ1FabllyNHVwVnlpaVY5cHNnalF1X1AxM2tyYjDSAa8CQVVfeXFMUDN3eVh0cC1rcDNjMF95V3BCUkpzWVVxendiT2JaX3R1OGRld1NYdU05TGw0cmNnemRMTXlfa1RRcnVQUnQ3VHpxNWVMdGE3NFBBbmJLWlR5SG8wcDVGNlAxT3NzZjAzWXpOQktSU3hDSldMa25aRnFxcVNpZUxYcU5XNGp6Tm1WVm9VbHc1ZWswX0liaGF3YmwxOE42LS11eXFDT2NVRm51RlEzdEgtTEd0eHdzV243QkpQNjlMRXFzZGZud25PYnRDT3hWZUlPYng4SlRvc0JNV1lHMG9MLXBiSUxqcmszWFlpZHJjTjhubFFHdXFOUWpKcnB5ZEQ1aTdxaEFKRGpqYlBOcGpnUnNsNkRLd2MxdzRSZ0cyQ0hjb3FYeC1qSmstMHJQWUdv?oc=5",
-    "resumo": "Previsão do tempo hoje para Guidoval (MG): Sol com muitas nuvens; pancadas de chuva à tarde e à noite&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
+    "titulo": "Zona da Mata - São João Nepomuceno: emoção marca formatura simbólica dos cursos FIC do Programa Mulheres Mil do IF Sudes",
+    "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQOVc1TkM4VWY2MW1mRmt5RC1DWEVzbDFFNXJBWi1YdXNDMGpyM0R0VjJwaDVTZjUxRk95aWpnUVdZUDM1YWV1eUVyelBwYXp4V3J2cDdGYno2SGtCalAwSTNkcTV0eGI3WE9DcjRpdDc2eXZ2YzNiT2hWbERfcnNGZ2t0cmF6Qkx4RnZpRVNzVkZnbE1mWG12RWtKUGxaVkllN2Nxb3lmZ01uRmRJZmxhOFU3S2thaUZRN0hUS2QtSXVfRXBHZ0ZPVzYxZkY3R3RGcUgybl9oNV9iaXNCT3ZtVTBSd1Itbmp2RkVqREpWUDh0blJ0MkJTcGVIR1RPaDBsVFNiWE82cUQ4WHhXSTdnLWtwems5bU90WWpwUHh6c05lUTFRc25jaFdDUDMzRjNR?oc=5",
+    "resumo": "Emoção marca formatura simbólica dos cursos FIC do Programa Mulheres Mil do IF Sudeste MG – Campus São João Nepomuceno&nbsp;&nbsp;IF Sudeste MG | Fonte original: Zona da Mata",
     "fonte": "Zona da Mata",
-    "cidade": "Guidoval",
+    "cidade": "São João Nepomuceno",
     "categoria": "Zona da Mata"
   },
   {
-    "titulo": "Em Muriaé, processo seletivo CISLESTE Muriaé MG abre 1 vaga para motorista - Qconcursos Folha Dirigida",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOHhxZS1XMHVhYlF5ckRISXF1WVJJNEdyeTg2TXBqWmZNZjgwcmdILXJxejVKdEhhUHNnMUV1cTFkWklLd2cya0NHUTV5dFo4a0VLVmJHX0laYTF1TlIyWjJya3B1UDVVM0FFdXo3MC1kM3A5eTF4ZXlGNTZVVGM3NnY3TUJoOXlwa3hkQkNVb3BPdGJfbFUyV093?oc=5",
-    "resumo": "Processo seletivo CISLESTE Muriaé MG abre 1 vaga para motorista&nbsp;&nbsp;Qconcursos Folha Dirigida | Fonte original: Vagas",
-    "fonte": "Vagas",
-    "cidade": "Muriaé",
-    "categoria": "Vagas"
-  },
-  {
-    "titulo": "Em Juiz de Fora, duas pessoas morrem depois de sobrado desabar em Juiz de Fora (MG) - 21/12/2026 - Cotidiano - Folha de ",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWUNUeG9tTm4ycVFYS3J4QXJIQzdNcHFpSFZsNzM2OEVFWEJoWmtmWkpra0dwZy11TXJ1bDQ1MVJDUUFra3YxQXBfcDA3cmR2c2g0b3dIMjNySGFqT1BhLXhkNktZbDAwQlU0eGg2d1haZEo4UFFKcWdqd0R2eFA0ZkY2QXNyTTlUYXdpMnVDZTNIM0pYb1JuMS1JRlhBSlk3YmdlZzBfMWxkaUtjclZtY1NwYw?oc=5",
-    "resumo": "Duas pessoas morrem após sobrado desabar em Juiz de Fora (MG) - 21/12/2026 - Cotidiano&nbsp;&nbsp;Folha de S.PauloVídeo mostra poeira e destruição após desabamento de casa em Juiz  | Fonte original: Zona da Mata",
+    "titulo": "Zona da Mata - Itamarati de Minas: comitê realiza fiscalização na barragem de Itamarati de Minas - Agência Minas",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSDVrRndkX0pyU2Izek92XzJsLXJxRmNZWDFIY0hBeDZ6WGhkMUZ2NU9OTmIwM0xuUkVuMmxoRUs1T1JzWWlkRXNfemdKbXlLdmxuV3Y2amJtemxZSVlLN0NJTzNzQVFQaW1POWxtYkYwby1rTjgzNkFCMHRTUGczSF90bGlrQ0l0a1c3ei1yVlRBbU5IVjRSMW43U1VqYWhCOEI2RVg0Y2pDcVdqUWNITnAwWkVOX1Bud1Aw?oc=5",
+    "resumo": "Comitê realiza fiscalização na barragem de Itamarati de Minas&nbsp;&nbsp;Agência Minas | Fonte original: Zona da Mata",
     "fonte": "Zona da Mata",
-    "cidade": "Juiz de Fora",
+    "cidade": "Itamarati de Minas",
     "categoria": "Zona da Mata"
   },
   {
-    "titulo": "Brasília: áudio: Idade máxima para vacinação contra HPV no SUS pode passar de 14 para 25 anos",
+    "titulo": "Em Rodeiro, previsão do tempo hoje para Rodeiro (MG): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noi",
+    "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPaXhISFktWWZHSHFOejIxMVlHZFI2UGo1aFcwWTFaazBDM0dobWlkbW5qZ3lVakgwN1JmT0FocFFGQ3NIRkNQN0NSbVoxTl9OWk01ZllqckhWazB0Z3pqemplTmZaTHFiWTJhdmNPaWxfeW9TQk03dnNRcy1rUGlVbkFKdVVjYkRkU1I5dFRyYXdrZG5tX1NlbFRETFdwVXp6dWM0b2R5OGpWakx0aW8yNFpmVzc2SWFJQ3RHdFU0MmhNVG5SQTY5VC1yMzRYMkNTMjNjZlM0aTE5SFRRNG5KaEJIOEhTUDZsUkpvdTZiUjJOaUl4a1ZrNjc4SlY3U0U4dTdTUzdRdmhETndtZHJnMEdxMzLSAaMCQVVfeXFMUHJZMk1SUmhzWS1vZHFLdFV2VW1XZTdqTVV0bTc2MHBVV0N4M2pKX3hQR2cxZV9Oc3VyblA1ODVfQ2E2WHh2Skc0TDhXd0VSWWI0M0tDNXd2VklkQWkzcUdBRVhKenRhMVlWOTZaVWxUMDgzQmt6RS0yMER0MHN3djUtcXc1ZjJReExndHM4bEctVVAyelRRUXlRZlNkSEhrV1VVQVZGR1BDdmxmQ3pFOGFSXzMzWF9VSFJPc2hwdEVrTU1veUVUUTA1N1JZWWlpTnNjR2xsYTB5Vm5JaDZtR3BhMkFUSXNzdVF3ZW5tYWhWenZjcTZTck1pQUw4UnJ2QzNNRWtSUUk2bk5UenRSeVhRb0pNNVBvY0IyZ0JnNEhnQ0tZ?oc=5",
+    "resumo": "Previsão do tempo hoje para Rodeiro (MG): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Rodeiro",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Além Paraíba: cMDCA de Além Paraíba empossa novos conselheiros e elege diretoria para o biênio 2026/2028 - Prefeitura Mu",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMUdsMzNQYVVxVnZ2NWI5Ukt4S0duNjNYN3BVaFpScmtrVFlHV1Q3Y3NMa3pjQlZja3Joai14RWVBV0RfOWlEVHRQMnlMQV9pekJseXNzdkpTTU9ReXp0RkowR1ByU1U5N0tkekhLdlhzcVZwampScm9JZmQ0amljcUlZS3ZGWnhqWW1uTHY4TWVjUUs3angzLWNoQ1F0S2dyY0tpUU1IamFnRmh3S19FMTE1YjlXNW9fdU5NU3RFS3M?oc=5",
+    "resumo": "CMDCA de Além Paraíba empossa novos conselheiros e elege diretoria para o biênio 2026/2028&nbsp;&nbsp;Prefeitura Municipal de Além Paraíba, MG | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Além Paraíba",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Lula vence a eleição presidencial em Ubá (MG) - Congresso em Foco",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONE1LUm5zQTU5NWc4dVRKNlpMYWo5SXE5eFdmMno4NUZnU3FSMndIZXNHWkkxUWF3YnhUS2diYjl3NUd0b1pYSDNIcnNaQm5wakpMRU9YYzVMakttUnhIZ0cyQ0ZDZmZqOHlYelZmQXpkdlZWaE4xd2gwRzV5ZklCOG1fRXdmU05IR0l3NUVHelU0QzJO?oc=5",
+    "resumo": "Lula vence a eleição presidencial em Ubá (MG)&nbsp;&nbsp;Congresso em Foco | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Ubá",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Prefeitura de Leopoldina-MG lança dois editais em novo processo seletivo - Ache Concursos",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOV3hwYUxidTVNYW5sbXFzRmZFUC1RYl90T1o5QUVZQUF5NG5WU0FaREs4dEJnMXNpcHU0V3ZHV2tPOTJUTFZqWHZ0ZEhiZ0w4VFlZVXhGWjB6ZEVTTGF1cHVpUDVRM1JXQmZxUDRLYmx6bkl1VVBaWjBjdnlyVnllaE81TU5ZZkJJRmRaN3JPMWUyOEhKRGtEcl96dkNrOU8tVXAzaEtTTkFZMnYz?oc=5",
+    "resumo": "Prefeitura de Leopoldina-MG lança dois editais em novo processo seletivo&nbsp;&nbsp;Ache Concursos | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Leopoldina",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Zona da Mata - Brasília: áudio: Idade máxima para vacinação contra HPV no SUS pode passar de 14 para 25 anos",
     "link": "https://www12.senado.leg.br/noticias/audios/2026/12/idade-maxima-para-vacinacao-contra-hpv-no-sus-pode-passar-de-14-para-25-anos",
     "resumo": "O aumento de 14 para 25 anos da idade máxima para a vacinação gratuita contra o HPV pelo Sistema Único de Saúde (SUS) foi aprovada pelos senadores e seguiu para análise da Câmara d | Fonte original: Senado Federal",
     "fonte": "Senado Federal",
@@ -616,35 +128,147 @@
     "categoria": "Brasil"
   },
   {
-    "titulo": "Previsão do tempo hoje para Além Paraíba (MG): Sol com muitas nuvens e pancadas de chuva à tarde; à noite ocorre tempora",
-    "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQY0xCdmdtM0JEUXRVbTBtVU5ERE9VVWMwZ1hPaUtLTVNpVjBwWF8tU1JzT3JLMWd4aWQ4SDE1SEZzTE11bldtNjY0c1ZOM1B4dUl4WE1JNEUxVVQ1cUNHUU1zbGZ5VFZSamZBcHJmUl9rX1I4VEZPNWtEaXR0NTV1bTNQSEhWN1NnQkU3VHoySUtSVHNlR28xSTRUS2dFaWJyQndIblVOT2F0cVB4WG1TRlpsYVkwNjhvc1loYWFYR1J6c0pTdzA5djMtVGlXT3pQUGlZeGVTdEVpcnRnZHlUOERNTVo5bkpJSWFvdHZsRHhtVGE2SVhfRjVDSnl1RWtHdHhfV21JcDM4RDNKMXZwNdIBnwJBVV95cUxQb1BVcWZYNmJwZlI3eFFhb2I0d2UxeFR4OHZkcmNYNm9HWkNuOWphZGtPNlRyYWdoS3V4VTR1d28tSGR1MF9GQ0ZOdUZJNWFyYmtDcWVWbHRhU1hsTEVxOW0tbnlkd3pXVVVEbzB6WkJxaEJIZG5lUGcyaFlfSkhLdnlSWFYwZ3ZOckh0MldpWC1zaGNMWUtUSkZnejRIR1dneFlmQmRDV0Y0YTlnY0dCQW01Y1JsZUFzX3NuOHBWQWlzSlhFYy1ucU1FYjVtVG9hdW1SLXFMSVlUQkpRZHRoYVBkdERBWVZJLVE4TG9UQXdOTjNFRDVGN0d2OTB4Uk9rX2VUVWo2Tzllb0Y5dFk4WGJxMUtNOVlFcURLeU1sOA?oc=5",
-    "resumo": "Previsão do tempo hoje para Além Paraíba (MG): Sol com muitas nuvens e pancadas de chuva à tarde; à noite ocorre temporal&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
+    "titulo": "Gasolina sobe em Viçosa (MG) nesta semana; confira preço do litro - UOL Economia",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdkRUU3dER0dDRDdMQUZNUjF2WE1EemFqWDZ6MDRRT1d0M1NUM1hFdHF3OG9tQ3RQRThKMUFzZ19JVzFpWGlIVlRhbG1iNkc3LUFweUgtZ05ZdUhlSVI2Q3BSUE1GYlNQbWU3dXhfZ0pnSy0xZ2YyRTVuU2Y5aVB6WFhkNHVrc1hiOThVWTdJcXFseE5MdEQyelFoVS1ZNjhKN0RtYjR2LTlYZXYtTUVKNFF5dWRTYVFfV0V3WA?oc=5",
+    "resumo": "Gasolina sobe em Viçosa (MG) nesta semana; veja preço do litro&nbsp;&nbsp;UOL Economia | Fonte original: Zona da Mata",
     "fonte": "Zona da Mata",
-    "cidade": "Além Paraíba",
+    "cidade": "Viçosa",
     "categoria": "Zona da Mata"
   },
   {
-    "titulo": "Rio Pomba: rio Pomba (MG) escolhe Lula para presidente no segundo turno - Congresso em Foco",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeFpiQnZRQy1jdHc1b3dycEtNV2JPOEJPWVpEeUZYVTlwQndvdXVUUU81Nm56NjNVZFVTX0tlbFlCM1ZHSEhfaE5adVhhZTYzeFp1MnVpTUVacHR2N0s4RERWMTdQc19STURsMWJHa0xyazVLLThYS1FpWFJuSnh5bUlRRmFJdUdzbkJIY193ejFFUzVIa1hiMWNRMDBjVTRoc1o4UHNyMUo?oc=5",
-    "resumo": "Rio Pomba (MG) escolhe Lula para presidente no segundo turno&nbsp;&nbsp;Congresso em Foco | Fonte original: Zona da Mata",
+    "titulo": "Em Recreio, previsão do tempo hoje para Recreio (MG): Sol com muitas nuvens durante o dia e períodos de céu nublado; noi",
+    "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQSDhYQW5sX0FqNTNiZnh1WnZTNDlSQXBpVnFkcjRrS0NGTGZPMmtuekc0WEtlb0NxenY5UHhyUS1zclE0R3N3THI1ckNmTi0ycTM1WVJSSG5VNUxSanBGdU9JenE2cVBqOW5EVE5XMkN0ODg3dVEzVlJvbGpYNUg1ZHpyT2wzMVk0bWFzU1pSWUFhZE5sNHMzTFJCRXNiMXRRYzdyc0pqRHVqcndrdE9yZkFQTDRTTmdEY1lrZm5LQURUNEc1c2hRMXRzZ2Z3TnFXWS1USXREQkVJd2p4azdFMWRlSDRaeGJCWHo1MFMtVXRxUE1KeG9TUGJ1ZlJzNHdHRHUyM0QySUtEUGdQTWkwUXMzLU9MSW9PZzRLcHFBRUNnYXfSAbICQVVfeXFMTm4yemZ2VFNBWG00UjkwTFZVOXVGY20tTGNMWTZJOC04VmRWa0J3OHZSNTFMM0NZUjdIblJYRzBsZUFkaW8yeFltSHBaVmpub3Y5cXkxdmxLSkhBMGZIbHB6Nng2cVZ2bm5KdTVFcjNtQjFaT0ZWdnI0VVh2bTNEQ0w4T1JvRWV0WVRWQWNKaDNrUVNCQjFKQW4xMk1mR0hOMmFDR3NjQ25lSU54R3puZGU0b19NaW5UM1hINjNBQ3lNSHpId19tUHdweDRBc3BlQlNISU9EYU50Z1gxcXdmbEU3UU85RV9oMEhNTnNEd0U1U1NadTZ0MWU3ekIxZ0hvbnc0Mmp4b2FmLWVZTmlkRkRLQWRLa0U2VG9leEc4ZXBiaG1qRmg3WFJYNTZNZm40a09n?oc=5",
+    "resumo": "Previsão do tempo hoje para Recreio (MG): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
     "fonte": "Zona da Mata",
-    "cidade": "Rio Pomba",
+    "cidade": "Recreio",
     "categoria": "Zona da Mata"
   },
   {
-    "titulo": "Zona da Mata - Laranjal: previsão do tempo hoje para Laranjal (MG): Sol com muitas nuvens e períodos de céu nublado; noi",
-    "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQQjExS0hmQ0xQSWUwdEFjSTNjQTJPLXhLNDIxWVM2NkliV2h2Q3B5cHhkY2RYMUpza1pWTzA1clhGTE5HOVlUQk4tZnA3elBQTGNSYVJsNS0zTXFBUGU3UGNQQzFwc0NscmNWZENOQ1hDaFBMU1VCTklHVlRBVzE5TDJsRldIU1NVQUM1ODdKb3hZZFVVaDJ4VkJmOGNuc01TdjdLLVZWX1JjbU9HSkRRdGxBWVpWS2dPWndLV1BBMWdsaWRTOU5Jcll1TFg3NVkyY2prdG4tZHA1dHhyUlotSjk5dXJmdTVkcHhTNnhpeFQ0QjlsSzNnOG02akhsMVhNUjVNR2J1WVNWa0pjVGxaVlQ2TmVOTTFNTjlyMll2d3jSAa8CQVVfeXFMTXVsSHJ5TWpKM3ZzSjdYV3RpS1dYMVoxMlExUDVUM0xqa2VDS1FLSklVaUVIelRPQ3lyZ2RNVi1DX0t4OF9BS2pyaWZvMk9fZUNOSjZaQjdGaVpTVGxvTWluV0FpX256QWV1eVRXNnI5YnRWdXA5S3FyOUtERWlOM0lmdldFNkpheUhvYzgtdC1XYVUzd3gzN1BXYklScHRCNE5nNndzOThVMWpld01uck9qWWd3WERvOGNKVEE3M05NZkptX05qRGR1WkVDUUo4NkxFNm1jYTZpZXNWWG5fRFBWYjREaFpRTUpwMHdxOXgxX191aEllOTJQSzhhSlBtTUNrN3ZHTHhIREdveXpnc0hxT1pocG9nRmZ1SVlBWEE2UWotTzNWUXNQbzlzN1NF?oc=5",
-    "resumo": "Previsão do tempo hoje para Laranjal (MG): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
+    "titulo": "Em Miraí, cláudia Benassuly — dep. federal PA 2026 - plural.jor.br",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBSWVhCOHUydmU1Z1RUMk1YNzdRZ2RPTVY3X3JVNmxTLUEtQ1NaS3FsOVl5bG9sMmZrX0ctbE1vUlNYZUJvbGZEUnhvODVEZ3d5alEwN2xRWXJPcldITVN3d3ZB?oc=5",
+    "resumo": "Cláudia Benassuly — dep. federal PA 2026&nbsp;&nbsp;plural.jor.br | Fonte original: Vagas",
+    "fonte": "Vagas",
+    "cidade": "Miraí",
+    "categoria": "Vagas"
+  },
+  {
+    "titulo": "Lula ganha em São João Nepomuceno (MG); confira como a cidade votou - Congresso em Foco",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaTRtQjJQSWJJWmRYdFFBbWNXUGF0TUQ3Y3F6N1VMRFlOVUdOaWpEdGZ1UG5uYm9mNWxRRV9wQUh2bTBzcGZ1d25BMUpGSDY3SnYyVWdyNVR1bmVoQmNucWtvVnFNN3hQbWhfWjdYWFJQRXN1ZWtBQzRoVExaMk13N0xyM2hCR0JLRk9UZXBBeC1FZEp2NWdQMFNjdXNBdHB6cVQ3VmZFWThMdkJvLWhfYg?oc=5",
+    "resumo": "Lula ganha em São João Nepomuceno (MG); veja como a cidade votou&nbsp;&nbsp;Congresso em Foco | Fonte original: Zona da Mata",
     "fonte": "Zona da Mata",
-    "cidade": "Laranjal",
+    "cidade": "São João Nepomuceno",
     "categoria": "Zona da Mata"
   },
   {
-    "titulo": "SENAI oferece 500 vagas em cursos técnicos na Zona da Mata - FIEMG",
+    "titulo": "Mais FM 92.7 de Carangola (MG) tem novo licenciamento técnico - Tudo Rádio",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOEdFcWxoTHdTbUpmN1VTa1BKT1gtRnViYjBtZnRqSlFlMGd6RGhKUldkdDZsNEtTQjloWkZrZnpqMmtZWDFzNzh6REhkLWFvTnhqN2ZkYnFfN0RQU0dNcWc2VFBOcEg0Ml9XWmI1MXBoVE5DTkRpRWVDVW1kNGV6M1k5Y1NDS3h4S1BxMUQwQTd6RFh0Qkh5bXVB?oc=5",
+    "resumo": "Mais FM 92.7 de Carangola (MG) tem novo licenciamento técnico&nbsp;&nbsp;Tudo Rádio | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Carangola",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Santos Dumont: concurso Santos Dumont MG: último edital em 2026 - Estratégia Concursos",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Ed1VCNVBKRWx1QV9xeERtby1kUlBzSXlrckUtUnRPWWpaN2xYUUtJVTRLd1o3N3JaQVdNTkVUTDU0cnp3ZTZqTGZLak5xVHJTbnhVS1lIN2EtSWhManBqZUVuQW5aWnJENTVNZzdITjhCV3QwcGp2ZXJFdHB0WlHSAYQBQVVfeXFMTU40aGFPTTZFX3ZvVEgxelJoU3Z0aFp3ZFFpbzVodkJiem5zLW8tdlhCcjc1QVAyc3l5MnY3bUx6V3RjcG5wR3NqTExJTnRQVk1TOG5rTUlfYUdwS1RJSUI0UEY0eG13UUVrVzNHaTNhckdjbjgwY1BRLWFyN1RwUl9RdGhx?oc=5",
+    "resumo": "Concurso Santos Dumont MG: último edital em 2026&nbsp;&nbsp;Estratégia Concursos | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Santos Dumont",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Vagou JF tem mais de 800 oportunidades de emprego nesta semana - Prefeitura de Juiz de Fora (PJF)",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE84bEN3RVhhM1lOcXBkZW9jNE9HX1N4dFpQTmpBR1laLTluSlpxdzUtNm5YQ1pxbm5IdTFsbTMyN0RtejhVdUdNczl5cWRUNG5hNmh5QktCUV8xTnRDVDlqMV9hWDZIN0V3OG55bThxcUs4bVJXTzBIYnAzZw?oc=5",
+    "resumo": "Vagou JF tem mais de 800 oportunidades de emprego nesta semana&nbsp;&nbsp;Prefeitura de Juiz de Fora (PJF) | Fonte original: Vagas",
+    "fonte": "Vagas",
+    "cidade": "Juiz de Fora",
+    "categoria": "Vagas"
+  },
+  {
+    "titulo": "Visconde do Rio Branco: sENAI oferece 500 vagas em cursos técnicos na Zona da Mata - FIEMG",
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVmNjQ2oySDlka2thV0phWjNWaS1DQTlPZ0N3NWpMb0dHdUo0N0FXT1V5eE5nMVRUM3ZYQ3hMWXZtNEJIZUtxMGtpVjZFNmNXakg2eTlWYnIwUEhQRlJhenpOejIxMk9WVGszcU1JOTVPU3NUenQwV1ctNjVETldDcGJoYlRlRENhYWJvalBHb2dzNXlhM0dNdmdKeVpBTUdyQmNYS1doVTJXY3hfUTFlSHlwRmpxQQ?oc=5",
     "resumo": "SENAI oferece 500 vagas em cursos técnicos na Zona da Mata&nbsp;&nbsp;FIEMG | Fonte original: Vagas",
     "fonte": "Vagas",
     "cidade": "Visconde do Rio Branco",
+    "categoria": "Vagas"
+  },
+  {
+    "titulo": "Atualização em Ubá: iF Sudeste MG publica novas vagas em edital de cursos técnicos a distância - IF Sudeste MG",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRkFVQzhYdm5NNmZPNXF0eU1VRVUzV0g0NGlJZFc4R1RVTzhIWmhGTXFPQ01MT2ctYjJ4QzdFS3I5TjJ5VnFWMlc2YXpsMUdZZ09sYlJHWURncFowNDJaLVVNVU51b1N6UDFGUW1uaVoxX0pEcEUxeGo1SnlOWXVPTmUzM1hLajFfY2lqbVZKX0NLNDhITlFmaEMycXFreXp1VjFTYlluSk9INFRSbUZxSmdCZVViTVNEblY3QXVHRjdqSGt1U2loOWln?oc=5",
+    "resumo": "IF Sudeste MG publica novas vagas em edital de cursos técnicos a distância&nbsp;&nbsp;IF Sudeste MG | Fonte original: Vagas",
+    "fonte": "Vagas",
+    "cidade": "Ubá",
+    "categoria": "Vagas"
+  },
+  {
+    "titulo": "Resultado das eleições 2026 em Miraí (MG): como foi a votação no 1º turno -",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNd0hWQ0t1LWJXaVlHTTJ6Y2dpVUMtUFFSRTlrWnRQdEVwTEZsM0dxSk5DWUNfQWN2N2hJMzVqckN4TUNBYXZJSjdPYXJPTVRyNDZCeFBoQW92Unk2QzFzOEF0MGFhLVItSjVVVWlaUnNMbU5RWmowXzlNSEdNTlJhMG5zN2g0UWk4RG0zanF4d3pvRnRmOGxCd0NYc25XZmo1YXRaR0FyWkFkazQ5a21DMlNocjJ6amhkT094Y2I5NFlZdXlvU1ZjTXZkVUczLWJvVk1yLVFkZlZhM01NMW1N0gHuAUFVX3lxTE9YeDVkY0o1aWxzLXN5T3BOQ3ZLUjJqeFZ1QTZLRDh0Z1VYNTdGSXRJVUhkMkh2Rzk3OUFDRm1Gb2hBS3B6WUkxLUhWYUR0Q3NURUg1Wkgyak9KaGFSM2RtcDZSNzVYazBEOTdkZkZGUEZWZHZGTWRmS05McmpWZW9mc3dZbzFsS2tVb2lpR3A5d0ZYWktsRUtFQmgxYUhVazJzdGpxSVNlS3hiTnprM0ZfM2FOR0lvTm5TTG1aLUo2UWY5UV93S2ppM0xtSlNHd0NCRXFtV0FiT1AxeHhZcTRxcTltdGJ6SlVCYTRFaEE?oc=5",
+    "resumo": "Resultado das eleições 2026 em Miraí (MG): como foi a votação no 1º turno&nbsp;&nbsp;G1 | Fonte original: Vagas",
+    "fonte": "Vagas",
+    "cidade": "Miraí",
+    "categoria": "Vagas"
+  },
+  {
+    "titulo": "DM abre 20 vagas de emprego em oito cidades de Minas Gerais com escala 5×2 - Diário do Comércio",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFUmhkMlRvaDM5VjRBS3d2bUo4RFc4MHcxcUx6MUlxQVpfaWI0YzBNYzk0bWtTeUZMd3c3WFVkNWtYUk92Z29pYWlqN2JuTWhieW9nRTFTUWxmZTRmbExWekZJaWs4WWpPakpKUg?oc=5",
+    "resumo": "DM abre 20 vagas de emprego em oito cidades de Minas Gerais com escala 5×2&nbsp;&nbsp;Diário do Comércio | Fonte original: Vagas",
+    "fonte": "Vagas",
+    "cidade": "Além Paraíba",
+    "categoria": "Vagas"
+  },
+  {
+    "titulo": "Recreio (MG): Lula é o mais votado no segundo turno - Congresso em Foco",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRXFvVG0yTTh3d0MwaXpHNDBPMXNuN1A4Snp0UXpOV2pIUXRINzhWZ1J0TXJjSmNjTl9QeUk3NGJpMGZSM3ZaeUpaU0o3YnJuTmxhRWk0V0JhMzhxeXIwSUVjOWlVM0xsY3cxdkhvUGd5WDRTeHJXSnljRFVUTGFJdG5objNUS3VhUFhVSXRnOHhIYzFxYTVZN0YySUdCeEE?oc=5",
+    "resumo": "Recreio (MG): Lula é o mais votado no segundo turno&nbsp;&nbsp;Congresso em Foco | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Recreio",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Previsão do tempo hoje para Juiz de Fora (MG): Sol com algumas nuvens; chove rápido durante o dia e à noite -",
+    "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNUEQ2MDVOekdnTDE2MU5zSXJjNzlVZEo1OElJYm5NYUVGS0hlak5lMExrd0ZMM2pSdTBFdFFyNGN0cTRoR1Fsam9OUl9jOHpyWm1UbVdLSHBCbFFJckl6MWF6b0llY1ZmVVhwTHNQS0RoU25kS2ZYSDFldldraEZvWFE3WmwwM3NtUzhZalhyUkt2NFpzX1haTHp0X0l5c2FrdU14dUdfd2J1UTJ1QjVIWFFuaDJ4Zm5QT3FhQWgxWUg2djdhVFh5R2NFZW9NU1NEYmRXRGQtclBHWVVxcnY4REFDNzlQcEU3bXhKQXJMSUR2YWR5OGFja2dVUTJxVkZIQnhUVHk4Zzl2R292LTlFQ9IBnwJBVV95cUxNRDdGcXZieXVFRjBxZFlaQUk4c1VzOGdDeWpFNkxGZzczVHE3bUJ2TXhBX1hYdzRxV2VSb082TE81eFRCNmdrT2wxd2xPTkJoN05JY2VnM3lhdXZoYzdHSUY1Yk9EZVFNLS1reGNId3JleFliUDJYNkNRMDRlczFBODRGV2JVSU5SaUtXZjB1eF81Wk9BN2dlb2J5dVZvenI2US1tcXNOTTh3d2JiTllxSVJUZkprWEdxc05NeUV2UDdtbEg1UXdwY1luUHFjYTl6MFIwcjBYZ1FlQW8tV3NxYWhfZ1Rrd3AwLURGN2FpdDZJblpoS2RYbkQ4UXEtT2NWOUhBLWcxUzdhV2ZmX1ZRUTNaYUkyLVdDOGxyZ2Fabw?oc=5",
+    "resumo": "Previsão do tempo hoje para Juiz de Fora (MG): Sol com algumas nuvens; chove rápido durante o dia e à noite&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Juiz de Fora",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "PF combate crimes de abuso sexual infantojuvenil em Viçosa/MG — Polícia Federal - Governo Federal",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOLU56elJUdFJobjNWc0xBTEI1NDhxd29fUDVsVTlnVzBuNDh6aVBDRE1HUUZPZWxEM0hYZnJ0UWpFQ0JycXl3cnp1azJvU0poTHNhVmhyQXRxQ3lhR05fVGZUbDVpNnl1Yl8xaDk0aV9KS2tFYlJuSzRNbTBuMzZtV0RkVmNkZVpyTHBEWG12OEp3M0dvZHpydDNibERZZ2VPRUFnUXVlQXE?oc=5",
+    "resumo": "PF combate crimes de abuso sexual infantojuvenil em Viçosa/MG — Polícia Federal&nbsp;&nbsp;Governo Federal | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Viçosa",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Zona da Mata - Carangola: previsão do tempo hoje para Carangola (MG): Sol com muitas nuvens durante o dia e períodos de ",
+    "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQenZhbkhkQ0pubHZYajJSelN4YkpmQ1FJb0pzYWJhcUEtWFdIUjFfX0FySWRBQU04RG5CTTRtOWRDM20wS19XNDJVN3RTQVFoTy1PbjQwa3dtWmE1Q2ZUaVh5bENIVS0wNWhWNnNtMXYyRzlLa0ZWdXRuM05UTGFsZUF1UUNUTEg3NXk0YmJ3UHQtRkgzZXU1T1g3ZDlPYWpOa0gzX2M3Sjk4d252M1d5RFNNRnZsZVd4LTB3Qm9BcVdXbjJWTjI1QnNfZ1ROSi0zWDJ3Mk4yd0htcDd3QzdhY3I2R20tMWp3NVp5RWlnMVFBM0JJOVRld3dfRGItUEpEd25YNWhVZ3Nob2ZyVjhVNk1YM0JZSUhOWkNtdl81WmdocXg1YmFLN2x3ZGtVdVXSAb4CQVVfeXFMTVlTOVhMSm0zOEdvc0plNUpxVkUxcnI5bHdKVnBSSjhIZ0U3TVU4WWQxRVl5SGZfVUlZNlk1U2pxSVRFOEIxVmlBTWtCMUo1QWxGYVFnb2wxMl9HbnhXeF9YRHlKZ0ZsLXpPa2pUV3lvYUZIMnhob0lWVjQ4bHdWdGNERVZIbERwQ0lERmNBemVwM0lkdGE4azVvc2ZRT2NsZ3NYQ1JmM0sxUlpMNDBQOE9DX1VpNXNUdndyeS10NGhpWXkwWG16RmItdzkzci1hQXdhX190LV8wRWZ2NVV5ZnVJSmQ1elRfVEstSW02Nl80ZlJlZ2JpNUhVaTl5bjFZQjYyTUdrUDZTY25aVG1wQUNSeTFheDRLNXl0UXlDeU9HTzBTV1dXbTJGV1NKcm5MNE5KSDBjUm1CUWxaMGFB?oc=5",
+    "resumo": "Previsão do tempo hoje para Carangola (MG): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com poucas nuvens&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Carangola",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "MG: acidente provoca contaminação do Rio Manhuaçu, em Lajinha | Repórter Brasil Tarde | TV Brasil | Notícias - TV Brasil",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcU5ZWUdUMGlqbkNOd0tVb3pCUWpRSkxad3JaNl8xRjRWNFkwbW5tLVBjYzN5TGtfYUdkYlFva2tmZjNBWjRlU3hkUEZ0ZUJxOWhvb0NtdE94dFUyNUdfYVFTUXFlekw1dGRtbnd5XzhYaUE1aHdYVEMzdVhuOWdteHBKV0VJbHhicl9OTU9yOVFydlVSSm5BcURueWMyUGhfeE9rSHlxQmlPZUMtT2g4TTVkZVg?oc=5",
+    "resumo": "MG: acidente provoca contaminação do Rio Manhuaçu, em Lajinha | Repórter Brasil Tarde | TV Brasil | Notícias&nbsp;&nbsp;TV Brasil | | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Manhuaçu",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Em Tocantins, previsão do Tempo: Tocantins/MG tem terça com muitas nuvens e chuva isolada - Brasil 61",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeGs4bnAwQy1qN0VYYmo3LVgxanNNQUpFQ2ZfUlFsc0w3ekR2VDJyX2wwcjN5a0JsZWRoMUtwZjh5ZFJhRDk5OW4yUzNiS2dyS0hwZ3NuOS0yMDNjR1FVSVpYT0FNd3pyZlJGeE9aaWp1UUNZYjlWM2VFTDM4YTR6dGNuek0wTVM5Ry1uN0ZPd1ZLNTg1elMtVTVMSFBsd0JkWkc1UnFHZEVvdUpy0gGyAUFVX3lxTE8tRVUyYTdKQUx6Ym02OUFUSGhORUxmc05DVm1EQTdkdm9vSGY4ZUpDUk9qSE1XWXd2Q192M3QtOXN1S2hRZXFIR0RPMjlSTV9IYjB5enpwUGJ5T3F2cDE3OURUckVjZTNDTzlZWXlyRlVCQ0tDVUM4TmRxaEI0MHVlV0lSellDM1RHNk0tTG5jOUpENFU3ZEV5czEtWjhtY29lQ0VMQ05rWHRxdkJsZThQZVE?oc=5",
+    "resumo": "Previsão do Tempo: Tocantins/MG tem terça com muitas nuvens e chuva isolada&nbsp;&nbsp;Brasil 61 | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Tocantins",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Concurso Santos Dumont MG: último edital em 2026 - Estratégia Concursos",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Ed1VCNVBKRWx1QV9xeERtby1kUlBzSXlrckUtUnRPWWpaN2xYUUtJVTRLd1o3N3JaQVdNTkVUTDU0cnp3ZTZqTGZLak5xVHJTbnhVS1lIN2EtSWhManBqZUVuQW5aWnJENTVNZzdITjhCV3QwcGp2ZXJFdHB0WlHSAYQBQVVfeXFMTU40aGFPTTZFX3ZvVEgxelJoU3Z0aFp3ZFFpbzVodkJiem5zLW8tdlhCcjc1QVAyc3l5MnY3bUx6V3RjcG5wR3NqTExJTnRQVk1TOG5rTUlfYUdwS1RJSUI0UEY0eG13UUVrVzNHaTNhckdjbjgwY1BRLWFyN1RwUl9RdGhx?oc=5",
+    "resumo": "Concurso Santos Dumont MG: último edital em 2026&nbsp;&nbsp;Estratégia Concursos | Fonte original: Vagas",
+    "fonte": "Vagas",
+    "cidade": "Santos Dumont",
     "categoria": "Vagas"
   },
   {
@@ -656,35 +280,139 @@
     "categoria": "Brasil"
   },
   {
-    "titulo": "Guidoval: em Guidoval (MG), Lula vence com 57,18% dos votos válidos - Congresso em Foco",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQX2wyQzFXcFhZVHFPSl9xc3FXZ0hMQTJFLUwzWUhNRnY4eDZWUlhJR2tVNXF5eUt4QVVEVHBFa09LbldDREZteERuNEs3czJZYXkyTmZRQ1ZlVWJpR3lyOER2a1lSaW9LcjB5UDVHNlo3TkZYMWRNUjV2WndGNGp6a1AzbVVBUWdlS01hUjZsN0ZURlBWQ1VfUTNJQUdNNEVMQkE?oc=5",
-    "resumo": "Em Guidoval (MG), Lula vence com 57,18% dos votos válidos&nbsp;&nbsp;Congresso em Foco | Fonte original: Zona da Mata",
+    "titulo": "Novas vagas de emprego abertas em São João Nepomuceno MG - inscrições hoje",
+    "link": "https://www.google.com/search?q=vagas+emprego+São João Nepomuceno+MG",
+    "resumo": "Oportunidades em São João Nepomuceno: auxiliar, vendedor, produção e prefeitura. Veja como se candidatar.",
+    "fonte": "Sine / Vagas",
+    "cidade": "São João Nepomuceno",
+    "categoria": "Vagas"
+  },
+  {
+    "titulo": "Astolfo Dutra: previsão do tempo hoje para Astolfo Dutra (MG): Sol, com chuva de manhã e diminuição de nuvens à tarde; n",
+    "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNVmVhWW1jY05VQ2V2RzRaZGo4VmNETTFDYllzdTRMWVBFcExMbkQyeWUxWVk1d3BsLXJUV2NGdlZVdVZSUlRxTjdVODVkazV5QTJHUDdUNUpLWEc2YWJrRkxmbUtkZUM1SGZhWkhaSzRYSVV5N1lGcl80b2wwcVRyVTdUNWQxVzFkWFU1T1gyeFpLWTdqcWNqanppaXVDMzJPRXFUSVN4ZFhOTThPVlkyMVFSN0pkWUd5NmVGbnFycUMwVVZ6Wkc0X2pBVms4bG5fd0VrSlJhU2ZCU1BZcjBEVm5wX3lGakhHNXIwTjFOaTN0SGl2c1BULUxPMjZRNEhnZ3Q0RTR0czVYQnNMWi1TN0ozdTRwcWhkZHJpUGU1LWY4ZjZZLVB1ZUZlTDlVRXl20gG_AkFVX3lxTFBJYXIzNXBXblhLSjdDZV9ON1F3eFZqU215cEpWaUlOT3FoVEx5RG8xWWF6cVA4UjQxN19BWjNEeWFGeWdpTzhmTzFXMXZTbUdOVzJ0OVZNRjFYUFp5RWFkSG5zSWdaWFkxOHRRVnNPZWVyM3hSY2I2a0plNWFINjVIVFZGWGR3SG1FVzVIZ1VWZlNQamRmdUFLVzgzTUEwdGp6TnR1N0t6aHlELVR5R3FnMk54VGN0RExEOEdEbHpfdDB5cTNHaWJfRW5DZ1hGWWdkREF1azZJNXVyWVU2TVU4NmhtbnVCT2dGc25uZUJCbG0wV05XSkxxcUFWN3cyZmpTeFZjcFM0MlVkaDl3RkxpbjRoWGxFTlBCRV9yNTN2OWF3S1NSOGxXTGdYY1JuT1dRTXZMQ25paDFiQk5udVE?oc=5",
+    "resumo": "Previsão do tempo hoje para Astolfo Dutra (MG): Sol, com chuva de manhã e diminuição de nuvens à tarde; noite com muita nebulosidade&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
     "fonte": "Zona da Mata",
-    "cidade": "Guidoval",
+    "cidade": "Astolfo Dutra",
     "categoria": "Zona da Mata"
   },
   {
-    "titulo": "Miraí: previsão do tempo hoje para Miraí (MG): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tem",
-    "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPaEhxVHhSUHg1STBTYUd1VUJ4N0Z3NmtCdzBRTE1URkhnRU1DY3dBdXlJQzROS2NYY25nYUpqU3BIaU1QUGJKdTRpZ0hyS2ZUWDhzUWNzNVA1M2UwZW45d0xCeTROUTlJWWJlOVdQQmlzLUE5ZFZCMC1qSEVkTkhwMXJ5MTg3N1hMYUE2cWJydUo1SkNZYlMzVFl2UWoyS0tiM0E5NGtLWW9EaFFybWlJc0JGRUd5YUhKT0VFYnVrb210ajZFY0dIUzlXTnJucWxyTWhuWG53d0g5THhUV0JUeG9mMkY1OWFyYVVGaEZrdi1xTHdfOFktQjVnVTNWamZFcWlEdElBVEVHbGJrQk5reEROUEZnX0U0TTJqdTE3SWfSAa8CQVVfeXFMTkgtcnVxVTMyYVpsUjJ3YmxSUVNXd25CQl9zWGE3U3F5WG5CblpNMWZma21oTW8wNFV4Vm53dzhxUVZobE1MUGxWSTd4NHc1WTBkOENMbUtuY3I2SHFTZE5PM1JOSU9fbGlzLUxEcm5zODYwNnV3Mnk5bEoxVmY1YTg3X2NITWUzZ1VDTTA3eXY4UGxOTmxFY21KbjFTeFl5eDNzTVRMWk5Hb21MRTEwd3lMLURLWDc5SWl5OG5laWY2SWY1dDRmTU13WER0eVFmcHlma3VHbEdLVXlFMjNZeXpvZnpndHpsMGMzM2dLRFdqajRRbktkQmprUzN2OXJfVGoxN3ltcFlkNFpJelBFRFhpaW1fdkh6bzJyUldGWWQzSHY1V05pT0w3NzR2NzlB?oc=5",
-    "resumo": "Previsão do tempo hoje para Miraí (MG): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
+    "titulo": "Muriaé: processo seletivo CISLESTE Muriaé MG abre 1 vaga para motorista - Qconcursos Folha Dirigida",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOHhxZS1XMHVhYlF5ckRISXF1WVJJNEdyeTg2TXBqWmZNZjgwcmdILXJxejVKdEhhUHNnMUV1cTFkWklLd2cya0NHUTV5dFo4a0VLVmJHX0laYTF1TlIyWjJya3B1UDVVM0FFdXo3MC1kM3A5eTF4ZXlGNTZVVGM3NnY3TUJoOXlwa3hkQkNVb3BPdGJfbFUyV093?oc=5",
+    "resumo": "Processo seletivo CISLESTE Muriaé MG abre 1 vaga para motorista&nbsp;&nbsp;Qconcursos Folha Dirigida | Fonte original: Vagas",
+    "fonte": "Vagas",
+    "cidade": "Muriaé",
+    "categoria": "Vagas"
+  },
+  {
+    "titulo": "Atualização em Pirapetinga: previsão do tempo hoje para Pirapetinga (MG): Sol com muitas nuvens e períodos de céu nublad",
+    "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNbmo2LWhBYVZYV3h5NFNhME1XRXFiR0hHbkFxWklabzloV1JYS2ItVEkxOUFtcVlaQ1g0enZRRTdhYVBqY3NBZHZib3k1YnA2TG5KRmpRd1A5bFZVT3NyclUxQVpPdE1DTjk5R0NzZXo1eHJlR3hoWC1ZTlhKZm1ZdFo2SE5tZzFIMExjUWtEa3g3d2MzQzE3YXZ3ZV8wc3EwTEJuWGd0NXZBNC1XUVV3OU9DRG5YVGtPcjJmcVd0QU1ZNGVyaWppMko4eVpzNEptbl9yUEJnVm5PUk5Cb1VzV3lkMlRJNmNKcWZ1VDRaYVJ6TnFIS29EVmtHNDFDTHlkMENQeS1qQzBmd2hrRmtFZ2ludS1fWWI5X2fSAagCQVVfeXFMTVdlU0lEbXlNYnM2VTVWSVo5bVRtZHVLcHViMm0zc242XzNSaS01ZndRYkVNR1pCLW1CbmN2RmhyZEV0ZHdZNjhsbHlHbzFYTUxGdDZlS0FLUGhtRWlHWmJrdlFTSHJfUE9aYnBVVDlaRmg3RUwxR21GWFdCYWZJTlJBZnpHWjdEZTVvSzBNOGdKZmN0ZXpqRV9RMmZBMm8yWU5vVk5yUHdDNU9nU09sRnBibG5qbXBua255aFMzX3JpYjl6aVRXZk5rYmdkSmFGS3hkS25WRFRBbjl0d3dmb0p2SzN1TWNsM2lFSVBqQ0lxU2t2Smh5Q0R6Wi1xQ09Ccy1fd1c2LVBmZXFfcEV0YmVtNEREZmxJS1N2c2RLaU9RX2tKVG0td0I?oc=5",
+    "resumo": "Previsão do tempo hoje para Pirapetinga (MG): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
     "fonte": "Zona da Mata",
-    "cidade": "Miraí",
+    "cidade": "Pirapetinga",
     "categoria": "Zona da Mata"
   },
   {
-    "titulo": "Previsão do tempo hoje para Itamarati de Minas (MG): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noit",
-    "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPNGRYQW9SSTB4ME54TG9EdWhKbGE2elJzT1hQamtRRVdPU1gzd1gxZUVTdVNTWXdFSHJCLU5yRmhnNERWUmNjNjdTdW5aWGxTcWVHVUJpcXY4cGx6MXZqOGR5WGlLSnI0aTdpeURiX3dxa2ZIRmdoVkRhSTg2SlRIQjY1enpNblI2YVNIUjhLcW5wbVBDemI1c0JFS1ZxbVBxU19zRjNBOUZzLWtvZ29jNDB1c01pTEFveVNFejBPNUFPMU80ZTcwa2dBSzQ4VUJRbG9UQWtzY21MYWlQaWZYWS03R2tlSXg0X1VzYWZrcFh3d0haQ0Z3aElERFZENGp3M2tWUTgtVjRLVi1JYjhtTG5NSXFEc2Jld0lSR1NfeWh0UXBfdEZyd0hUQ2tjRDU5ZVHSAcACQVVfeXFMUDhPd2E0emotaTEteGhFdWhJdWVWQ0tZbWMyeEhnX3JJNS16UTlxU2UwcWROblJTZlJVQzM2eHpFaHdocnRFNXVjMlZZamtnWWpXNEVOeUVfS2tJazBEQXAyLUNFOC1xRUVibXZ5MW5nMDNGZm9uaG5Fa20yYzBSR1FfYnJkNFgwMkxZUWN0RHNFYzB4WE14dlppeHl2bV9FVkVMWmRPQzNfZ29EdmpUOGhvT2p3V1dPZy00SHkzdUFwajk0Ny1BTkxtZU11Z0ZDTkw4TmJxa3ctZmxjY0tBeFZybk9NZ1ppdnFUeDJlRlZuVVV1WFJ4dnJrZXNwTGItbXlXUnkxZWVwQThyZk1aU1JLdmQ4Y2swM3FWRnI2T240Z2xCTjVocjBZcjdjVkhmTzIxcUpTX1FRX2dwOE1TenU?oc=5",
-    "resumo": "Previsão do tempo hoje para Itamarati de Minas (MG): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
+    "titulo": "Processo seletivo Leopoldina (MG): 20 vagas para agentes de saúde e endemias - Meu Preparatório",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaEhJMmVxNlY0V3NoYmVoT0czdFZFYmRTUjZIQWU5UUF2My0xZ1BDaFFneHE2WEVFYWt0a0NSanVOQ0dWSC13ZzNGTUFlRmN3S25RSkptNVp5X1VkaGxQclZmWTYyTU5POEFmTjVsZ1d3U0RpUzREZ0RMU2Z5N0RlTmF3TVpnT3E5UHQ0eEdoQ0JyRko3WUJvdFJfMmFtcW9aYzVoVWQwazN2R0ItSGFwMklqVHBkQ0RmbUVleUFUaGY?oc=5",
+    "resumo": "Processo seletivo Leopoldina (MG): 20 vagas para agentes de saúde e endemias&nbsp;&nbsp;Meu Preparatório | Fonte original: Vagas",
+    "fonte": "Vagas",
+    "cidade": "Leopoldina",
+    "categoria": "Vagas"
+  },
+  {
+    "titulo": "Zona da Mata - Argirita: argirita (MG) escolhe Lula para presidente no segundo turno - Congresso em Foco",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMmhfLUdRaUYwMjQwemhvbWZmajV5X09FdVpTVmZsZlk5SGkxMkxOZjczajRBTkEyRnphcUhDTGtIUzdYc3ppTkhRbE1JbzFKLVFIVmI0NUFpbUp0NGdraXNBYjdLR2FqdTNlbGFxQmp0a3NDQTZVSmtrX2VxLXVlVVA1anQ2OGgtSXFZMnNxeXd3cS10eFdFRGdpWGljcGZYTldGdUNjaw?oc=5",
+    "resumo": "Argirita (MG) escolhe Lula para presidente no segundo turno&nbsp;&nbsp;Congresso em Foco | Fonte original: Zona da Mata",
     "fonte": "Zona da Mata",
-    "cidade": "Itamarati de Minas",
+    "cidade": "Argirita",
     "categoria": "Zona da Mata"
   },
   {
-    "titulo": "Zona da Mata - Ponte Nova: processo Seletivo 2027: bancas de heteroidentificação racial - IFMG",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaGVzNUFiS01MWHBEckZvQWJVdGxlRG1DNlM5WHV0bXNzVVdMb0VUaE1GM1o3czhOeTR2Vl9qclVZNWhrQkRFd2lXMFM4OU5uNkVmTmt6TGJaa3N0aE94enhKc3VsVUxDVHM5c0JjcFdQMDh5WE9pbmpBS05XU2k2WXZORjFTdkdnMVljcGd0Q05iZF9LX1FnNFlOMkxWbDljcWl6T1Z1Z1pyQnF3eUxQNm95Y1JGaGl1OWI0OW0tV09uQjdrM2JLOExkTktQdw?oc=5",
-    "resumo": "Processo Seletivo 2027: bancas de heteroidentificação racial&nbsp;&nbsp;IFMG | Fonte original: Zona da Mata",
+    "titulo": "Brasília: áudio: Davi encaminha ao Planalto ofício sobre veto europeu à carne brasileira",
+    "link": "https://www12.senado.leg.br/noticias/audios/2026/12/davi-encaminha-ao-planalto-oficio-sobre-veto-europeu-a-carne-brasileira",
+    "resumo": "O presidente Davi Alcolumbre informou em Plenário, na segunda-feira (21), que encaminhou à Casa Civil da Presidência da República um ofício da senadora Tereza Cristina (PP-MS). O d | Fonte original: Senado Federal",
+    "fonte": "Senado Federal",
+    "cidade": "Brasília",
+    "categoria": "Brasil"
+  },
+  {
+    "titulo": "Duas pessoas morrem depois de sobrado desabar em Juiz de Fora (MG) - 21/12/2026 - Cotidiano - Folha de S.Paulo",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWUNUeG9tTm4ycVFYS3J4QXJIQzdNcHFpSFZsNzM2OEVFWEJoWmtmWkpra0dwZy11TXJ1bDQ1MVJDUUFra3YxQXBfcDA3cmR2c2g0b3dIMjNySGFqT1BhLXhkNktZbDAwQlU0eGg2d1haZEo4UFFKcWdqd0R2eFA0ZkY2QXNyTTlUYXdpMnVDZTNIM0pYb1JuMS1JRlhBSlk3YmdlZzBfMWxkaUtjclZtY1NwYw?oc=5",
+    "resumo": "Duas pessoas morrem após sobrado desabar em Juiz de Fora (MG) - 21/12/2026 - Cotidiano&nbsp;&nbsp;Folha de S.PauloCasas desabam após chuvas e deixam mortos e desaparecidos em Juiz  | Fonte original: Zona da Mata",
     "fonte": "Zona da Mata",
-    "cidade": "Ponte Nova",
+    "cidade": "Juiz de Fora",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Vagou JF tem vaga para pintor de acabamento e outras oportunidades de emprego - Prefeitura de Juiz de Fora (PJF)",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5QZEdhVVBnRUtEN2VkSmRoYjBGNmw0NU5qSGVyektOUUhyRWZnVVBDNWxkajlKa0ZxVUZTQ1J2cnBNYUw4bkZLc2MzVUZKYl9ia3JxX0xreUJncmJybTNjczJTbTQyTjF5ODItcHI3S3dWbGRWSWZFMHNxZw?oc=5",
+    "resumo": "Vagou JF tem vaga para pintor de acabamento e outras oportunidades de emprego&nbsp;&nbsp;Prefeitura de Juiz de Fora (PJF) | Fonte original: Vagas",
+    "fonte": "Vagas",
+    "cidade": "Manhuaçu",
+    "categoria": "Vagas"
+  },
+  {
+    "titulo": "Rodeiro (MG) escolhe Flávio Bolsonaro para presidente no segundo turno - Congresso em Foco",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUm1SWGdQc0J3Wms3bnRiZlN2MUR2Y0k4bEVNbEVEX2RaR1BnTlRDWjkwdVdCNmNfR1oyNmRJaHBDSVhhVjNtSWdVU2pNaklnQzRhZ0pjZHdCaHFTYWM0TUI1cFJ4Y1lncFhOblpsY3gzMXZVV2cwXzlaUzIybnlSb3hBWmppWFctUE96NVNHbV9QQVg1YmR5T3MyT0laSVk4QWp6TmdlQzRtMG9vMWNlMFRmNXZVdw?oc=5",
+    "resumo": "Rodeiro (MG) escolhe Flávio Bolsonaro para presidente no segundo turno&nbsp;&nbsp;Congresso em Foco | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Rodeiro",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Cataguases: cataguases (MG): Lula é o mais votado no segundo turno - Congresso em Foco",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPc2c1UGdyZzBJVnVVMXl0Q2hmdE4ySDNZRncxMVJIdEVWZ1Nhbl96TmVvVmxiRWZUemlqaHo0U2dwelBsNU9aUTRvY05RZnQteVF3UHAzNGVqX3pwNFlmWHd2VjgtU0dKTTNyTldrQTJjUkowWUFEWDdDdjZBV09wLXpZTnlELWZiMXB1TkU2YXF3YVd0T19KbzJDVGJ5MVU?oc=5",
+    "resumo": "Cataguases (MG): Lula é o mais votado no segundo turno&nbsp;&nbsp;Congresso em Foco | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Cataguases",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Zona da Mata - Manhuaçu: grupo Energisa abre vagas de emprego em Cataguases, Ubá, Além Paraíba e Manhuaçu - Diário do Co",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBHX1hmOWllMERNdGFRcXhmWElDa29aMGlKeUdNOWJ2cEl6aFdiak9DNjR3eFhFQ2gtQlNvTmszNl9aXzdWVWI4TWZwb09RZkxVTUdQY2tDaGl4ejhVYnZnS284SEFfWllsQ014QTd0N3dYb21FNVFF?oc=5",
+    "resumo": "Grupo Energisa abre vagas de emprego em Cataguases, Ubá, Além Paraíba e Manhuaçu&nbsp;&nbsp;Diário do Comércio | Fonte original: Vagas",
+    "fonte": "Vagas",
+    "cidade": "Manhuaçu",
+    "categoria": "Vagas"
+  },
+  {
+    "titulo": "Zona da Mata - Laranjal: previsão do tempo hoje para Laranjal (MG): Sol com muitas nuvens e períodos de céu nublado; noi",
+    "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQQjExS0hmQ0xQSWUwdEFjSTNjQTJPLXhLNDIxWVM2NkliV2h2Q3B5cHhkY2RYMUpza1pWTzA1clhGTE5HOVlUQk4tZnA3elBQTGNSYVJsNS0zTXFBUGU3UGNQQzFwc0NscmNWZENOQ1hDaFBMU1VCTklHVlRBVzE5TDJsRldIU1NVQUM1ODdKb3hZZFVVaDJ4VkJmOGNuc01TdjdLLVZWX1JjbU9HSkRRdGxBWVpWS2dPWndLV1BBMWdsaWRTOU5Jcll1TFg3NVkyY2prdG4tZHA1dHhyUlotSjk5dXJmdTVkcHhTNnhpeFQ0QjlsSzNnOG02akhsMVhNUjVNR2J1WVNWa0pjVGxaVlQ2TmVOTTFNTjlyMll2d3jSAa8CQVVfeXFMTXVsSHJ5TWpKM3ZzSjdYV3RpS1dYMVoxMlExUDVUM0xqa2VDS1FLSklVaUVIelRPQ3lyZ2RNVi1DX0t4OF9BS2pyaWZvMk9fZUNOSjZaQjdGaVpTVGxvTWluV0FpX256QWV1eVRXNnI5YnRWdXA5S3FyOUtERWlOM0lmdldFNkpheUhvYzgtdC1XYVUzd3gzN1BXYklScHRCNE5nNndzOThVMWpld01uck9qWWd3WERvOGNKVEE3M05NZkptX05qRGR1WkVDUUo4NkxFNm1jYTZpZXNWWG5fRFBWYjREaFpRTUpwMHdxOXgxX191aEllOTJQSzhhSlBtTUNrN3ZHTHhIREdveXpnc0hxT1pocG9nRmZ1SVlBWEE2UWotTzNWUXNQbzlzN1NF?oc=5",
+    "resumo": "Previsão do tempo hoje para Laranjal (MG): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Laranjal",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "CIS-VERDE - MG abre processo seletivo para Assistente Administrativo - PCI Concursos",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxON0F2LWhLak9sdENmdjdQS3cxcERXdDlxNDNXV2IzTHc3ek5PWG5XTDhndlVEZklzczJ5dmxUSE03enZsckZyRFRqWEJneXVuQ3pzRXp3M3FxRzJfdW5iQkV2NU9pVk56NC13RVJFYzg5SF9CQUUwcGd6cEF4dEgxN1RJVHYyV2Y3QVZLTHlNYmp3WWR3TWVIVV96cDBlSnEyR0pwZ2pMbVhWd2s?oc=5",
+    "resumo": "CIS-VERDE - MG abre processo seletivo para Assistente Administrativo&nbsp;&nbsp;PCI Concursos | Fonte original: Vagas",
+    "fonte": "Vagas",
+    "cidade": "Carangola",
+    "categoria": "Vagas"
+  },
+  {
+    "titulo": "Zona da Mata - São João Nepomuceno: previsão do tempo hoje para São João Nepomuceno (MG): Sol com muitas nuvens durante ",
+    "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPZ2drZkc1RmFFejZKWXo5b3BJZWNaSU8xajQyRExyX3FHY0RlX0Zkek9paFhyOEVNQzl2VDN4SmdwV2RaS3MtRWZTejJ4YWdRYVNRRE9ObGQ5ODhwYVpleU02SGlwUzdONXFMOWQzai1HdC1PMWVXZ2NLZUNwX0dqUzlaTmxtc0h5X0Rxcm05T1M2bVBqUlFpMzhfb1VaYzFsU3YzWGF5ZV9VV3o5ejBkWDhtdDRwX0x1TjE0RFBiWlI0NnY5OGNyM1ppVTBqQWlTeG42aDFqQUQ2YXVac1FydFh2R1VFWmNqelRTUGJoMVUzN1V4NDFuZXJXcy1vWktLQlJlQkg0Qm16WnJpSEUxUFI2ZGROcVR3czFrZjYtVWNYd3RILW90aXlkQXlWYzU3N1cwc2daZnZZSzFp0gHLAkFVX3lxTE9aR0hlWklyRFhWTEtWdVo0R1oxMDdNSlZkbWhZOFM0NldjYjc5cHdpeS1PT3BPVl9UQkx6V3JLSFJsTTZ5XzI1UFU2U2hRMllNVmEtMXNtR1FKWnFrZkpUcDZNazJwX0h4NE1xOUVqSTNuVHVHSjZQQWVVZjBTT2lDU1BwQW5UMlprclNyMGZUU1UteTlHNTlfbFRsbTZRSXBEYThYVUFYTzNSa0FRQ0NxN2p3aU9Ick85ZWxEWnZUeFVSbDA4dy02TmpFTk1DNDBRbTNadkJscXF2T3NodXVFbzJOcDczVmMycklKTXFLRWt5ejJfNXRYTEJQeVhlVXZMcGx3OUhMaVFOSm1IOVB2clpyQUo4cGhua1ZYa2pZSnllWG4yenpYMDlRQWhKUHNzeWFfTTNCaVlkaHYtaUdHSngtRDJHSUZtZE0?oc=5",
+    "resumo": "Previsão do tempo hoje para São João Nepomuceno (MG): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "São João Nepomuceno",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Atualização em Brasília: áudio: Congresso vai analisar autorização de empréstimo de R$ 3 bilhões ao BRB",
+    "link": "https://www12.senado.leg.br/noticias/audios/2026/12/congresso-vai-analisar-autorizacao-de-emprestimo-de-r-3-bilhoes-ao-brb",
+    "resumo": "A Presidência da República editou no sábado uma medida provisória — a  MP 1.408/2026 — que autoriza a Caixa Econômica Federal a emprestar R$ 3 bilhões ao Banco de Brasília (BRB). A | Fonte original: Senado Federal",
+    "fonte": "Senado Federal",
+    "cidade": "Brasília",
+    "categoria": "Brasil"
+  },
+  {
+    "titulo": "Zona da Mata - Santos Dumont: previsão do tempo hoje para Santos Dumont (MG): Sol com muitas nuvens durante o dia e perí",
+    "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPT1ZpYk9MdDRXQkhDbGJnQVBzQ0hiNXlqTEFGSHlYVktQOHNCbWRjNVcyUUhsOGNOMDFoQWQxQ1ItRWNLdTFiV2E4d0o1aFd5Vkl5eWhRZ3pSeUFVMl9uRmE3M0dxTHpSZmZ3MTdKLW5UN1R0V3ZZTlRNN25hN0J3Wnl1VlZFYko5SE9ETzcyYk03RUxTUlpuaHNrb0RWU0JfSFRRdWNnWC1xbkpfZ3puNFphaTBmd052VGc5ei1yanRqSk1MXzljOWs0RjlDMV8wMjM3N2ZvajNqM1c2d2ttUmtWQ3VOMmtCUUhtR1MyZ1pkdGdhYjdUY2FfRTQ1WkItcFd4RVhhQWNPMHE5aEQ1TU0yVEdjRktGSUo3Vnl5QTN3bDM4VDUw0gG2AkFVX3lxTE1DOEZzZ1huZV95dmxqZGNLZDk3Z2pWUHo4eHFoMmJDSjFxTDFDWEljUm53bEI0YzlVeXVrMGF6d2F3dWp1aFcyamtVLXBodGExSzZfNWZEODRPOHQ5X2MtdDNQYkxvbFVlenFkcVVqZFlkNzNERVVoY2FlaHUxYnc3RFlGYVdLOWZJbm1fb1U0cjF6aC15R2RnMERkSXRFRzhiWnZhVTZIRXVGd3pzZGItUnY0MDNIcldhTGdmUXBOZEdCbjZTWlpGa1FQUkpzYVliOEs5ZUZ0NWNvcmNHLUh0TVQydV92ak9zSFJfbVZIVHlyc3htVmxtN1JwRG1UdmlOVko5ZXFnLXpCMV9jdV9wX0JNQnpsM1phUDJqa0JVRGRjTWVNdkxIYXM3N29TM1VzWTE5MUE?oc=5",
+    "resumo": "Previsão do tempo hoje para Santos Dumont (MG): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Santos Dumont",
     "categoria": "Zona da Mata"
   },
   {
@@ -696,131 +424,19 @@
     "categoria": "Zona da Mata"
   },
   {
-    "titulo": "Prefeitura de Laranjal MG abre processo seletivo para dentista com 1 vaga - Qconcursos Folha Dirigida",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQM3d4QUZlUHFHRkdRc0l3ZFBDV1pvTjZRNDR1MTlZWFFBb2I0alBlenRJNm13TFI2blhTaGNIT2dqZFlQbXJyNk52bHdPZV93U29SMFBsWmY2eTdlUFBLcEhWeFphV3d1aGg5bmprYlZCWEZCcDlRV1FGdVAwOXhhVE8tNFpKQjFyQmVMWVRzekJSbmo2bFNxLWhKNTNKVDV3OUhRUE93TQ?oc=5",
-    "resumo": "Prefeitura de Laranjal MG abre processo seletivo para dentista com 1 vaga&nbsp;&nbsp;Qconcursos Folha Dirigida | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Laranjal",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Em Astolfo Dutra, lula ganha em Astolfo Dutra (MG); confira como a cidade votou - Congresso em Foco",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORDBvYUd1M0xNTGNRQlNDbEs3bzVMUkcycGphYW53OFFCWUdMUzlyUS1nUlZaVlNBOE5HQ0ozaFUybEZ0bUpIQWhpOEs1cUNtaE84cUNzclMxdloybHNOX3ByanVCeGhiUXVMUC1XYWp6RS1WWGpUU09WeUtwSi1Wa3QzcnVIUUtkTnhqZTdOMjY0S21nTVVMamkzNWtqY2ZwbFBRbw?oc=5",
-    "resumo": "Lula ganha em Astolfo Dutra (MG); veja como a cidade votou&nbsp;&nbsp;Congresso em Foco | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Astolfo Dutra",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Juiz de Fora: raio-X do emprego: por que a Zona da Mata tem tantas vagas de pouca qualificação? Especialistas explicam -",
-    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNMWdJa2I4YXh3WjhBQ05DMVIxN1pTZng5RGN0bTdtYWxNV3RvNzRuaHpaSk5KS09WeXUwRGhpSXd6UkxNM3Z4TXVWV3p2MVVBSzZycGlzMHRrZVZDVmduYXJQQWYtMk1UaDhVTjlnelZwT0FJYUJGTFUzcDBfcmhtanZyeWIxNkhmWTk2SjE3Q0I1dUZnQ0xDM1FLU3NNQ3RZT1hCenVDOEUyNGt6QVQ4V3lRbHROSmNzeUtuWFJ5QUNidE43U3ljcFd6VGFIbUp2YXdLYjEyeGp4MHV4UHdHRlQxZzNLalUzMnM2ajhGQlExenI4ZEFJ0gGGAkFVX3lxTE1JYWMzM09ZTkpHY085ZkdzTVdnVnctd2t1aEpXZ0hXSWV1R0hxUjVya1JGTm5tdmRFTE1GUFItanFGOWJYaVM5SHhRYTlsT0lxb1BxSENfallpWTI1czRBX1EzWmhTSGpUcFg1V1lEcWxPdUhNWnBYbGVsSmVHYWVQMVJuc2VKcHZSTGNBRXgtT1VBMkpJTFVtRENjS2laN2ZPR3FNak42V3E1bHRzdW5SNUlTM295WWhKYzJPQUM1ZWE5LWVNZmpZTnJUOE96WWRxcHRSV0ZMaXVrRjJ4c19EMHRCazB2cmNVdjF3aGhjcVBjaVFoazk5bkdaWVcwQnhQYjZOdGc?oc=5",
-    "resumo": "Raio-X do emprego: por que a Zona da Mata tem tantas vagas de pouca qualificação? Especialistas explicam&nbsp;&nbsp;G1 | Fonte original: Vagas",
-    "fonte": "Vagas",
-    "cidade": "Juiz de Fora",
-    "categoria": "Vagas"
-  },
-  {
-    "titulo": "Zona da Mata - Além Paraíba: dM abre 20 vagas de emprego em oito cidades de Minas Gerais com escala 5×2 - Diário do Comé",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFUmhkMlRvaDM5VjRBS3d2bUo4RFc4MHcxcUx6MUlxQVpfaWI0YzBNYzk0bWtTeUZMd3c3WFVkNWtYUk92Z29pYWlqN2JuTWhieW9nRTFTUWxmZTRmbExWekZJaWs4WWpPakpKUg?oc=5",
-    "resumo": "DM abre 20 vagas de emprego em oito cidades de Minas Gerais com escala 5×2&nbsp;&nbsp;Diário do Comércio | Fonte original: Vagas",
-    "fonte": "Vagas",
-    "cidade": "Além Paraíba",
-    "categoria": "Vagas"
-  },
-  {
-    "titulo": "Visconde do Rio Branco: previsão do tempo hoje para Visconde do Rio Branco (MG): Sol, com chuva de manhã e diminuição de",
-    "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPZTlNZVI4dWhCb2g5clVNMXZFcEZRdGFWbDdpbTQ0VG5WZEFvVzJnSkM3MmVuTXRteHNlbEJkenhkYWMyR0lVQ25ZU0JSYjR5a0VPOGtwYzlldVdpajVfSFlWd200TFZWMkRibUFackpWYWE3ZjNHT3hjTDg1TlFDWkZUX1FmWHZvaEZ1VkxwT0hOaTlhYS1TRWdJVmluU1YwSGNENVgxY1hKTTZ6V0NZNHRURjRjUXhkcUpQYm92elBfbTAxelE5N0YyNmRlNXY0Wl9tRm8zX3JHbV91Y3NrUjBCcXdiaUk0aHNfNnNiMFVlZHlmM2FadWZ1TG1lWFZ2QzN3Mzk4dWlmamtVdmRWZFBnUHM4ZW9iREtGdGs4RmJ4eExxOWlKY0lhRzlCc2FYdGZFT00yeHBzQlBl0gHLAkFVX3lxTE1KWEMxeUE5dHJYMldPVHFaRExpTE9sc0o5cjFuQWZLRTRsYmN1NHZ1aWhpdjV3TG5qZ0xsUEotajJVaDl2QXR6bnUxeTBiaXVOcFAxNGlGR2Y5SXJDbkp3NlNrMW9BSGh5NDR6SzUtM3JmcDV1SnU0UjZEa0tEdV9GODUyS2RUajVnVlVMTHBBQzN6UTJqTi1PRHhqV2VNNS02VFAtNnA1eDFkN2pzb3hVc01UVGVqTlNsd0RPbDVIdVRMVEx4dTBaNndvV3hTcnBBcHM4Rlppc3BXSEI1bzE1dV84NVlWTHJ6Y1ZfNVoxNEpLSURTOVlDUzUtT19PSDdJZklNeVNFVGRkWW11NEJWeUt1YzEzZ3hXdWxKX2gzQ1haTFRNZDBjZ1B0RnFyS3RMUlE4V3JWQlFYek50ekE3clNaN0k2ZXgxelk?oc=5",
-    "resumo": "Previsão do tempo hoje para Visconde do Rio Branco (MG): Sol, com chuva de manhã e diminuição de nuvens à tarde; noite com muita nebulosidade&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Visconde do Rio Branco",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Concurso Prefeitura de Leopoldina MG: IBGP definida; 150 vagas previstas - Estratégia Concursos",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE80V04yS0NsdTZNbkRpYi1yTDE2Z003LUdSdlZuejl4aEthNUoyckFfek4zYmQxQUlCb1VaWW1POHEwYTNiaTVtbjR1YldVUXg4N3ozT1FBNWZqdnhKMVJReHdpNG03SVcydmR2bnZqUnNMbzllM2h6eTI5TdIBgAFBVV95cUxOMS1xazNzWUI1Q1lZQ0NiNlpfTEJ3MjVrYl9OTXNnSDNoQU5xMVVRN0UwT1lHbGNidzJaWVVZUnNCalY0OHZHX2xmRWRkNnZqWTlTbjFnV1ZVQkM0d211YXFZN3UyZEY0NlZobUlrUW1YQ3RBYjRRaGFPVkRSZWJrag?oc=5",
-    "resumo": "Concurso Prefeitura de Leopoldina MG: IBGP definida; 150 vagas previstas&nbsp;&nbsp;Estratégia Concursos | Fonte original: Vagas",
-    "fonte": "Vagas",
-    "cidade": "Leopoldina",
-    "categoria": "Vagas"
-  },
-  {
-    "titulo": "Previsão do tempo hoje para Miraí (MG): Sol com muitas nuvens; pancadas de chuva à tarde e à noite -",
-    "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQMGRIb3l4c0RPa0RVQU1vYks3VWs2bEF2SFhrdWtHbzVOa1Q0QUJJMEs0RHR2TnRIaFBTbEhqQS1pcVNBYWxDeEZhOGJvUjlEWUVqWk9PcDBseGFFMVpuRVFYMktMYk1mSDNuNm1qekVaYnJxRzJNN2xMUFFxY1poUVowMEtJSS1tRTdaNW9KcFdOMk9VcmVPVXk0NldrQWk0S2NYbGhXR1Bua09pY2hySEZJc0w2dTAtUTJ5MS1UaC03Z2xldXhiU1hrLU1raFF3WWpYQWRrZDZlT1g5UDlTN0RvOE9zZWdQWW1qWVd2T1YzeTc3QVBwMlpRSnlXbjlYMGVGYdIBkwJBVV95cUxPMlBHamJQeUtsbmZsYVR6WlNaLWluUFVlRFBqMWZ4bGZfN0VwSEZrX1RISlFidGoxOFNfOERTOFlMTnBzTWZIa2NBVGpLdnpneWdNcVhNUGtCWnZBY2RHTFlxQVk3dDVtYW9DTGRYM1NydktuYnFuMXVseVR1NlowczB5c3VuRGRCT3dXQmNzSXVKNmYtd1VwZjI4WmVPVVFmSzdyN2F1Qkl5aGUyTkt5Z1FpTE9aT2d1akQyS0g4b0E1bjFROFFJWGR6aWZJUDRDTkdwbFdrQTFzclBGVC1aMDhDcmtfd0FaX1YtaEdHazdTMlFhVnpmb2h4bUhNeGtGVUdpdjZMNGlsYzZ6TXBhM2I0NA?oc=5",
-    "resumo": "Previsão do tempo hoje para Miraí (MG): Sol com muitas nuvens; pancadas de chuva à tarde e à noite&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Miraí",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Previsão do tempo hoje para Rodeiro (MG): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite -",
-    "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPaXhISFktWWZHSHFOejIxMVlHZFI2UGo1aFcwWTFaazBDM0dobWlkbW5qZ3lVakgwN1JmT0FocFFGQ3NIRkNQN0NSbVoxTl9OWk01ZllqckhWazB0Z3pqemplTmZaTHFiWTJhdmNPaWxfeW9TQk03dnNRcy1rUGlVbkFKdVVjYkRkU1I5dFRyYXdrZG5tX1NlbFRETFdwVXp6dWM0b2R5OGpWakx0aW8yNFpmVzc2SWFJQ3RHdFU0MmhNVG5SQTY5VC1yMzRYMkNTMjNjZlM0aTE5SFRRNG5KaEJIOEhTUDZsUkpvdTZiUjJOaUl4a1ZrNjc4SlY3U0U4dTdTUzdRdmhETndtZHJnMEdxMzLSAaMCQVVfeXFMUHJZMk1SUmhzWS1vZHFLdFV2VW1XZTdqTVV0bTc2MHBVV0N4M2pKX3hQR2cxZV9Oc3VyblA1ODVfQ2E2WHh2Skc0TDhXd0VSWWI0M0tDNXd2VklkQWkzcUdBRVhKenRhMVlWOTZaVWxUMDgzQmt6RS0yMER0MHN3djUtcXc1ZjJReExndHM4bEctVVAyelRRUXlRZlNkSEhrV1VVQVZGR1BDdmxmQ3pFOGFSXzMzWF9VSFJPc2hwdEVrTU1veUVUUTA1N1JZWWlpTnNjR2xsYTB5Vm5JaDZtR3BhMkFUSXNzdVF3ZW5tYWhWenZjcTZTck1pQUw4UnJ2QzNNRWtSUUk2bk5UenRSeVhRb0pNNVBvY0IyZ0JnNEhnQ0tZ?oc=5",
-    "resumo": "Previsão do tempo hoje para Rodeiro (MG): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Rodeiro",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Grupo Energisa abre vagas de emprego em Cataguases, Ubá, Além Paraíba e Manhuaçu - Diário do Comércio",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBHX1hmOWllMERNdGFRcXhmWElDa29aMGlKeUdNOWJ2cEl6aFdiak9DNjR3eFhFQ2gtQlNvTmszNl9aXzdWVWI4TWZwb09RZkxVTUdQY2tDaGl4ejhVYnZnS284SEFfWllsQ014QTd0N3dYb21FNVFF?oc=5",
-    "resumo": "Grupo Energisa abre vagas de emprego em Cataguases, Ubá, Além Paraíba e Manhuaçu&nbsp;&nbsp;Diário do Comércio | Fonte original: Vagas",
-    "fonte": "Vagas",
-    "cidade": "Manhuaçu",
-    "categoria": "Vagas"
-  },
-  {
-    "titulo": "Leopoldina: processo seletivo Leopoldina (MG): 20 vagas para agentes de saúde e endemias - Meu Preparatório",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaEhJMmVxNlY0V3NoYmVoT0czdFZFYmRTUjZIQWU5UUF2My0xZ1BDaFFneHE2WEVFYWt0a0NSanVOQ0dWSC13ZzNGTUFlRmN3S25RSkptNVp5X1VkaGxQclZmWTYyTU5POEFmTjVsZ1d3U0RpUzREZ0RMU2Z5N0RlTmF3TVpnT3E5UHQ0eEdoQ0JyRko3WUJvdFJfMmFtcW9aYzVoVWQwazN2R0ItSGFwMklqVHBkQ0RmbUVleUFUaGY?oc=5",
-    "resumo": "Processo seletivo Leopoldina (MG): 20 vagas para agentes de saúde e endemias&nbsp;&nbsp;Meu Preparatório | Fonte original: Vagas",
-    "fonte": "Vagas",
-    "cidade": "Leopoldina",
-    "categoria": "Vagas"
-  },
-  {
-    "titulo": "Em Viçosa, previsão do tempo hoje para Viçosa (MG): Muitas nuvens o dia todo, com aberturas de sol -",
-    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOdjZGZHBqT3ZLNExyT0NsTG1MWU80UDkzRVMxMUhWc3BXeFo2ZjZoV0VDenRmeTBsM1J4U0tjWHRtaGJISm55ejMyWkFkd2xyYy1DYUE1VDVqMUlXVFhrRklHN3NVMXUwZEJHbGhvQnFtSmhzeGF0VjZwV1JzSF9hNXRBQW5hVTl4em8ycU92TE5XTklJSVgyOTkyd0gxMUhsMFkzdml3QVllZlV0cTVfMzBnc0p4QXVqTFp4Z00xQzRXS2Z0R09SUWUzY1pmRURaNWgzXzlNT18xQVRGTmNZZGxla2lVdXZxb0hQeklNN3k5eWk5VUHSAYQCQVVfeXFMTm4zQ3h3ZWxOelozbHJxMWMxNUFpelhPWUZLWkNOVmxFQWNhVFk2WjBHM1lSZG5pX3B6Y3dfSEI2d2kxQmptUXpoc1hpeGpNSkdLU1BzZzNNeTBKdVFIaEhad0NfSFJUTGxmbjJfVEI4Z3c5NzZPSFQtQktETFA2UXQzcnhhcHhBMG9HdjdfZVJlUXV1SXdseGFNTk5lTG1fSERaeExzZ1BpNlV3U2VxMlFpbjJzRGJEMWFjdjlfdTUyRFdlXzA3blpBcmFSWkZyblpCdUUtUWFaT2swVy1QY25GYmx6R3hZV3dtZkR0VTdkNGgyN3h2aEVjRG9nMDBiMzY5ekQ?oc=5",
-    "resumo": "Previsão do tempo hoje para Viçosa (MG): Muitas nuvens o dia todo, com aberturas de sol&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Viçosa",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Grupo Energisa abre vagas de emprego em Cataguases, Ubá, Além Paraíba e Manhuaçu - Diário do Comércio",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBHX1hmOWllMERNdGFRcXhmWElDa29aMGlKeUdNOWJ2cEl6aFdiak9DNjR3eFhFQ2gtQlNvTmszNl9aXzdWVWI4TWZwb09RZkxVTUdQY2tDaGl4ejhVYnZnS284SEFfWllsQ014QTd0N3dYb21FNVFF?oc=5",
-    "resumo": "Grupo Energisa abre vagas de emprego em Cataguases, Ubá, Além Paraíba e Manhuaçu&nbsp;&nbsp;Diário do Comércio | Fonte original: Vagas",
-    "fonte": "Vagas",
-    "cidade": "Cataguases",
-    "categoria": "Vagas"
-  },
-  {
-    "titulo": "Previsão do tempo hoje para Laranjal (MG): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo f",
-    "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNMjl2TUtGb2FkZy1PTG1wZlJaR3JiMUlXQy1IaVNCRUEyLVpEcktSeEgzVXhsU3plUHozTmFwbGFxU1M1dzc1amZUZkZIV253Z2h5MFc5RExHOXRHZXZqZGk0VzBUOW9OczhNSW5nTGc2c0k1d3NuYlpJZXdwWG53eWhDQThUVVNTLXVwQ2JvOHFfdWhBWjlwODZrbDcxdjB1dnJHajBJdUh6UXdEbGFtZ0lqa3ZleGJIdUFCVjRBUUVEQmJsbXBHRkZyT1dGMXZQamFpYjh3cTdZb0t6bFdCMldhOW5hSnloMGVuaE9VQXhwMFExaHg1ZFVFY2pNZkxmbndpNm13M0s1MmcySHd6VnhFY3UzUzRyZS1uMk9zcjk5V3pi0gGzAkFVX3lxTE40aXVpYmJKVE5SRzlZVEhUbkZabFBkZXpkUnFrXzRUNW9DeWs3QmZMZHlpSHJnSVNLSlpoUUJ0Wi1vanA1T3VnREthZ3BkaVl6ZGZHMHM4VmluSjRuWkljLU83c1QyeDBGMkN6RnhqdVVHb3AxWXV4QWZ5M2tWeG1wUjZZc3VDcEc3LXpzcURNbDBJZlNwNy1KS25CaXlCc2s1SU5SNVV0Rlo4RW9lN2FmRDFDMVNLRnJWUkJTZnBRMElVR24xRGJjWTQ5TEVKVjd4RlliNGs0dE9WR19xb1FiTDdNVVVmWXZ1X0RMc1FuaG42V0F4T0dvOVN0R0JVcFU4ZG5QUGJVSUg5TmVuWG9qbDBCb3pKODdnNkxyU1VvZWNSM1lob2w1Q0lGdnR5dFNmQTg?oc=5",
-    "resumo": "Previsão do tempo hoje para Laranjal (MG): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Laranjal",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Previsão do tempo hoje para Santos Dumont (MG): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com",
-    "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPT1ZpYk9MdDRXQkhDbGJnQVBzQ0hiNXlqTEFGSHlYVktQOHNCbWRjNVcyUUhsOGNOMDFoQWQxQ1ItRWNLdTFiV2E4d0o1aFd5Vkl5eWhRZ3pSeUFVMl9uRmE3M0dxTHpSZmZ3MTdKLW5UN1R0V3ZZTlRNN25hN0J3Wnl1VlZFYko5SE9ETzcyYk03RUxTUlpuaHNrb0RWU0JfSFRRdWNnWC1xbkpfZ3puNFphaTBmd052VGc5ei1yanRqSk1MXzljOWs0RjlDMV8wMjM3N2ZvajNqM1c2d2ttUmtWQ3VOMmtCUUhtR1MyZ1pkdGdhYjdUY2FfRTQ1WkItcFd4RVhhQWNPMHE5aEQ1TU0yVEdjRktGSUo3Vnl5QTN3bDM4VDUw0gG2AkFVX3lxTE1DOEZzZ1huZV95dmxqZGNLZDk3Z2pWUHo4eHFoMmJDSjFxTDFDWEljUm53bEI0YzlVeXVrMGF6d2F3dWp1aFcyamtVLXBodGExSzZfNWZEODRPOHQ5X2MtdDNQYkxvbFVlenFkcVVqZFlkNzNERVVoY2FlaHUxYnc3RFlGYVdLOWZJbm1fb1U0cjF6aC15R2RnMERkSXRFRzhiWnZhVTZIRXVGd3pzZGItUnY0MDNIcldhTGdmUXBOZEdCbjZTWlpGa1FQUkpzYVliOEs5ZUZ0NWNvcmNHLUh0TVQydV92ak9zSFJfbVZIVHlyc3htVmxtN1JwRG1UdmlOVko5ZXFnLXpCMV9jdV9wX0JNQnpsM1phUDJqa0JVRGRjTWVNdkxIYXM3N29TM1VzWTE5MUE?oc=5",
-    "resumo": "Previsão do tempo hoje para Santos Dumont (MG): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Santos Dumont",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Zona da Mata - Cataguases: previsão do tempo hoje para Cataguases (MG): Sol, com pancadas de chuva de manhã e muitas nuv",
-    "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNeFIxXzRjajBYOEdGcWpybWxmNGk1VjhrS2RyYm1DekxSYU1jczc0VlNBZXRMRkZkbEM0Umo5U0NiVG1UVjIwc19RNWlFWXJFME1RQlJubk94aVo1MWJxd19jMml5b3E5RU8tUDA0NFRXMXAxRkRYU0NEcTJ4MEZjZzZQOUE4MVZrX0JxYkJJaDZNbnBMVWczMEtpVVBrOURmX2Z5eGRjc0hpNEtpaC01WG85bFVkTzl1bnd5NE9XbGdfNGUyVUl6NFVLbWVKbkRLV0swNE1xUzlzbWJFNUE0Rjd0MkxpR1NWMExMeDlCcm9mNHpnSkJQMUpXWlk3U0UwZzdweDUxRldlZ3dMN3h3UHNUeGZhbi1ndWRUbDU1VVU4aW1XV3ZZ0gG2AkFVX3lxTE44TktaYVZsWnNSZFpwRXMxYVZTLVdlQzNnMmFLMGptaVhDVkZrOGhET05iN2VMTVo0YnlYYmVxSVRKZG5COVpiN29hY0FvQnVnN2dfQVBWbW5BTjR2ak5ldGlydmdQaU9GdTNKMEUwWWNSdHBQN3g5Rm9iYmdtYU1XUVpVVzFQbmo5RHVCaXg2U2JVU3g4QUtLTkp5XzN5R01FbzF1XzljSk5FWjZ3ck02YTlHQzdzY0V3Y0xMNkN6ZEtTWUVGc3pnNG9ybmpCdVZ2WXNnUUcwUUhGVGhkUTNCdWRkeHBHQjI1emJ2bVdzai15czlwTFFybDRPQnZyR3ZNcllzNmpOWkxFZDg0cjkyN1VOY0hSVHVZaG5OaFluWkVVNllzdnpTdzgwX2F1cWY0Vm5SY0E?oc=5",
-    "resumo": "Previsão do tempo hoje para Cataguases (MG): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Cataguases",
-    "categoria": "Zona da Mata"
-  },
-  {
-    "titulo": "Argirita: argirita (MG) escolhe Lula para presidente no segundo turno - Congresso em Foco",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMmhfLUdRaUYwMjQwemhvbWZmajV5X09FdVpTVmZsZlk5SGkxMkxOZjczajRBTkEyRnphcUhDTGtIUzdYc3ppTkhRbE1JbzFKLVFIVmI0NUFpbUp0NGdraXNBYjdLR2FqdTNlbGFxQmp0a3NDQTZVSmtrX2VxLXVlVVA1anQ2OGgtSXFZMnNxeXd3cS10eFdFRGdpWGljcGZYTldGdUNjaw?oc=5",
-    "resumo": "Argirita (MG) escolhe Lula para presidente no segundo turno&nbsp;&nbsp;Congresso em Foco | Fonte original: Zona da Mata",
+    "titulo": "Em Argirita, previsão do tempo hoje para Argirita (MG): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à n",
+    "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQSzRnSmpKZlJhRThsXzdIOXJ1QnlpNWRuY1R1NUJac2tyejQzRWhsNlFzVzFUbGEwREJHbzBxRVJIVTZzbW9WUUVXc0FjalR4LUxFS19nY2ZHQWhhSnYtdm9TVHltN25jd3paVG45UWp6M0h1X2xXR0tlOEloU0hvYXBfd1E1Z3BCbmY0MFIxQ2VidGRvVExlbVp3YTVJWWFzemNTOHBQaDB0cXFOajhNRHIweDNoNzNKRG9rVm5uR0tWWEVjMGdXM05Xb0ZYSVpLN1N1RnhrU3IxRzVpNFh5TXJPRjRlTGJuNXBNNm5nb08ydVBnM25KalpWZzE1dmYtZERJNF9XZjh0SWI2STFfR0hFNWJOUzNWeURDVlNCTkZ6WFZ50gGzAkFVX3lxTE10aTIzamphZ1V4SURSWDd6WnU3ekFsSXc5RDZHdmtNOTUtTl9wb19wUGhaOTlYOGg5UlBIcThqZnFvUGFSa1N2aW03eko0U2pQTlNoQU5jRThGa2VUbTBGY05mdW9FZV9uQ1hnMXB6a0Q3RlJpc2l2Y0trQmdVTTdBQ2tsU1MzamtrYmgxWFd6MmE3WGN0U3lGbzFwbW9NTGVlRFRWQ0cwYzYzVXZPamkwMzRYNnNCRjM0dFZpNnhIdWRqcUlwUFNfWDBYSy1HWkJmOVRpZGJsRWxIVElGTmR0SlBxNktJWEhnOHdpTHhJSkp6T2hZTUhFUzNNYklDOVg2dVRvUGhtUjMwNUoxTTgzUUxTZjFmeUQ1SXVZRkVqSTR0amFyRHBPLU81OUl3ZFI3UVU?oc=5",
+    "resumo": "Previsão do tempo hoje para Argirita (MG): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
     "fonte": "Zona da Mata",
     "cidade": "Argirita",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Atualização em Ubá: previsão do tempo hoje para Ubá (MG): Sol com muitas nuvens e períodos de céu nublado; noite com pan",
+    "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQVGp6R050TGI1LUQ0OHJQU3hMTFpIVmxfdnlRVVBjUERVRDlwVnBhcWxoeWoyN0NBQTd6cmo3VVBwb0tEaklaOVhqMG8wekE2eG9RZVFDN1VOTS1BZVpYVENiSkhTXzhQLVR1VXYtYzZqNGE5eXA1ZzV6by1zVHJ5UTJTWTI1dVd5N2xYV3h2SktvWkVqUDhuRzNoM25VbUFZeHFUUnRuT3BqNi16VFBVQi1OMF9PdjNMNGdidkQ3RG11N1ZtZnY1REpTUFlDYWRXcXctekRBdjhGRDNQV19VSlVIS3l5Mjl6RktlenFKZWw3enZRYmFHdDVnV0tQWDFIZGhxWVpfUWl6c19pWkFz0gGeAkFVX3lxTE5zYjdibEdKZEZFbkNuWUJ6aDVVN1Q0Y1JwTkFnR1RrVWpHcHJETjZvY3hLTUpqaEluS3BqZHFLVjUzSVRzSkE4NjB3ZGI1UGhIbzhUclVMN3hqQUs4eDEwNk1DNkpTWUpHYU1kUUptQ0R0RUhLWHp3TkZCU3QxNHdvZlE2NWNrSWQ0UWpJU0dhTGt1VWE5QkZVdWZDTlhHY3RLUFJQMnE3S0J2Umw1dzk1X1Y3d1h2N3V0REhHOWt5VTJ2cXpIYTgzWWx2YlduQlJTVnVrMEtiS3ZMUGY1NmhOX1pnVjF1WGxWUy1PalFIMjFDNlFQMk9XVldCQ0psYW1SOU5LTndxWmxCTDJLNUh6UXE1ODI4TndUcW5oSVE?oc=5",
+    "resumo": "Previsão do tempo hoje para Ubá (MG): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Ubá",
     "categoria": "Zona da Mata"
   },
   {
@@ -832,7 +448,143 @@
     "categoria": "Zona da Mata"
   },
   {
-    "titulo": "Pirapetinga: previsão do tempo hoje para Pirapetinga (MG): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; ",
+    "titulo": "Zona da Mata - Ponte Nova: previsão do tempo hoje para Piedade de Ponte Nova (MG): Sol com muitas nuvens durante o dia e",
+    "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxObzBwR29XVnlQYlZlbXc1N3RHS002VHdRSmpsMWEwRjc2ckNlYTgzSWhLVFI2STI5RWFnUEx6bXowUTcwMDg5QU1teHZvSEJ4Tk5LUmtzYjMxWklNeTIwZEMzQWo3VDc2Q2g3Q0l2Nk5wWXFsbk85T2xSOEtjeFhzdW5XN19sZDVITnVDZmVmTHNORFVQSWxicXhBZ2QzblZCdGIxSDVFZVlxdkRkem1iMmdOX0ZQZTJYQWJTb0FlTUZWUmd1dWs3bjVLQUVobGZUNV9SeG5aOEVqU1dCS0JYQjNqa1ZzMTVqajNGLVJLLWRLRUx2MWQyRWtwSXVQY192YVpOT0NDLV82ajVxRFQ3dkdBNHRPWENNbUFCbkstempDdU5uUWxpMDVFTUNveTRCMlBmSTNraDBkbXR3SFdN0gHOAkFVX3lxTE5WR0NYaEUwMU5LYzJhX2xHdzNBOWpiU2c2X0dSMjQwU0JuaE0zUVdZYVBHNUNrcUZZNWRYay1ER01BWnRoT1lQZEJzQlJjNi15TS1KTUhmUHpzYmZ2TVVOVTRRdzJSM2RNMndwZ2Z3dkxsWDh0U0RNWEZrUVE3dmw5OTFfUFRacnh1eThFQkgzVEYwWXo5UWFiYlM1a3VuS2pUMVE0RmRJWnp1dHJ3bmtvUDBPeHJfc2NjSXc5OWlnSDdidW85QkF4Uko0Y1VKTWFZdGgzU18zc3dEdEgxWElTU3g0UWZ4emR3ZW5vcXF5Zm9fTldnaThadVRQaTdOelljT2t4MmNrem14VnpDQzdTZzU2WUdJNzIyajRzTkEybk5vNmZGOWllanY1Z1g1R2NZRjFBUzFTLXFUbnJzVF9fNGZQYWJ6MDFRSVIyWUE?oc=5",
+    "resumo": "Previsão do tempo hoje para Piedade de Ponte Nova (MG): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com poucas nuvens&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Ponte Nova",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Previsão do tempo hoje para Carangola (MG): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+    "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOamM0TThsaE9kamRrYks1Uk1HWkpyeXh3WmlISVkzSU9FZ0JzS094ampEVGcxZ0dLODAyRjdJd3dWa0h6Rk9XMEJDZE9QVW1mSkFMU3hhX1NuUk9fdkpvOHJMTGhjMk83bVAtSEVMOWNURzlMQ3V0UmxNNjhZSngwU053YmxHcEFuWUFKN2RpVlQ4TFRmdEQ4T3I1Q2FlODc4THA4QkV6SjRCazlPa093aklQUWVHVE9xT0g0M1FfeFFjaWFDbW5EQ3FKT1RrSkItclhiNHpHSVVJRlllTGxsYnJ5M0dZWVIwazBDNUQ0LUpHN3BHOXJ2aDZOdFh3TUF0RWdLZE5PUzNPOHlXX2NRT01LU1gyVGR6cDR5THJEdzhXQdIBsAJBVV95cUxOZ3QwNkhHcDZaY0Y5a1lfMUZFbjBXLXZBYVQ1Qm5zcXpZYW9XaDdPNmFHT2JsT1F3ZkFZczFIWHpYckJDLWRXMEZVWmNZaE1WZlpfZVFvTldrT1JNRllDQkdIZHBrY0UySDJBdE9zQ0dKUjE1NWdCVUFGenR3ZVhvSVVHSlgxbzZ0MVRxbnV4bkh5T2pQVUhXLUJ6WjNqMV9reFlxQXg1WklCanViMU5UNXoycEFFa2JxUzdpR3FHdHowak1RZnhSYkU0RTk5YmFPNzBjb2I5VFRfTFptQ2d2WEY4UGRrbGNWaEJCMHNsOWx3Vm9BS1BOUllvTllqWGlUVFZsLUFBUTJJVWkxTkU2R01XS0hvaGFZQU9UWnlhd1IxZE1kWVNsRTNtOVNwM01i?oc=5",
+    "resumo": "Previsão do tempo hoje para Carangola (MG): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Carangola",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Campus Santos Dumont recebe representantes de concessionárias e da ANTT para debater projetos ferroviários - IF Sudeste ",
+    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQZk5sTHdCY3B1RXFJOENiTDE2dENYbnlkWXc4MHJ1NHBHX0lmMHF2SWt2bDByZ2I0eG5Pc3Zia1JmWnJBT0dCMW9mVDdEblZhXzVGdUhIdEIyNDFYZzhzY1NaaVNBQlhpVGRNdFpURkdKOUQ0VjZGaGwzYUNReDRQYnU2b1pxbzM3Z3VlZ1dyRkpHSGRkQzVSZDJjdzVyUzRqa2pjTEw3Vm1yc183VDI4YVN3Q2FYUWliVlVMRkJyV2RyUEJVclp5aEdPdWJ4bEgyRXlVc1FIcVZnNmM2bG0xSEZOZXU1ZHRvMW5nRHFlYS0?oc=5",
+    "resumo": "Campus Santos Dumont recebe representantes de concessionárias e da ANTT para debater projetos ferroviários&nbsp;&nbsp;IF Sudeste MG | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Santos Dumont",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Previsão do tempo hoje para Muriaé (MG): Sol, com chuva de manhã e diminuição de nuvens à tarde; noite com muita nebulos",
+    "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPMXVfRlBDa2dnVVBVMmlmS212QUtYMUFFbmRUWjBOWmxKekdZRjZNMmtzUExWTEZpdUxYMmVycDVyQUZTVG12WFJacFEwaTNWczBETTZHeHVNczhHd0Z0aUlOd0hxczJodEtvNmQ1ejFEZkJDdGloSWlObGJYOG5CeGF1QUdwM28wOFF5NjFfekNIei1GaFZqRndJaXhlaHBLdXZOQ3FlSjFhOHMxV204eWtZeUE2dEFjVmJ0NFYyYzdyT0pXSWZ4UFAtc3JwejBsWENZRFpnMzc5eXJBRC11Ym85ME1VNUVXS2t6Z3drbFdPNEMxU094c2lVWlRwQlN5b1BpQ1UwS0hYcDdHOWZrU1c1U3hxTGVrSE9odXhId2tQZGZ1NlJJ0gG2AkFVX3lxTFBRMWtVRUF0eVhwV1ZhUkMtZVJ0c3BISzdBM1RlcGlyOWJCMlVZMkhGX3VLOHVCdkVsX2FSbFlXd3ZjWW5GcGJNenFEaGRLNUtrRURaakhNbXJJSGNwM0QyYkRycDVwSWt1TFBWSXdFNVQ4MzhGT3hxdzNncnV6QnJweE9NTEJQVkJremNxbFR3SVpkV19Sdkd3U05GaEJvbm9rVktvRlg4ZTFFc2FCWTJzM2RMemZRWEVlSDcxRUgtS1Q2cVV2b3h1QTUzLUJUZnB5SGt3T25xcG45SUd3VkpKN2hzRkU3RGFhRHNFOFFkODYyTFRGWTRCRXVqdkhWR3EyY2NHUWdNdHYzZGZ1WUxfQjF3aHVuNTY2N1FkVVJKREt6SWJBbWZpMENLb2x3RUtQSllWMlE?oc=5",
+    "resumo": "Previsão do tempo hoje para Muriaé (MG): Sol, com chuva de manhã e diminuição de nuvens à tarde; noite com muita nebulosidade&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Muriaé",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Em Leopoldina, gasolina em Leopoldina (MG) subiu ou caiu nesta semana? confira preço - UOL Economia",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOTJyR3ktYTZPRmgtdXYwT1ZSSnNoREpGRWZxUzNCbjlMMjNmREk2QlRlbHVxUTY5Nnk1anhPa1lka0Z4M0s3WHhkeDJDVnVSeEs3aVpHb0NSd3EtYXRETXZHUzhTdnl0WF9Da0JIOWwyM3VKYVp0cEFSRm1OczZLdWdRTE9QYWRlVVFlMi1JQ0pXTnhxTGxCQ3ZQeEtYNllRWWhDaF9ISXdHNzJBR2pLak9LZ0J5Nk5lR3Naclc3VnBoZw?oc=5",
+    "resumo": "Gasolina em Leopoldina (MG) subiu ou caiu nesta semana? Veja preço&nbsp;&nbsp;UOL Economia | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Leopoldina",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Em Rio Pomba, previsão do tempo hoje para Rio Pomba (MG): Sol com muitas nuvens durante o dia e períodos de céu nublado;",
+    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNNVNOMXU1S05ORno0UXIwSWxPZHVoYmxiSW83dVV4VzFXU3VQdTFQc3lNcVVXTmhxYlZlSEVQUmhFX3Z0YlpaZzY1OS00c2RrQmFRMHdRdEFubEhSaGIzNFZxdklvZl9aOHZzOGI2Mlc3NUkyazd4SzVZVllJRzVfTUMyREZQc0ZKLWxNYW5wdUJPdVVGaXRhRXJJdjdvanRpN3otdTZQZ3pNOFhUTzNUYThFVERFNms1ZjU0OVdwT3JkOXJYbkF6UDVDTF9IY19xdi1wMGZ3QnhhX2d6M2s3MHlUaEIwWHIwbDYtbGpoUGVEU3BBTC1uUzh30gGIAkFVX3lxTE1DcnNPdlN5Vm03eU9JWnl6SWNZOW5uRWpUWjVKOU0tOFpHZGlDSmNkcFB2Y3pLR0xSenluWVFnMnNuaUJfOGNmck5rVkpXXzBwLW9wOGdITjBObmtqd19mYTFyUnZIcjVKbEZRYktUZ05KUlF6Znk4djRnVjF4QW1NUFlyX2Rid29XZk1ERVhQU2w0bFhEa0M0RFNrdDZaSzlScjJCb2s1Q205a2FpOHFiam81X0JNYW5wbUFDNmdpekludDlia0lFZjNPbXNWV19ncWM2MklKOWE1VUxNUjN3NWRkUWttZzZUTmJuaERyZWF3dXJTQTJpQVFXRXdyV2J1RkhadFhQUw?oc=5",
+    "resumo": "Previsão do tempo hoje para Rio Pomba (MG): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Rio Pomba",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Cataguases: previsão do tempo hoje para Cataguases (MG): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à ",
+    "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNeFIxXzRjajBYOEdGcWpybWxmNGk1VjhrS2RyYm1DekxSYU1jczc0VlNBZXRMRkZkbEM0Umo5U0NiVG1UVjIwc19RNWlFWXJFME1RQlJubk94aVo1MWJxd19jMml5b3E5RU8tUDA0NFRXMXAxRkRYU0NEcTJ4MEZjZzZQOUE4MVZrX0JxYkJJaDZNbnBMVWczMEtpVVBrOURmX2Z5eGRjc0hpNEtpaC01WG85bFVkTzl1bnd5NE9XbGdfNGUyVUl6NFVLbWVKbkRLV0swNE1xUzlzbWJFNUE0Rjd0MkxpR1NWMExMeDlCcm9mNHpnSkJQMUpXWlk3U0UwZzdweDUxRldlZ3dMN3h3UHNUeGZhbi1ndWRUbDU1VVU4aW1XV3ZZ0gG2AkFVX3lxTE44TktaYVZsWnNSZFpwRXMxYVZTLVdlQzNnMmFLMGptaVhDVkZrOGhET05iN2VMTVo0YnlYYmVxSVRKZG5COVpiN29hY0FvQnVnN2dfQVBWbW5BTjR2ak5ldGlydmdQaU9GdTNKMEUwWWNSdHBQN3g5Rm9iYmdtYU1XUVpVVzFQbmo5RHVCaXg2U2JVU3g4QUtLTkp5XzN5R01FbzF1XzljSk5FWjZ3ck02YTlHQzdzY0V3Y0xMNkN6ZEtTWUVGc3pnNG9ybmpCdVZ2WXNnUUcwUUhGVGhkUTNCdWRkeHBHQjI1emJ2bVdzai15czlwTFFybDRPQnZyR3ZNcllzNmpOWkxFZDg0cjkyN1VOY0hSVHVZaG5OaFluWkVVNllzdnpTdzgwX2F1cWY0Vm5SY0E?oc=5",
+    "resumo": "Previsão do tempo hoje para Cataguases (MG): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Cataguases",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Visconde do Rio Branco se destaca na geração de empregos com 1.000 novas vagas -",
+    "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQbmhfdFZIZllLU3JBM2Y1SG1GSS1hWTQ3MGpCUDRvLThad1pQa1p1Xzc2cFROd2ZBaUJqeWZuekoxWElkM0FEWTUtdU1Ba3pDNHlHckhWVk10aWVNSHNJN1I2eVpzME9fUkpodEFlZFNiQlQ5eHR0UnhSMzNtN1RwUU5nUW85NE5PV1g4bUhYaElmd0p3MW1TLUFLOFh0S0VJdlZRWU9QaG5QSlViY0tNT05lNnBnQjRqOXItUjR1OENhN0lfTUV4X0toVjlBQWo2dXd3T0dOQ3ZzSV9GQnBuTjkwb29JLTN3c2V6alI2cURzNXFjTWp1VHBpYmtWSW1SZGJyUXVsX0RBbHdlZ3kxTzNJVFRfNTBlTVpyT1RaRjhOS2o00gGzAkFVX3lxTE1XWGp6X2MxeU5jaldtbG1yTGIwZnFUQWxla0tiR0NBb3M4YjlCYkwxS1JEc29rOWtyelU3YU15TzlWTlBOWXo1aTNMbXItaTBxaWhRdEhibjFmSkVuMVE4dHdxOXlNY1FMRVJ2aVZXSU9HdkFOaTduYm9TSWVoSVNxQ2FDOG85VHJmb2g3WEEyd0ZkMk5GaXJWem9sYzdXclhOWTBlZ1hRbjJCYy1VWFBCLTh5VGc4VEZPNHcwdWpzd2Q4Z2lGamRXemtyMW9fQVV2M2QxMWtRdE9qaXJoend3WjB1OUpmRTVCSGZZcGFQRU5YTkVJVzdVNWE3XzZFdTR2X3RMUTBySFJpWjZXV1VPQjN6bFNucUtPNVJ4MTUzcEhXVWppTGRPVFl6NTdRQWtUcXM?oc=5",
+    "resumo": "Visconde do Rio Branco se destaca na geração de empregos com 1.000 novas vagas&nbsp;&nbsp;G1 | Fonte original: Vagas",
+    "fonte": "Vagas",
+    "cidade": "Visconde do Rio Branco",
+    "categoria": "Vagas"
+  },
+  {
+    "titulo": "Atualização em Cataguases: novas vagas de emprego abertas em Cataguases MG - inscrições hoje",
+    "link": "https://www.google.com/search?q=vagas+emprego+Cataguases+MG",
+    "resumo": "Oportunidades em Cataguases: auxiliar, vendedor, produção e prefeitura. Veja como se candidatar.",
+    "fonte": "Sine / Vagas",
+    "cidade": "Cataguases",
+    "categoria": "Vagas"
+  },
+  {
+    "titulo": "Em Guidoval, previsão do tempo hoje para Guidoval (MG): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à n",
+    "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOTEctZkRpSTZ6VW1yMU5sMDIxcjdtcE9EdDU0QVFtdm1ST3ozOVhRbDlwcHVEeWFKOUUyekFUT3FoSWdrOHY1WXctZmZCTVlHNXY0elhuMVBJVGhUaWR6V3dRU1pUOVFqamV1UkY0VGJWR3NwWFV5cURWU3JTRXpUWncxY25hZXBmY3hsbDdlb1A1Vk5hdzhxd0U3QkhVRzMzS0xLV3VZQWlOYkJ6bnZ6NmhnRm1QUjZFQXhhNm1wUHBqcFlkdjg4VE5ZSWZJWVZKZmxEY2k5OXNCRDF4QVBZczZ3SFdmeDhZTlgyLXFJRXlsYkpKVHdrTU9SVHNpWkU4ZG1ydU9RTzBZSUZjdFFmeUp6cjlrXzF6VmlKcVlmUHM2X29McXB0MF9R0gG4AkFVX3lxTE5wdHJJZHpmLWE1bkxocFZZaERTQm1TWnA1UjdNclBQSUVpeDNmM1ViOFJtclpPWng4dEJFblpRUTZYN1dhLVphRGhmaThOQVR1RlRMT1lodUJfX21DNzA1MnJwM0pSOGFmYUF4dm5lNndyblZGNE1paGNXZWFEbzZXVDJzQllqMDhTRUtuVndNYjVUMGcyQzRsbHotcEVwWDhxN3Q3UExsMUxrQ1E0clUxY0dVSHZya1hRUi0yUks5QXpueHVrWUo5NXhnMUI1LUJtaGRwVlJGY2ZvWXI5aWNtdEJSMFBoa2JfeE1FenJ6NEw5bmJ6R0l1cTdxSThfak10V3pGckphTlBoQjBZVFlWcVExd3dod1RIUDgteTlUZG1XcThTWFJPV3ktREdCOGJsRUd2OUIyVw?oc=5",
+    "resumo": "Previsão do tempo hoje para Guidoval (MG): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Guidoval",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Processo seletivo Muriaé MG: inscrições abertas - Monster Concursos",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbXh3R3JCNzZGTVJ5RkM3VVcxS0U1d3hnYXlCRmJnY09LNEVWTGpUX0ExS3J0WVlvdm5Jd1hKTlpFMGNTS3R4QTJPLTdoeTVYLXVreDUySloxX2FGaEZ4UDBNT3N1enNRU2lZVmQzZThtZ3YybzVTTTdZNzRWMFkzRG5YZDVGZXBRaGtKV0VPcW8?oc=5",
+    "resumo": "Processo seletivo Muriaé MG: inscrições abertas&nbsp;&nbsp;Monster Concursos | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Muriaé",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Previsão do tempo hoje para Viçosa (MG): Muitas nuvens o dia todo, com aberturas de sol -",
+    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOdjZGZHBqT3ZLNExyT0NsTG1MWU80UDkzRVMxMUhWc3BXeFo2ZjZoV0VDenRmeTBsM1J4U0tjWHRtaGJISm55ejMyWkFkd2xyYy1DYUE1VDVqMUlXVFhrRklHN3NVMXUwZEJHbGhvQnFtSmhzeGF0VjZwV1JzSF9hNXRBQW5hVTl4em8ycU92TE5XTklJSVgyOTkyd0gxMUhsMFkzdml3QVllZlV0cTVfMzBnc0p4QXVqTFp4Z00xQzRXS2Z0R09SUWUzY1pmRURaNWgzXzlNT18xQVRGTmNZZGxla2lVdXZxb0hQeklNN3k5eWk5VUHSAYQCQVVfeXFMTm4zQ3h3ZWxOelozbHJxMWMxNUFpelhPWUZLWkNOVmxFQWNhVFk2WjBHM1lSZG5pX3B6Y3dfSEI2d2kxQmptUXpoc1hpeGpNSkdLU1BzZzNNeTBKdVFIaEhad0NfSFJUTGxmbjJfVEI4Z3c5NzZPSFQtQktETFA2UXQzcnhhcHhBMG9HdjdfZVJlUXV1SXdseGFNTk5lTG1fSERaeExzZ1BpNlV3U2VxMlFpbjJzRGJEMWFjdjlfdTUyRFdlXzA3blpBcmFSWkZyblpCdUUtUWFaT2swVy1QY25GYmx6R3hZV3dtZkR0VTdkNGgyN3h2aEVjRG9nMDBiMzY5ekQ?oc=5",
+    "resumo": "Previsão do tempo hoje para Viçosa (MG): Muitas nuvens o dia todo, com aberturas de sol&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Viçosa",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Atualização em Brasília: áudio: Senado Cultural alcança quase 1,5 mil visitantes em 10 dias de inauguração",
+    "link": "https://www12.senado.leg.br/noticias/audios/2026/12/senado-cultural-alcanca-quase-1-5-mil-visitantes-em-10-dias-de-inauguracao",
+    "resumo": "Desde a inauguração, em 9 de dezembro, o Senado Cultural - Senador Eunício Oliveira recebeu 1.473 visitantes. O espaço oferece a exposição Senado em Movimento: 200 Anos de História | Fonte original: Senado Federal",
+    "fonte": "Senado Federal",
+    "cidade": "Brasília",
+    "categoria": "Brasil"
+  },
+  {
+    "titulo": "Previsão do tempo hoje para Miraí (MG): Sol com muitas nuvens; pancadas de chuva à tarde e à noite -",
+    "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQMGRIb3l4c0RPa0RVQU1vYks3VWs2bEF2SFhrdWtHbzVOa1Q0QUJJMEs0RHR2TnRIaFBTbEhqQS1pcVNBYWxDeEZhOGJvUjlEWUVqWk9PcDBseGFFMVpuRVFYMktMYk1mSDNuNm1qekVaYnJxRzJNN2xMUFFxY1poUVowMEtJSS1tRTdaNW9KcFdOMk9VcmVPVXk0NldrQWk0S2NYbGhXR1Bua09pY2hySEZJc0w2dTAtUTJ5MS1UaC03Z2xldXhiU1hrLU1raFF3WWpYQWRrZDZlT1g5UDlTN0RvOE9zZWdQWW1qWVd2T1YzeTc3QVBwMlpRSnlXbjlYMGVGYdIBkwJBVV95cUxPMlBHamJQeUtsbmZsYVR6WlNaLWluUFVlRFBqMWZ4bGZfN0VwSEZrX1RISlFidGoxOFNfOERTOFlMTnBzTWZIa2NBVGpLdnpneWdNcVhNUGtCWnZBY2RHTFlxQVk3dDVtYW9DTGRYM1NydktuYnFuMXVseVR1NlowczB5c3VuRGRCT3dXQmNzSXVKNmYtd1VwZjI4WmVPVVFmSzdyN2F1Qkl5aGUyTkt5Z1FpTE9aT2d1akQyS0g4b0E1bjFROFFJWGR6aWZJUDRDTkdwbFdrQTFzclBGVC1aMDhDcmtfd0FaX1YtaEdHazdTMlFhVnpmb2h4bUhNeGtGVUdpdjZMNGlsYzZ6TXBhM2I0NA?oc=5",
+    "resumo": "Previsão do tempo hoje para Miraí (MG): Sol com muitas nuvens; pancadas de chuva à tarde e à noite&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Miraí",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Atualização em Recreio: prefeitura de Recreio MG abre processo seletivo com 4 vagas - Qconcursos Folha Dirigida",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZ0tGQWRNbnZiZUVlZ1JRRnc5QTBuVjdOb0FCU3hlU2IwSXNkVW9sdmtGbVZhYnA3ZEFxT2FoMFJvUmJRQjhTLXlZTGFEOGU1Zk15R3VoNDdFU1ktOS0yZ1EweHdscm1YU3pWOW84dG9YaV84NzNRRzUta0R5QWRZMDJKQmRFbTIzUUc1cnF6alFUQ2pi?oc=5",
+    "resumo": "Prefeitura de Recreio MG abre processo seletivo com 4 vagas&nbsp;&nbsp;Qconcursos Folha Dirigida | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Recreio",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Ponte Nova: previsão do tempo hoje para Ponte Nova (MG): Muitas nuvens o dia todo, com aberturas de sol -",
+    "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPbHBJcUpWcnJobGJ2N1c5RGlwQXBra2s5RVc3bUxhZkFZWktoVVZGbVljR0NOZ2hZejJrbGxPOGZkQldBUjBKQ3J2cnI0NlNMV0xsTl90b2lFcDkwQVRGcUVka0ZrU1ByQkNwSXN6VGItVWNUUl8weEFwSFdDS1BuemlZTVdEVW5HQ0RQekFITURRb3lfVVBxNVNBdzhZUVAzdzd5M25CUl91dHhQbDMyLTZVa2F5TlRQQTdVN1dfSDh0SUUtNjZ5eEd3RVd4eWxCd2oyMmtwNk9CbDg0X3pEOThJT040OF9wdW0tNDBVTk51OV9WTXhPcmtRdjRGUVZUWFhYOEdiMlROa2tUcmtVaW5Rbm1BN0pCb1A0RTg5d2drRjd2OERraFpBUlNNQmVO0gG_AkFVX3lxTE02ZDRubFFMV2lDTWx4UzVXd1V0dElnRWJDNVNGZkpsSWhkYW1WUm1fbVduMzl6ajdTaV9iU2JwY2JqMWc1MDNvREF5YkZ4WWxTM2Q4UDI5MF8zcTY3Ym9Nbkw4Y1dndlFIN1NsRkNkT21MbHp4aUFrSVI4RVZEUkk2aERQdkVCbV9BVHlqdXpuZWhwc0JoaGRhTWlQeTZDZGQ2ZWtobGJXTGp4QjhIcHdrTHZaQmo3eEk5R2FEU19hb3V5R2VLcURwc3RTM1psc1p2Yk5tX3hrRnJNc3JyU0puRDRteDJPUHVfQnNsU0szOWVkeHZ4cXo0eDZJMThSQUpvOGNvRXEybjVnWVd5cnNITGVNbVZOdGFfRFNudHZ1dFdTMFM4SDd0Q0pjME5UU0xwMktrOTRJS0E1NjdLUDA?oc=5",
+    "resumo": "Previsão do tempo hoje para Ponte Nova (MG): Muitas nuvens o dia todo, com aberturas de sol&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Ponte Nova",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Atualização em Além Paraíba: previsão do tempo hoje para Além Paraíba (MG): Sol, com pancadas de chuva de manhã e muitas",
+    "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQSk5XZ3c2N0tucjFNVlVUa2hmb0tHUHFCMWJhdHFjQXZSbHp0OGttV0N2WU9zeTBXMlFoYWdwS0Q2R2pyUzgtcEpLSjhoa2VEZ294UWNfLVY0N1J3WXBTekZwSXF0X3NiQXFRbE9mb2ktU0k3NENGY3Z5UlNMekR1R3pubzh1ZkpnZ3NIV1pibFhqdTl6RFZNQU9FVjVRVERlODlkYl9ydFlFb3h3dHdQY2VBMXE4M3lhUEtxSGd0bk1GTnY1cWQ1YW1aVFAwc3owMWxhb0xZNURjZ09QeVdrd1pXdFAyQzNWc1ZiVTBCdVVkNC01Uy1oYWx0Y2RRTVhNcTlIU0xNU3JoRlZDbkV4Wi02M0tvbkFXdUhFY1g0aklvckQxWFVMVlhR0gG4AkFVX3lxTE1rM25jWTEzVHNpR09XdkFEZ01FUHU3eC1rWW9YRU5qR0M1SFprV0dXR190ZXljWEJ2NXROLUdhNFlzczB4WHJ3MHVHTVVOWS1DQU9zMFh5VHpiSVNqNnB3ME9fV3F0bHdTRVZidEVvdTVUbkd3X0NzWWQxOWdXUWhoZU9lZmZlQWxDMEZta2dsbUFoUXB0Y25taGZKVWxhVmFFeldueHVkaXhGcVllcndKYml3VFpGLW1CQnVYd3M4bVp0QzEtY3NSLXRTUm5kR0FGYTFaazhRS2h5RVV0dFlhOGtJQ3BMbDFXZXllcHlMLXNlaEdoZk5RVFpleE5nRVFfU2tMaG1KY2tuSURIVm9kcmQyU0Z4dHhLd2xnNGlhcFQza3oyV0k1X194SGtRc0phYkdtTUozSQ?oc=5",
+    "resumo": "Previsão do tempo hoje para Além Paraíba (MG): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Além Paraíba",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Zona da Mata - Pirapetinga: previsão do tempo hoje para Pirapetinga (MG): Sol, com pancadas de chuva de manhã e muitas n",
     "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOOGQ3SEJLcTJkNGpFcVFEY2VsM1Jva0lza0ZVSFhCbTc3bWVxdVlmSkZ2Njd1aWNzQThsaEVsbjZnYnN6QlVJLTJ6TDFIYnF4VTNyZE45STRHdy11ekRiUkt5bnZuanJteC01WUMwSVlHa196YnRkUHhEczdrWG9pb01TUTQ5Rm9YcXJyUEYtLTdFbmVrSGtZOHpLWlB2bkNtQVBlXzQtaXhIXzh1cEd5NGR3Q3lJaDJ3Z1RQMUtOd0JZNXl5WlJ5eGJ6dTVfTVg3WnlBYWRzUFg5ZWs2blpkUm9jRW51Wm1uanZobU51MS00dnljREpLcE1TZHZsQktYd3lFTjhvREcycXY4cEVmNk9hTzBySW1zQzBKQ0dtX1FSdTZkZ2pxMNIBtwJBVV95cUxPb1VQSElJUEJjcElZdTVaNEdUeFhMOUZLNzdPTDJSMkRxcEJzTlhzS01oUFdxTDVwWjBSbVVtamFjSkpYeldOT2JwS2g0SlNNOVYyMllqcVBoS3FSSE1uWlFNb1B0VWFfSUNLMUdTcm1yWWp1TG5mYU5abjNMUGpHbkhoUEx4b2d1Sm5xVEVScmQ2MFJCX0ZMRGs1SndnejRFODRTX2lMb0MySDQ4UXdUOGtLODB4N0JHeEV1TktWTXdmZEVpWHZ3RlIyLU5mbVlWQ1pkam1FTjJyOTlKWGc3ZExPcnlOZm5fUmZIYlR0bGtpQl9HVjRVM0pWT2l1RDd1U1FUbjAtNDRVMVM2cEFWNU0zRHBrLW9yRC0yZUMzLTk5dTBmYmpmb0lRNTBjVV9sdUgzSjlUUQ?oc=5",
     "resumo": "Previsão do tempo hoje para Pirapetinga (MG): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
     "fonte": "Zona da Mata",
@@ -840,20 +592,260 @@
     "categoria": "Zona da Mata"
   },
   {
-    "titulo": "Em Ubá, previsão do tempo hoje para Ubá (MG): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chu",
-    "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQVGp6R050TGI1LUQ0OHJQU3hMTFpIVmxfdnlRVVBjUERVRDlwVnBhcWxoeWoyN0NBQTd6cmo3VVBwb0tEaklaOVhqMG8wekE2eG9RZVFDN1VOTS1BZVpYVENiSkhTXzhQLVR1VXYtYzZqNGE5eXA1ZzV6by1zVHJ5UTJTWTI1dVd5N2xYV3h2SktvWkVqUDhuRzNoM25VbUFZeHFUUnRuT3BqNi16VFBVQi1OMF9PdjNMNGdidkQ3RG11N1ZtZnY1REpTUFlDYWRXcXctekRBdjhGRDNQV19VSlVIS3l5Mjl6RktlenFKZWw3enZRYmFHdDVnV0tQWDFIZGhxWVpfUWl6c19pWkFz0gGeAkFVX3lxTE5zYjdibEdKZEZFbkNuWUJ6aDVVN1Q0Y1JwTkFnR1RrVWpHcHJETjZvY3hLTUpqaEluS3BqZHFLVjUzSVRzSkE4NjB3ZGI1UGhIbzhUclVMN3hqQUs4eDEwNk1DNkpTWUpHYU1kUUptQ0R0RUhLWHp3TkZCU3QxNHdvZlE2NWNrSWQ0UWpJU0dhTGt1VWE5QkZVdWZDTlhHY3RLUFJQMnE3S0J2Umw1dzk1X1Y3d1h2N3V0REhHOWt5VTJ2cXpIYTgzWWx2YlduQlJTVnVrMEtiS3ZMUGY1NmhOX1pnVjF1WGxWUy1PalFIMjFDNlFQMk9XVldCQ0psYW1SOU5LTndxWmxCTDJLNUh6UXE1ODI4TndUcW5oSVE?oc=5",
-    "resumo": "Previsão do tempo hoje para Ubá (MG): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
+    "titulo": "Atualização em Juiz de Fora: vacinação contra a Covid-19 para idosos retorna ao Serviço de Atenção à Saúde do Idoso a pa",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9pdTZZTTc3NmFrX0lfU0FBeXc5ODdoMy15QzNWTWFWcWVXQzQxMWxqRU5oVzVCdkh5ZmNTejR5QnB4ZFRmbEtDaEk5bXdnT3JGNldiSzNRWGhybURLa3ZKd1ctOS1zUVBKem9kc2NFdmhhbGtfUkpubnoxMA?oc=5",
+    "resumo": "Vacinação contra a Covid-19 para idosos retorna ao Serviço de Atenção à Saúde do Idoso a partir desta quarta-feira, 23&nbsp;&nbsp;Prefeitura de Juiz de Fora (PJF) | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Juiz de Fora",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Previsão do tempo hoje para Tocantins (MG): Sol, com chuva de manhã e diminuição de nuvens à tarde; noite com muita nebu",
+    "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQQm5IalVIM1ZGc0dRVDQ3c3J2Zi1XREMzVkpBNmhxc3U1Z09xNGpOb1hLZ2NNakY2U1RjckNPT0RSTHdITklZY1ZyczZocHBOTTNQZzI3VG5rOHVMbkZRbWt5U0hKZm5PYmFoUGpna0hxY3laTnZRS2VYNmhhTnVnSm1jLXZnbGxZZE9oRVAwMjdSMHFwMk0yNXZZdlVqeG5lZEl1eTFpaTVETjBuMFRFVk9GeEV5aEF6QUtnRHRRRnEtSzd5dkFzTmNaUkExb2FoTGwxVWc1VnZJQlBmNUVzVFhVdjFtNkZNRGVDRkhyb1VfSjgzc09OeVFZc2pCaEtPbFFPSmJjSHpQc2Y3Ui1ldmhHR3hUTWFwUDFna1JhenAzTHYzdDVZdFVOSdIBugJBVV95cUxNYnF6bWJUWFgxRnUxbGwzb1JaYXJJaTdkMkhOc0w2OEx1Slk3YlNlYzZkZVZxYTdFa2NvQjVaZmhtQ0dHeHlEajQ5VkpnTGdFNE53TFlmXzREdG1XX3BOVk00WjNOTWw4RUpFblM5VFZKVkdBb0NzdUtIOHFWZ2N4Zkc2ckxFam9UWHN6YXl2VlRCTFpxQy1ReDdNZV9qaDVyWjJSLUZ2b01RckdsdFgtV2JvX29KendnRXdFRWpaZ1VjR0FiNUR2Y2tkQkVBWWZodTdEWHFhTGdsYk5YNjljSkZNOWR2c283RHZfNHNjVkxWZnJ3dUNkTVVzZGsxSS1uYVhnWllmaG84ZVI0SFdjY3hjLUM5SHpEWDctblZ4V3JFQ0xfOV9xNzV4UGJGVHVLRkMybGpxX29BUQ?oc=5",
+    "resumo": "Previsão do tempo hoje para Tocantins (MG): Sol, com chuva de manhã e diminuição de nuvens à tarde; noite com muita nebulosidade&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Tocantins",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Previsão do tempo hoje para Patrocínio do Muriaé (MG): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à no",
+    "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPY2tHVXB2WWNNNWtKZDZxZjZtNTlkWnpuYUlpWHFTbHh1NFNxWHNLQTRiYk15dThWeWJWX1dKZHRER0lyOXlEX0haVWlGb0c2MlRQbU01Q250ZmxMeUQ2Mk81b2VZbDdWQ0hsck0xbGFOY1g4d3hUeFZsYnlKWnhNMzJqZUJjLWpWWjMtTWdCcDc5b3VMUFdFTm5ZemtMZjAyZWh5T3c2QTQ3cnB2a2ZXYnlwMlBtUGZKQmdqdGRPa1I4RzBXWEhpeDVRbFB1RGVreGZfenV5djFMNEEtSnJiSE5CdnNndmpPZFRrSERieVlGRk82WTlZTE1sWXdRV1JfNVVUc2RLXzYwSlMtbm1KNFc3Mk9TRmxxaHVfcnB3cDdrTjVfZExhNWpIaEtvdU92MzFjZNIBwwJBVV95cUxOUmxhMGNCNTdUTXNISFc4aXdObExjUmlBTkN5RDFrc2pTcVY0NE9udHk3RmtEQTlKRVUzQ1hnQTlvcy01eEFjcmRNbk9RemE5VFZiR0IwWnFkdzk3Z3MyOVE5Q2RfemZJSUZvOVg3NkF3eDF0cnZZSTVEUWVJRlZZcTRFT2JvSVNsNWE5UXdiay1RVDY0RkJCaTVjb0M4ZTE4cWtpUFNxTnp2X05xM3VUbjlYZWVYN0gxVWV0eW4weWdsaEpjY2RhTzhaU0VJblhEQnVUeFdRb3pNUFoyalpQZlM0eEo0clR1a1hnSFZjZzR6QjZha1JiWm1pLTdRRFJwQVd5SkgtVnYta3VYb0dnb1JIOUpCaW9FM2JLT2hCbXNWSjNQSzJ0QjlodlhpYnJ2cVVsR19jUWNFYnJQRl9SaVg2WQ?oc=5",
+    "resumo": "Previsão do tempo hoje para Patrocínio do Muriaé (MG): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Muriaé",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Prefeitura de Santos Dumont - MG abre seleção para educação e diversas áreas - PCI Concursos",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZUZDY2RQVi1YNWxmcnhzaTBaR0pFdWg4STZkcUs5TVBUX1BTb2dENE9yR25VUE9lUWhuMl9uTVVicWNGYnk0TXZxQjVuaUpBaEh0X21WRUk0eTdYSVdQZm5acXcwMlBDY2h0VkllNktEZ1d6RnpUdF9Qc29pdlR3TVhFWW5aRXFMdHdrSUhNT3BQcWlUNF9PbmhjNmhZckpBM2Jyc0R1Y0Z5akZKT2p5S3dGcld4Zw?oc=5",
+    "resumo": "Prefeitura de Santos Dumont - MG abre seleção para educação e diversas áreas&nbsp;&nbsp;PCI Concursos | Fonte original: Vagas",
+    "fonte": "Vagas",
+    "cidade": "Santos Dumont",
+    "categoria": "Vagas"
+  },
+  {
+    "titulo": "Previsão do tempo hoje para Rodeiro (MG): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo fi",
+    "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPNUtPblhNV0ZJWElqcEJNdGFkSThkclN2R3MtTElZRm5uaW1XTldNREFHZjlfSF9MTmMwcWlpY0o0SUZDd1VNWGVIbmMxamxEcFh3aERfUGNHa3ZpeUJJWTZScDRoaWpBb3YyVjZHRHBFNV95WTV5akNBdDQwVzJQX0lzWmU0cDFDYkQ1eTVDTkFSYUFZZGhCRmc4dTZBSXFtb1FuSWtlcjdIaVBKekFnaGVUQ21feWJ3aGo4RFFBLVZBRW1SYVBPaE1fcjMwVHVMRFJuV045RVZNZFozUnBSVEtwOUNtMEpCcEpJbU5rbG1acDBqbGN3LXF0dU9BQnJKenAwbEdmd3htWkExMjVrcnlrNko0Q0ZZRHdrV1Z1VjAyakFFN3o3NtIBtwJBVV95cUxOdVk5UTJHUVB0SzZ2TDRNSHBhM3lreDI5YWtvMzhCanJIUkZ5dDI2VE55Z1BtQlFqb1E5NGcxYldjMjdpZFlaYXN4Qm1NbEpfUC1nVWkwdkRPaHhvcWlGcUVzYzRlSGo1Rkc0TGt6SS01MHFTQnkxcXRfbi01WDlKbTFaYV85VmdKZGVxdmpodGU2V2VWZ0otM2lVa0s1Mk9UY3dsOHljY1ZPLU50Z3ZPNkNSTG0zV2tHRWxYcnZZWGNsWjJWa2dCYkltYkpJcUN2M3BuWW5haGktYnRieUJKbE9fTVZpRldJaFdVUWJsTGU3NHhvSkY0YkJTdXRiRUlZYmVsT1FZTGdkU1Nhb3MwSy1uQjVMYkhFMlMxS1c0R1BkWllidFJCdHhSbkwwVkVPWDgtZXNhNA?oc=5",
+    "resumo": "Previsão do tempo hoje para Rodeiro (MG): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Rodeiro",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Previsão do tempo hoje para Itamarati de Minas (MG): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noit",
+    "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPNGRYQW9SSTB4ME54TG9EdWhKbGE2elJzT1hQamtRRVdPU1gzd1gxZUVTdVNTWXdFSHJCLU5yRmhnNERWUmNjNjdTdW5aWGxTcWVHVUJpcXY4cGx6MXZqOGR5WGlLSnI0aTdpeURiX3dxa2ZIRmdoVkRhSTg2SlRIQjY1enpNblI2YVNIUjhLcW5wbVBDemI1c0JFS1ZxbVBxU19zRjNBOUZzLWtvZ29jNDB1c01pTEFveVNFejBPNUFPMU80ZTcwa2dBSzQ4VUJRbG9UQWtzY21MYWlQaWZYWS03R2tlSXg0X1VzYWZrcFh3d0haQ0Z3aElERFZENGp3M2tWUTgtVjRLVi1JYjhtTG5NSXFEc2Jld0lSR1NfeWh0UXBfdEZyd0hUQ2tjRDU5ZVHSAcACQVVfeXFMUDhPd2E0emotaTEteGhFdWhJdWVWQ0tZbWMyeEhnX3JJNS16UTlxU2UwcWROblJTZlJVQzM2eHpFaHdocnRFNXVjMlZZamtnWWpXNEVOeUVfS2tJazBEQXAyLUNFOC1xRUVibXZ5MW5nMDNGZm9uaG5Fa20yYzBSR1FfYnJkNFgwMkxZUWN0RHNFYzB4WE14dlppeHl2bV9FVkVMWmRPQzNfZ29EdmpUOGhvT2p3V1dPZy00SHkzdUFwajk0Ny1BTkxtZU11Z0ZDTkw4TmJxa3ctZmxjY0tBeFZybk9NZ1ppdnFUeDJlRlZuVVV1WFJ4dnJrZXNwTGItbXlXUnkxZWVwQThyZk1aU1JLdmQ4Y2swM3FWRnI2T240Z2xCTjVocjBZcjdjVkhmTzIxcUpTX1FRX2dwOE1TenU?oc=5",
+    "resumo": "Previsão do tempo hoje para Itamarati de Minas (MG): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Itamarati de Minas",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Atualização em Leopoldina: concurso Prefeitura de Leopoldina MG: IBGP definida; 150 vagas previstas - Estratégia Concurs",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE80V04yS0NsdTZNbkRpYi1yTDE2Z003LUdSdlZuejl4aEthNUoyckFfek4zYmQxQUlCb1VaWW1POHEwYTNiaTVtbjR1YldVUXg4N3ozT1FBNWZqdnhKMVJReHdpNG03SVcydmR2bnZqUnNMbzllM2h6eTI5TdIBgAFBVV95cUxOMS1xazNzWUI1Q1lZQ0NiNlpfTEJ3MjVrYl9OTXNnSDNoQU5xMVVRN0UwT1lHbGNidzJaWVVZUnNCalY0OHZHX2xmRWRkNnZqWTlTbjFnV1ZVQkM0d211YXFZN3UyZEY0NlZobUlrUW1YQ3RBYjRRaGFPVkRSZWJrag?oc=5",
+    "resumo": "Concurso Prefeitura de Leopoldina MG: IBGP definida; 150 vagas previstas&nbsp;&nbsp;Estratégia Concursos | Fonte original: Vagas",
+    "fonte": "Vagas",
+    "cidade": "Leopoldina",
+    "categoria": "Vagas"
+  },
+  {
+    "titulo": "Zona da Mata - Guidoval: previsão do tempo hoje para Guidoval (MG): Sol com muitas nuvens; pancadas de chuva à tarde e à",
+    "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQOWg0ZElxU2c4Nlh0SHo4VHZZdGEtSEdQOWdZLXVueFNRUVN2T3NqV2VPbUZfRkJ6V0wxVlFxcXhLanlHZldNbXFvZ2FMU2xtRkZJM1Vib2NwWmpDRHh4UmdEM0VoVnAwb1V2MjhZNWlsU3d3SEZlYXhabVNCS0ZxT3dOLXc1cTcyMEdqckFBUjFUVldtNXpsekQ2N3ZUcmthcGFEcVB1OVlCdmlvcW9CWEVybGc1SzQxQlo2WENSekhoVm55dUlOdTBPU3dhRFczU08zV2tsN1paOTAxRUUyVk1PdmhkeEJuNGMwdllDcXRSR2REd0hVX1lQd0JvbkhtdHBUZ1FabllyNHVwVnlpaVY5cHNnalF1X1AxM2tyYjDSAa8CQVVfeXFMUDN3eVh0cC1rcDNjMF95V3BCUkpzWVVxendiT2JaX3R1OGRld1NYdU05TGw0cmNnemRMTXlfa1RRcnVQUnQ3VHpxNWVMdGE3NFBBbmJLWlR5SG8wcDVGNlAxT3NzZjAzWXpOQktSU3hDSldMa25aRnFxcVNpZUxYcU5XNGp6Tm1WVm9VbHc1ZWswX0liaGF3YmwxOE42LS11eXFDT2NVRm51RlEzdEgtTEd0eHdzV243QkpQNjlMRXFzZGZud25PYnRDT3hWZUlPYng4SlRvc0JNV1lHMG9MLXBiSUxqcmszWFlpZHJjTjhubFFHdXFOUWpKcnB5ZEQ1aTdxaEFKRGpqYlBOcGpnUnNsNkRLd2MxdzRSZ0cyQ0hjb3FYeC1qSmstMHJQWUdv?oc=5",
+    "resumo": "Previsão do tempo hoje para Guidoval (MG): Sol com muitas nuvens; pancadas de chuva à tarde e à noite&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Guidoval",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "DM abre 20 vagas de emprego em oito cidades de Minas Gerais com escala 5×2 - Diário do Comércio",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFUmhkMlRvaDM5VjRBS3d2bUo4RFc4MHcxcUx6MUlxQVpfaWI0YzBNYzk0bWtTeUZMd3c3WFVkNWtYUk92Z29pYWlqN2JuTWhieW9nRTFTUWxmZTRmbExWekZJaWs4WWpPakpKUg?oc=5",
+    "resumo": "DM abre 20 vagas de emprego em oito cidades de Minas Gerais com escala 5×2&nbsp;&nbsp;Diário do Comércio | Fonte original: Vagas",
+    "fonte": "Vagas",
+    "cidade": "Ponte Nova",
+    "categoria": "Vagas"
+  },
+  {
+    "titulo": "Grupo Energisa abre vagas de emprego em Cataguases, Ubá, Além Paraíba e Manhuaçu - Diário do Comércio",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBHX1hmOWllMERNdGFRcXhmWElDa29aMGlKeUdNOWJ2cEl6aFdiak9DNjR3eFhFQ2gtQlNvTmszNl9aXzdWVWI4TWZwb09RZkxVTUdQY2tDaGl4ejhVYnZnS284SEFfWllsQ014QTd0N3dYb21FNVFF?oc=5",
+    "resumo": "Grupo Energisa abre vagas de emprego em Cataguases, Ubá, Além Paraíba e Manhuaçu&nbsp;&nbsp;Diário do Comércio | Fonte original: Vagas",
+    "fonte": "Vagas",
+    "cidade": "Ubá",
+    "categoria": "Vagas"
+  },
+  {
+    "titulo": "Atualização em Visconde do Rio Branco: previsão do tempo hoje para Visconde do Rio Branco (MG): Sol com muitas nuvens e ",
+    "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNWHo2U0ZBYTZsUjZRRGt2N2ZZZG5xX1pYYkduWVBhSTNPSXZ2Z0x5WWFOSDF6UmUteExXVFdhS1EwOVg5NWFZS3dqYTJDTVVNWkxHM0V1YzB1SVVBX1VjalpOTFlCanJiM19KaVFLanJrSjBTN2xncjdJaWtzemlBNDBZU3ZrZUtIb1lJV1lNWkxYU0NrVXVGWV9FMXI4NlhPZDVYcGVtdDFlVDBLVXM2S3hBcDNySDdOa1VzV0FmWDhyaks2T0Q0ZzNub2tqWlgzMWNkLWJocXRqa0lzRXFYTFJRT2ZlNmJIOEd6TUlsc1NLLWxvajdVY295a2RkeU1POGZ1Y3RYWkRSMUlsazhtNHFVa2ZNUUVYOTlRZDJsNExoZXEySU12WUZNWDRac29aRUVv0gHCAkFVX3lxTE85R1BXaUtmaUxKXzBPcXl2amtKa0ktbVFQcUM2UHBWRFhQZ0N4cGM0Wko5U01TTmhiVG4wVFBic201Q2FnRG1xOEIwRDRXRzlVU05qZmVvODRTbjBfU1pzUzdyLVNvSVZobUZYZWd3UDVqWVFnT2VuV0dyQ0FsekdKSV9RMW1Od2Z3TXpHb3hacThXMzROOWd5QjNHaVd3czNnNXdHYjRWbHIwUmw5MV9oMnNKV0ZyVEJYeDFVWVAzZEhKZmlFeEdGejJRNWVDeENIcElhZFAwUXN5akg2cnN3aWVJU01uRTZjYkVBdFBjWEhWSW5wX1k1Z0NVV1E1ZEZUdG1qWkdQanAwUzlJaFpYZ3B6NE1PdGEtTWgycjBMMjlEOXJnVkNJV2F2bGdOYmVZZUhfNjU1VzE2OG9UZjlMQXc?oc=5",
+    "resumo": "Previsão do tempo hoje para Visconde do Rio Branco (MG): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Visconde do Rio Branco",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Em Palma, previsão do tempo hoje para Palma (MG): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, ",
+    "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNVWhvYXI3ajAtam1FZm1WYW5Pa1VEcEFON0ZBMHVfOXFpSGZJLXoyT3ZTWWhvR2x0bXhkREpHRmtCYWJHRUVoaVlfWF85MzNhQXExODluQV93cnotQUJYc0ZQbHZjaHF4cnRVZ3NIbVQ2TmZUY0JQWWVSdEJXRmx1dm5FRmJpMC1NUlVLa3NUbUN5STQ3QkU4OTA5cmM4SkxLU1p3MUttTnN4bGd0OXYyNDEyOGY2VFZSaUQ4TU53VnMtMlBGLVNMRmpIQTNNWnpRWVluaEh4bHF0OUtDLXREelh2bDJjS1g1M05sQVlsMmZYdW1YTm96N1F4eVd4SGl4cmxxbEVMbFdhVkpsUXJkcWNxdllTM25hRjZKT2NqdTfSAa8CQVVfeXFMT20yV0dkVUtIWGpXMkZkSTNlSF9YZUFFUGt5bURpYW9aNHRoTGdNdmNXYmh2R1RmNm5ZVHZXc1FueGgyVWJ4dTR6cmVwS3Y3MElNdmMyMlg0cVVOX1lVMUpuSTBCdHAzNTI5NDVxT1czd0ZSZmZ2dHh5TU1KSHNUYl9mNUI3ZGo2RHUyS2ZmUWJKRDViNjNaTTk3dEpIUjNWSnU4TURMaUtCMHRWemVSRUFYUFVvb1lNbExicjI1YUx6VTcxdzNxbUNta0JTVEg3YVVJNnZNNEJlX3pZV0dkTkVVcWFySFFGSVBuZlNmV1pFSE5OZk5xZE1qdFo5TGs2SUJQZHFoYXZMZ296TjBRcmZ5bEthcTRuQ3hPWDJmcm01RkJhVXhQWkFRcUk4cGJr?oc=5",
+    "resumo": "Previsão do tempo hoje para Palma (MG): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Palma",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Zona da Mata - Ponte Nova: ponte Nova (MG): Lula é o mais votado no segundo turno - Congresso em Foco",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcmxhVWt4OHlkbEJhQXpwSk40Y09oSnhJVHJvUkJudXMyd0kzVWV5a051aEYxNmthUHM3Qkt6a1pIVExGSTgtUlNGLTM5eTFaWmttaUZ5MG55Qjk2cjNBRkUyM2JlMjJ6bzBmT1RTMlRpVVFibXFqOE1UVENMaWRod2xZekV1Qm84T2NvUVBQSS01NG13anZSdWxERDA1eUU?oc=5",
+    "resumo": "Ponte Nova (MG): Lula é o mais votado no segundo turno&nbsp;&nbsp;Congresso em Foco | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Ponte Nova",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Zona da Mata - Laranjal: prefeitura de Laranjal MG abre processo seletivo para dentista com 1 vaga - Qconcursos Folha Di",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQM3d4QUZlUHFHRkdRc0l3ZFBDV1pvTjZRNDR1MTlZWFFBb2I0alBlenRJNm13TFI2blhTaGNIT2dqZFlQbXJyNk52bHdPZV93U29SMFBsWmY2eTdlUFBLcEhWeFphV3d1aGg5bmprYlZCWEZCcDlRV1FGdVAwOXhhVE8tNFpKQjFyQmVMWVRzekJSbmo2bFNxLWhKNTNKVDV3OUhRUE93TQ?oc=5",
+    "resumo": "Prefeitura de Laranjal MG abre processo seletivo para dentista com 1 vaga&nbsp;&nbsp;Qconcursos Folha Dirigida | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Laranjal",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Pirapetinga (MG): Lula é o mais votado no segundo turno - Congresso em Foco",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSHY4RENVQVBiTHN2RmxINVJ2RGZQRVhIQ250aFMtTzN0eVRCb3lQRDNVeHM4b0M4UmJKSTRZY3ZhRk1NX3Bfc05HTk51WDR1aExheGJpTkdOYlNnTm40VGNBMkFFZWZOQ0N2dk01Qk1ZZkItbC1HQ1pxdTRQYTh3UjFHTnlxVHN6OHJzUUhCMnNIZGxDSlRjZ0JkWTQxQXpU?oc=5",
+    "resumo": "Pirapetinga (MG): Lula é o mais votado no segundo turno&nbsp;&nbsp;Congresso em Foco | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Pirapetinga",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Zona da Mata - Ponte Nova: prefeitura de Ponte Nova - MG abre processo seletivo para médicos - PCI Concursos",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLTZXOFhRZFpMVm1FTkEtYjg2MXk3bGYtd0lnSkFPanJTV0xfUFJfdDg1MGpnemtwUnd3R0xlem13Q3FNTUlwTGxXNUF0MmlhRGktS1NfczZZbk1KSFdlTUJIY0JYX0FfNXNLRjl1VHV3OVgwNmJGdWJIbW5MODFBV2JHVExyWVBQcWYyNmpJNnh6R1RkRlJzZHBNbzZXQWN2WlpDaVBiUQ?oc=5",
+    "resumo": "Prefeitura de Ponte Nova - MG abre processo seletivo para médicos&nbsp;&nbsp;PCI Concursos | Fonte original: Vagas",
+    "fonte": "Vagas",
+    "cidade": "Ponte Nova",
+    "categoria": "Vagas"
+  },
+  {
+    "titulo": "Previsão do tempo hoje para Santana de Cataguases (MG): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à n",
+    "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQdW1lSFJQaG5BdzI2ZWM2OHc2dVZEdGthNmhjWXhKSjJVMXdJYmMtVFBqQmdjRnljcXU3STdUUmdIUmtsbHFtVGJ3RTZFOExENUxsVUV2S3FxbFEwR0Q4TE9DWGNscHJjSTV3ODZJSVljSmdJNGVIMVRsYjBiV0doWWN6UGJicEo5T1pWZDUyMF9HSFpiUHpfYlZnNUVXbGw5RzYwZkNmNllMWlNCMjJYcGl5TGEtWGNWTUpqbElwNGFIVWtaSm8zdDZVcm4wMHVTWWlnX1Z5YXFxZXMySVVDREdsU0hSclBHdndzNGpPZlBmdGZyd2l4aE4wTE9rQ1V5YWxWY05mQmhEM3BfZV9CNXNPQzU4alM1T1h6Qm5OTjJGMXl1MG14aGxGdkNRbnN1MEZpczNR0gHEAkFVX3lxTE5WV1lwTDdKZVhXU3FrRWVnUzBnVnAwV0ttQWFvRFNyZG42alRaZ3BQTHo0X2xwMTNxZ3BBaGVLNXQ4aXgtVnA1bHp5NFM3M1doc01RaVhuTTFNcmZPcDZYT0JSaEZ4ME83bGlIcl9IeElOVXBxNHg0ekV1cUNZV3FXTFE1SzY2cl9qVHZJMmEwcjRadkpYX1J6bmdzRjYtTHQ5V1BtRWNZT0NteDh2dVZyNG5xcDhraWQ0VTlOMUlGbGc1Tnk1OHJ1RE4wUjdfRDdXNjRqT09uLXZqQ2MzZ2dJYlc5RTlrQ0F6MXU0N1FVR3d3SVgyWmtEMlo5RHNBcThqTTJIR0Z1Y2RtV0VhMmVqT1o3WmhVNGc5VGc1X3JxZGluZ1dUVUE1SkFPbUtJUGNxcjQ3bEN0VjJraHZEZ1NWakFVTQ?oc=5",
+    "resumo": "Previsão do tempo hoje para Santana de Cataguases (MG): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Cataguases",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Em Palma, em Várzea da Palma (MG), Lula vence com 50,67% dos votos válidos - Congresso em Foco",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbXRHZGpWbnJwei1LU1dZY1NVMDdZOThxTDJ5Q0ZWVkxibzdsWkxrTDRkSEFyWVpKc1lTY040eXBBb2M3LUZEU1ZuWkx6dHZOODk0M19mVDIwUktqNjBXRVhlUFB5dE4xMFhHQ21OR2N1SU5YVUJTLTFZZ3JsRTJteXZQUkVfOGtwc2k1aDF2QjFmQm1Sb2RqZkk2cVcyaHdNVWdlTnIzVTB0Y1U?oc=5",
+    "resumo": "Em Várzea da Palma (MG), Lula vence com 50,67% dos votos válidos&nbsp;&nbsp;Congresso em Foco | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Palma",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Atualização em Itamarati de Minas: previsão do tempo hoje para Itamarati de Minas (MG): Sol com muitas nuvens; pancadas ",
+    "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNVDljVkdfZXc1WnZIQW9icmlrSFgwNjJ2dVZXdGdUY05oWTM3LXVaX2RqMzlQNU0ya2lubWVrRi1zYmFaYklOSVd5U2hNTGdIN081T21TU3p1dzVtN1hpZE1EYi1yaVIxNzYyQlNfd1MyRy1VRGpIZ2NBU2FYWXlmMXJxSWRjbXV6andsUlI2STVjRWQ4c1oyMTVXcFIzVnNqM1NuQXlXazA5eERpb1ZES0VCRlRvZGpjYldfM0p2cDVuRTBvR25SOEZnTWowX193QTdTZUlBZnNmSm9hMzY2ajdkcEhzZkdJdVR6TVBhOHZ0MlpQZG90Tnd6cWZXUkZsMVhBbGVidWhYZGZ2U0JvYThNaEVjd9IBpAJBVV95cUxOWkNqQk55SThVMnFwQmR3a09EY2R0TG84c19fYUVrcEFCYU85WTliMzQxVVNIamJKUWR5TU9TbjZWckpTVHpWMl9DRktUVF9FanA2RGw4LTBKUFBpOHRlMnBBVlMzUjc0VTZXalFTdXBndDRVY1dnNjNCOFFyRFhkYzEwakV6blA0XzdxR21QcXl3NEM1STlHaHFIQ3gyWlM2X1dUWllNZHpMbXdKWmxULW5IbWxVQnFXSjByZUpGUEI5MGRYSFFGWGhxWkNtM2xaaVh5ZVlHazFNcjRqSG9zSmdta2dJaElXcFJlcXNjMmZiU3JRM0ZJa0JoV2VpalJhOW9OSkhBTkhYaXVQSFpOU2ljWDlMSTdDdU9LTWN5QjA2UmFv?oc=5",
+    "resumo": "Previsão do tempo hoje para Itamarati de Minas (MG): Sol com muitas nuvens; pancadas de chuva à tarde e à noite&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Itamarati de Minas",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Sine Viçosa oferece 160 vagas de emprego nesta segunda-feira - Folha da Mata",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQN2JlZ2tnSEluN2xlV2dWWXRYRml5ZHVtYlpUeGs5dEhtT0NaMTdzUzNvQWp6R2hpdEhKNmhWWHpDenN1ZndJTUQ5ajVWWnZNUEQwRmNpeENIRW0wT2ZNVWRBXzBVUGtpNmZUck9QVTZrVTlIOXNDUE1ob1Y3YjloMFo2MkFvVkNiSkUzNUtMSjhTNGN0NlE?oc=5",
+    "resumo": "Sine Viçosa oferece 160 vagas de emprego nesta segunda-feira&nbsp;&nbsp;Folha da Mata | Fonte original: Vagas",
+    "fonte": "Vagas",
+    "cidade": "Viçosa",
+    "categoria": "Vagas"
+  },
+  {
+    "titulo": "Visconde do Rio Branco: previsão do tempo hoje para Visconde do Rio Branco (MG): Sol, com chuva de manhã e diminuição de",
+    "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPZTlNZVI4dWhCb2g5clVNMXZFcEZRdGFWbDdpbTQ0VG5WZEFvVzJnSkM3MmVuTXRteHNlbEJkenhkYWMyR0lVQ25ZU0JSYjR5a0VPOGtwYzlldVdpajVfSFlWd200TFZWMkRibUFackpWYWE3ZjNHT3hjTDg1TlFDWkZUX1FmWHZvaEZ1VkxwT0hOaTlhYS1TRWdJVmluU1YwSGNENVgxY1hKTTZ6V0NZNHRURjRjUXhkcUpQYm92elBfbTAxelE5N0YyNmRlNXY0Wl9tRm8zX3JHbV91Y3NrUjBCcXdiaUk0aHNfNnNiMFVlZHlmM2FadWZ1TG1lWFZ2QzN3Mzk4dWlmamtVdmRWZFBnUHM4ZW9iREtGdGs4RmJ4eExxOWlKY0lhRzlCc2FYdGZFT00yeHBzQlBl0gHLAkFVX3lxTE1KWEMxeUE5dHJYMldPVHFaRExpTE9sc0o5cjFuQWZLRTRsYmN1NHZ1aWhpdjV3TG5qZ0xsUEotajJVaDl2QXR6bnUxeTBiaXVOcFAxNGlGR2Y5SXJDbkp3NlNrMW9BSGh5NDR6SzUtM3JmcDV1SnU0UjZEa0tEdV9GODUyS2RUajVnVlVMTHBBQzN6UTJqTi1PRHhqV2VNNS02VFAtNnA1eDFkN2pzb3hVc01UVGVqTlNsd0RPbDVIdVRMVEx4dTBaNndvV3hTcnBBcHM4Rlppc3BXSEI1bzE1dV84NVlWTHJ6Y1ZfNVoxNEpLSURTOVlDUzUtT19PSDdJZklNeVNFVGRkWW11NEJWeUt1YzEzZ3hXdWxKX2gzQ1haTFRNZDBjZ1B0RnFyS3RMUlE4V3JWQlFYek50ekE3clNaN0k2ZXgxelk?oc=5",
+    "resumo": "Previsão do tempo hoje para Visconde do Rio Branco (MG): Sol, com chuva de manhã e diminuição de nuvens à tarde; noite com muita nebulosidade&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Visconde do Rio Branco",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Concurso Tocantins MG: processo seletivo de 2026 - Estratégia Concursos",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Id0xJc1hiOXg0MzdSb1FISG81UzFySlZyamdiX3FXSkZuQ1U4QV9nMzhqSFNOMTl0eHc5OUlwRFJfa25wTW5zWE9jM2RkYmJFZkpEbi04dFZKbXZ4Qm5zczRobFlFbUMzVm91Y1FpUmdqbkhDaU5FNEdkYmhYZ9IBgwFBVV95cUxQUVdzamROTFBjNlZ4cXpRdWI1bW85MFJpZ1lDQTMzMGJ5M281QVJ5cXVYS0VYQk9mRGZ6YWxldHpkZ21ZWnBTdjFIbUVLNGRSWDRYaGFyWnVweW9lZ1dLalZoRE1IR2xhakQ4TTJzMWZiOHdYWGpkaklrX3pJMWpDVkVfUQ?oc=5",
+    "resumo": "Concurso Tocantins MG: processo seletivo de 2026&nbsp;&nbsp;Estratégia Concursos | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Tocantins",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "PRF reúne instituições em Manhuaçu (MG) para debater direitos humanos e segurança pública - Governo Federal",
+    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOT2VMZzV1NktQQ09WUUlYLXZMN2E3N2ZHYk0yR09qZkZ2ZDIyaGx6eEFqVWlaZEFkSGRtajJHSk9qaEpMcnFmcE9zclNTa2lWVE5SWlNGQWJxV0V0RXB2cmd1SndGV0dEd0ZYWEdfVTltak8tV1ZrUWFYUDNkcmZLcDVhTmVYNkl4VjVQWGJyNDZiQXZJUVRWVHFFWmNZbFFZWnFSVW1TZXRDZWpXSms0akx0SEk3blNneHd6UndSLVh3bWlIU201emtWejR0YnBrcHRqSUJqc3lLQndPZnNCZTBTNW93OG45Y2x5N0hzMXYtQllK?oc=5",
+    "resumo": "PRF reúne instituições em Manhuaçu (MG) para debater direitos humanos e segurança pública&nbsp;&nbsp;Governo Federal | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Manhuaçu",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Em Guidoval (MG), Lula vence com 57,18% dos votos válidos - Congresso em Foco",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQX2wyQzFXcFhZVHFPSl9xc3FXZ0hMQTJFLUwzWUhNRnY4eDZWUlhJR2tVNXF5eUt4QVVEVHBFa09LbldDREZteERuNEs3czJZYXkyTmZRQ1ZlVWJpR3lyOER2a1lSaW9LcjB5UDVHNlo3TkZYMWRNUjV2WndGNGp6a1AzbVVBUWdlS01hUjZsN0ZURlBWQ1VfUTNJQUdNNEVMQkE?oc=5",
+    "resumo": "Em Guidoval (MG), Lula vence com 57,18% dos votos válidos&nbsp;&nbsp;Congresso em Foco | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Guidoval",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Previsão do tempo hoje para Além Paraíba (MG): Sol com muitas nuvens e pancadas de chuva à tarde; à noite ocorre tempora",
+    "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQY0xCdmdtM0JEUXRVbTBtVU5ERE9VVWMwZ1hPaUtLTVNpVjBwWF8tU1JzT3JLMWd4aWQ4SDE1SEZzTE11bldtNjY0c1ZOM1B4dUl4WE1JNEUxVVQ1cUNHUU1zbGZ5VFZSamZBcHJmUl9rX1I4VEZPNWtEaXR0NTV1bTNQSEhWN1NnQkU3VHoySUtSVHNlR28xSTRUS2dFaWJyQndIblVOT2F0cVB4WG1TRlpsYVkwNjhvc1loYWFYR1J6c0pTdzA5djMtVGlXT3pQUGlZeGVTdEVpcnRnZHlUOERNTVo5bkpJSWFvdHZsRHhtVGE2SVhfRjVDSnl1RWtHdHhfV21JcDM4RDNKMXZwNdIBnwJBVV95cUxQb1BVcWZYNmJwZlI3eFFhb2I0d2UxeFR4OHZkcmNYNm9HWkNuOWphZGtPNlRyYWdoS3V4VTR1d28tSGR1MF9GQ0ZOdUZJNWFyYmtDcWVWbHRhU1hsTEVxOW0tbnlkd3pXVVVEbzB6WkJxaEJIZG5lUGcyaFlfSkhLdnlSWFYwZ3ZOckh0MldpWC1zaGNMWUtUSkZnejRIR1dneFlmQmRDV0Y0YTlnY0dCQW01Y1JsZUFzX3NuOHBWQWlzSlhFYy1ucU1FYjVtVG9hdW1SLXFMSVlUQkpRZHRoYVBkdERBWVZJLVE4TG9UQXdOTjNFRDVGN0d2OTB4Uk9rX2VUVWo2Tzllb0Y5dFk4WGJxMUtNOVlFcURLeU1sOA?oc=5",
+    "resumo": "Previsão do tempo hoje para Além Paraíba (MG): Sol com muitas nuvens e pancadas de chuva à tarde; à noite ocorre temporal&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Além Paraíba",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Atualização em Laranjal: previsão do tempo hoje para Laranjal (MG): Sol, com pancadas de chuva de manhã e muitas nuvens ",
+    "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNMjl2TUtGb2FkZy1PTG1wZlJaR3JiMUlXQy1IaVNCRUEyLVpEcktSeEgzVXhsU3plUHozTmFwbGFxU1M1dzc1amZUZkZIV253Z2h5MFc5RExHOXRHZXZqZGk0VzBUOW9OczhNSW5nTGc2c0k1d3NuYlpJZXdwWG53eWhDQThUVVNTLXVwQ2JvOHFfdWhBWjlwODZrbDcxdjB1dnJHajBJdUh6UXdEbGFtZ0lqa3ZleGJIdUFCVjRBUUVEQmJsbXBHRkZyT1dGMXZQamFpYjh3cTdZb0t6bFdCMldhOW5hSnloMGVuaE9VQXhwMFExaHg1ZFVFY2pNZkxmbndpNm13M0s1MmcySHd6VnhFY3UzUzRyZS1uMk9zcjk5V3pi0gGzAkFVX3lxTE40aXVpYmJKVE5SRzlZVEhUbkZabFBkZXpkUnFrXzRUNW9DeWs3QmZMZHlpSHJnSVNLSlpoUUJ0Wi1vanA1T3VnREthZ3BkaVl6ZGZHMHM4VmluSjRuWkljLU83c1QyeDBGMkN6RnhqdVVHb3AxWXV4QWZ5M2tWeG1wUjZZc3VDcEc3LXpzcURNbDBJZlNwNy1KS25CaXlCc2s1SU5SNVV0Rlo4RW9lN2FmRDFDMVNLRnJWUkJTZnBRMElVR24xRGJjWTQ5TEVKVjd4RlliNGs0dE9WR19xb1FiTDdNVVVmWXZ1X0RMc1FuaG42V0F4T0dvOVN0R0JVcFU4ZG5QUGJVSUg5TmVuWG9qbDBCb3pKODdnNkxyU1VvZWNSM1lob2w1Q0lGdnR5dFNmQTg?oc=5",
+    "resumo": "Previsão do tempo hoje para Laranjal (MG): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Laranjal",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Em Astolfo Dutra, processo seletivo Prefeitura de Astolfo Dutra MG tem 1 vaga para técnico em enfermagem - Qconcursos Fo",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSUpjZVp0YmFPZ2tsdlR1a3JKdUdrVm95aE9OUEYxb1dRLXMtQ1JtUXFaLWV1eTkxQlNqMzc1Z0p1SVdfWDJvdXNITnpEcHdXdHRGbWpqQXBwOFEyaTAzc2FGT1R5NnpWbjJKakxWYTV3QjRpVlYyZ3lsVFV3VF8zRFZTYUducDI3WTNmck5aWVZVXzBDTDUtQnNRelBwWWdfWWVqa2ZVaUQ2VVo3cVg4TTFfalNlaXVK?oc=5",
+    "resumo": "Processo seletivo Prefeitura de Astolfo Dutra MG tem 1 vaga para técnico em enfermagem&nbsp;&nbsp;Qconcursos Folha Dirigida | Fonte original: Vagas",
+    "fonte": "Vagas",
+    "cidade": "Astolfo Dutra",
+    "categoria": "Vagas"
+  },
+  {
+    "titulo": "Viçosa: prefeitura Municipal de Viçosa MG abre processo seletivo com 108 vagas temporárias - Qconcursos Folha Dirigida",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaGZlV2llRElUc0JoNEFnZWNaM193TnBhaDlOa2lZUVZoZXFDTnVXazJBVXBUS0dlMEhiQjBqd3JWY3JTZnRwc0xwc0dvb0R6bE1MZ214Ul95YWhZank4djUxVEl2RzhFLXVZVTFFVjM1amFudHljb1c1Wjc5S3FaXzBBbHd0RW9Idk44d2ZzX0ZraWNaWDdpRzZiLUlIcDE3VmxxWlhFcHBnNTlhS1ZJQmlsTQ?oc=5",
+    "resumo": "Prefeitura Municipal de Viçosa MG abre processo seletivo com 108 vagas temporárias&nbsp;&nbsp;Qconcursos Folha Dirigida | Fonte original: Vagas",
+    "fonte": "Vagas",
+    "cidade": "Viçosa",
+    "categoria": "Vagas"
+  },
+  {
+    "titulo": "Lula ganha em Astolfo Dutra (MG); confira como a cidade votou - Congresso em Foco",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORDBvYUd1M0xNTGNRQlNDbEs3bzVMUkcycGphYW53OFFCWUdMUzlyUS1nUlZaVlNBOE5HQ0ozaFUybEZ0bUpIQWhpOEs1cUNtaE84cUNzclMxdloybHNOX3ByanVCeGhiUXVMUC1XYWp6RS1WWGpUU09WeUtwSi1Wa3QzcnVIUUtkTnhqZTdOMjY0S21nTVVMamkzNWtqY2ZwbFBRbw?oc=5",
+    "resumo": "Lula ganha em Astolfo Dutra (MG); veja como a cidade votou&nbsp;&nbsp;Congresso em Foco | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Astolfo Dutra",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Previsão do tempo hoje para Miraí (MG): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite -",
+    "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPaEhxVHhSUHg1STBTYUd1VUJ4N0Z3NmtCdzBRTE1URkhnRU1DY3dBdXlJQzROS2NYY25nYUpqU3BIaU1QUGJKdTRpZ0hyS2ZUWDhzUWNzNVA1M2UwZW45d0xCeTROUTlJWWJlOVdQQmlzLUE5ZFZCMC1qSEVkTkhwMXJ5MTg3N1hMYUE2cWJydUo1SkNZYlMzVFl2UWoyS0tiM0E5NGtLWW9EaFFybWlJc0JGRUd5YUhKT0VFYnVrb210ajZFY0dIUzlXTnJucWxyTWhuWG53d0g5THhUV0JUeG9mMkY1OWFyYVVGaEZrdi1xTHdfOFktQjVnVTNWamZFcWlEdElBVEVHbGJrQk5reEROUEZnX0U0TTJqdTE3SWfSAa8CQVVfeXFMTkgtcnVxVTMyYVpsUjJ3YmxSUVNXd25CQl9zWGE3U3F5WG5CblpNMWZma21oTW8wNFV4Vm53dzhxUVZobE1MUGxWSTd4NHc1WTBkOENMbUtuY3I2SHFTZE5PM1JOSU9fbGlzLUxEcm5zODYwNnV3Mnk5bEoxVmY1YTg3X2NITWUzZ1VDTTA3eXY4UGxOTmxFY21KbjFTeFl5eDNzTVRMWk5Hb21MRTEwd3lMLURLWDc5SWl5OG5laWY2SWY1dDRmTU13WER0eVFmcHlma3VHbEdLVXlFMjNZeXpvZnpndHpsMGMzM2dLRFdqajRRbktkQmprUzN2OXJfVGoxN3ltcFlkNFpJelBFRFhpaW1fdkh6bzJyUldGWWQzSHY1V05pT0w3NzR2NzlB?oc=5",
+    "resumo": "Previsão do tempo hoje para Miraí (MG): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
+    "fonte": "Zona da Mata",
+    "cidade": "Miraí",
+    "categoria": "Zona da Mata"
+  },
+  {
+    "titulo": "Atualização em Ubá: previsão do tempo hoje para Ubá (MG): Sol com muitas nuvens durante o dia e períodos de céu nublado;",
+    "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQTWpoUnA2QWI2VUdFNnJjdkVBSHdZVzhick1ZaF91OFAwV0JPbV9IeHZVY09wQkJCU1Q5LTVzd0I1aDBvWlRsdG1neGJOUXA3YmZJYzBkTUxFRG5DVHdGYXJJbUJmQ0ttUTVOZjZIb1FHWkp6UWlBRWZtUFFESlZIWjNHRDZrMUhtTGM0cnh2Z2VNejBSanA2emlUYURxUXp3SUJodUQzQTFwemRNSzZBa3pCbjBkeWlwQnpIdEU0blk3MHZyV08xMS1qeDlQWEJEZ2RWckNXdGtyTFJ2TWFyeWh0b2RuSDFhYUh6M180SGtOLXBxOElMWjFIeE83dE1iYW5iSXdXSU0zM3dIN0Z6S3cySHRQLTFfLUpzc0tLb1oxXzTSAbICQVVfeXFMT3VwMW45NEo4N05TNUo2WWx4alIyb1lRRG9Sb2hTd2IzTVd6d2pVM3VYcTZpdkFkQXpQUjBhMjNzMlNJZ3F2blE0ZGpCd2hFS1ZhY1VQdU5YRzdKS1dLbFhQd1o5bjduZlQ4Z2lvM2l3ZWRqa3Z2bEozRHk3UmlrLUJrbmJkeDRXTGlYMWxKY21welRWb1RvWDNVTG1uNDFTZjl3ZmFoeExHRUFWdVJWSlJJcXJmNUM5YXRfaU4yV3k5YXp2aXF1SVVhOVhUcjJTYXBoVk01SzJwREhzWlVaZ08tZ2VHa1BDRmdtNTR6eUVBeUx1WXhvNV8zMkRnS0VzZ0ZBeTZDZElrQmpfS29EZ1VVR0hVNnl1U1RmcVdFRGgzaGtaYzB2RjdtWGtMVzZ4Ujd3?oc=5",
+    "resumo": "Previsão do tempo hoje para Ubá (MG): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
     "fonte": "Zona da Mata",
     "cidade": "Ubá",
     "categoria": "Zona da Mata"
   },
   {
-    "titulo": "Gasolina em Leopoldina (MG) subiu ou caiu nesta semana? confira preço - UOL Economia",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOTJyR3ktYTZPRmgtdXYwT1ZSSnNoREpGRWZxUzNCbjlMMjNmREk2QlRlbHVxUTY5Nnk1anhPa1lka0Z4M0s3WHhkeDJDVnVSeEs3aVpHb0NSd3EtYXRETXZHUzhTdnl0WF9Da0JIOWwyM3VKYVp0cEFSRm1OczZLdWdRTE9QYWRlVVFlMi1JQ0pXTnhxTGxCQ3ZQeEtYNllRWWhDaF9ISXdHNzJBR2pLak9LZ0J5Nk5lR3Naclc3VnBoZw?oc=5",
-    "resumo": "Gasolina em Leopoldina (MG) subiu ou caiu nesta semana? Veja preço&nbsp;&nbsp;UOL Economia | Fonte original: Zona da Mata",
-    "fonte": "Zona da Mata",
-    "cidade": "Leopoldina",
-    "categoria": "Zona da Mata"
+    "titulo": "Consórcio Intermunicipal Multifinalitário CIS-VERDE abre concurso para assistente administrativo - Qconcursos Folha Diri",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPODJBcjREUTFtaFdidER2aTZ3N0lPaFdnemFpa3o0a0ZtMEhYMkpzRUJpNVdwUWQ4bTBVenJlM2treE5pOXhUcHQ2TFFEUkhSV2xIT3QxMjRfaXVtbXdSTmxLUmJPVkRRUUZkQ2xiR1VqcDZPUl91RlYxS0V5eEJjLWtsTVhJc1p2cC1nbi1WSC1UUUUyRjVtVWFSWUVoU3hhLTRaVEZwWTVfLWcwdzZNamJHaHVWRDZEYlZOX0RnTU5PRHNodHc?oc=5",
+    "resumo": "Consórcio Intermunicipal Multifinalitário CIS-VERDE abre concurso para assistente administrativo&nbsp;&nbsp;Qconcursos Folha Dirigida | Fonte original: Vagas",
+    "fonte": "Vagas",
+    "cidade": "Carangola",
+    "categoria": "Vagas"
   },
   {
     "titulo": "Zona da Mata - Manhuaçu: previsão do tempo hoje para Santana do Manhuaçu (MG): Sol com muitas nuvens durante o dia e per",
@@ -864,19 +856,11 @@
     "categoria": "Zona da Mata"
   },
   {
-    "titulo": "Miraí: cláudia Benassuly — dep. federal PA 2026 - plural.jor.br",
-    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBSWVhCOHUydmU1Z1RUMk1YNzdRZ2RPTVY3X3JVNmxTLUEtQ1NaS3FsOVl5bG9sMmZrX0ctbE1vUlNYZUJvbGZEUnhvODVEZ3d5alEwN2xRWXJPcldITVN3d3ZB?oc=5",
-    "resumo": "Cláudia Benassuly — dep. federal PA 2026&nbsp;&nbsp;plural.jor.br | Fonte original: Vagas",
-    "fonte": "Vagas",
-    "cidade": "Miraí",
-    "categoria": "Vagas"
-  },
-  {
-    "titulo": "Previsão do tempo hoje para Carangola (MG): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com pou",
-    "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQenZhbkhkQ0pubHZYajJSelN4YkpmQ1FJb0pzYWJhcUEtWFdIUjFfX0FySWRBQU04RG5CTTRtOWRDM20wS19XNDJVN3RTQVFoTy1PbjQwa3dtWmE1Q2ZUaVh5bENIVS0wNWhWNnNtMXYyRzlLa0ZWdXRuM05UTGFsZUF1UUNUTEg3NXk0YmJ3UHQtRkgzZXU1T1g3ZDlPYWpOa0gzX2M3Sjk4d252M1d5RFNNRnZsZVd4LTB3Qm9BcVdXbjJWTjI1QnNfZ1ROSi0zWDJ3Mk4yd0htcDd3QzdhY3I2R20tMWp3NVp5RWlnMVFBM0JJOVRld3dfRGItUEpEd25YNWhVZ3Nob2ZyVjhVNk1YM0JZSUhOWkNtdl81WmdocXg1YmFLN2x3ZGtVdVXSAb4CQVVfeXFMTVlTOVhMSm0zOEdvc0plNUpxVkUxcnI5bHdKVnBSSjhIZ0U3TVU4WWQxRVl5SGZfVUlZNlk1U2pxSVRFOEIxVmlBTWtCMUo1QWxGYVFnb2wxMl9HbnhXeF9YRHlKZ0ZsLXpPa2pUV3lvYUZIMnhob0lWVjQ4bHdWdGNERVZIbERwQ0lERmNBemVwM0lkdGE4azVvc2ZRT2NsZ3NYQ1JmM0sxUlpMNDBQOE9DX1VpNXNUdndyeS10NGhpWXkwWG16RmItdzkzci1hQXdhX190LV8wRWZ2NVV5ZnVJSmQ1elRfVEstSW02Nl80ZlJlZ2JpNUhVaTl5bjFZQjYyTUdrUDZTY25aVG1wQUNSeTFheDRLNXl0UXlDeU9HTzBTV1dXbTJGV1NKcm5MNE5KSDBjUm1CUWxaMGFB?oc=5",
-    "resumo": "Previsão do tempo hoje para Carangola (MG): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com poucas nuvens&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
+    "titulo": "Palma: previsão do tempo hoje para Várzea da Palma (MG): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com p",
+    "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPVkdBSlEybVJENGYtaURuM3ZrOWJDOU5YcnV1SG5YUklUOS1qZ2NneDJsTEd2a3RJbklWYjJZNXltT1BXN0NkSkY0Y2xiZlc1R2UtN0E2WUExUlNmX3d1N0VZU3U2VnNXWS1yNDh3Qy1lNTRQcUdsZ2JPUFRsdWR2NUN6Z1RibnVUWFRyM1BvZTNIclBoOGpqWFBfbGcyR19YWVQ0Y2ppWmdTRDRkNm82dzVIekdXZ3R6ZUJ2SHN5WHpIdG1WUGtMR19LNWptVEVnbEtmQUNkRGhSWngzWTAyT0ktdURtQVVfZ2lvSGtzRXJwMHh3a3V5WXFuamplZGEyY0ltYkpvRUtMYkFhRk1RSFF1RGNkbV9nZW84Q1FkaUk1UlRLSDhrUdIBtwJBVV95cUxPWm1mYmNIMm51MkpYZUMwVnRmMDRiZGhucHJVdkNfMHBqWjhCUWM5ZFdaNXNGYmc1dmxlWDVWcmFPSXpkMldNWXFaSFdwSXRvd2tCVDA3S284UVFBdE9TUktuVkpVT1E5SGVzdjFOUGFuR2dXenlPd2VPS19GUnZieVRNSXotRXRqcFJnaTJVTGU3MjRDeGNlWTQyNmtoa01uamc4XzVNeEdyN1htOHZYdm92RHBrc2FodXRoT09kb081ZlNYblBqZHpkZUFmTzdOY09SVmVjRXM0ak11OEpiXzJhZXdjc3I2Z3B1cy11Z0FYeEJ1aktnbklYbTBCTVF3OEhuRHQ4c215TUdxT28yZ0xJWkl5VmhmX1hLeUs3Y2xFdDBXNFZnUXh3eVBuMmNOSDFIWThTcw?oc=5",
+    "resumo": "Previsão do tempo hoje para Várzea da Palma (MG): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens&nbsp;&nbsp;G1 | Fonte original: Zona da Mata",
     "fonte": "Zona da Mata",
-    "cidade": "Carangola",
+    "cidade": "Palma",
     "categoria": "Zona da Mata"
   }
 ]
